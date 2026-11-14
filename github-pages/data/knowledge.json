@@ -1,6 +1,6 @@
 {
   "version": "0.4.0",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-11-14",
   "scope": "基于既有 37 篇题录的策展式研究全景，不是系统综述、全球名录或文献计量排名。分类与页面间连接是编辑组织，非新学术合作关系。",
   "sources": [
     {
@@ -134,6 +134,50 @@
       "boundary": "仅核查正式发表摘要及可检索的讨论片段，未完成全文核读或独立统计复核。社会比较、心理接近感与低努力可接受性是被考察的解释，不是已确定的机制。描述性规范不等于努力道德化；结果不证明学习成绩或努力价值提高。无关任务中的他人选择未显示同样影响，推广范围仍有限。",
       "checkedAt": "2026-11-12",
       "fullText": "not-reviewed"
+    },
+    {
+      "id": "src-zhao22-teacher-value",
+      "label": "Zhao et al. (2022)｜Overheard Evaluative Comments",
+      "url": "https://doi.org/10.1111/cdev.13829",
+      "doi": "10.1111/cdev.13829",
+      "paperId": "400a335d-9621-8141-89ee-c7f8e05bd23b",
+      "level": "图谱已有题录核查；待全文核读",
+      "boundary": "成人旁听评价研究；与真实的师生反馈互动不同。",
+      "checkedAt": "2026-11-14",
+      "fullText": "not-reviewed"
+    },
+    {
+      "id": "src-ma25-teacher-value",
+      "label": "Ma et al. (2025)｜Overheard Comments and Effort",
+      "url": "https://doi.org/10.1037/xge0001785",
+      "doi": "10.1037/xge0001785",
+      "paperId": "400a335d-9621-817d-b2c2-ebe2a265fee9",
+      "level": "图谱已有题录核查；待全文核读",
+      "boundary": "努力行为操作化需核查；不自动推广到学业挑战。",
+      "checkedAt": "2026-11-14",
+      "fullText": "not-reviewed"
+    },
+    {
+      "id": "src-zhao26-teacher-value",
+      "label": "Zhao & Hu (2026)｜Belief–Behavior Link",
+      "url": "https://doi.org/10.1016/j.jecp.2025.106431",
+      "doi": "10.1016/j.jecp.2025.106431",
+      "paperId": "400a335d-9621-8125-96ca-d1bb2b19fa13",
+      "level": "图谱已有题录核查；待全文核读",
+      "boundary": "挑战寻求和坚持为区分的行为结果；相关性不能证明因果。",
+      "checkedAt": "2026-11-14",
+      "fullText": "not-reviewed"
+    },
+    {
+      "id": "src-amemiya18-teacher-value",
+      "label": "Amemiya & Wang (2018)｜Effort Praise",
+      "url": "https://doi.org/10.1111/cdep.12284",
+      "doi": "10.1111/cdep.12284",
+      "paperId": "400a335d-9621-81fb-a8cc-d725b596738c",
+      "level": "图谱已有题录核查；待全文核读",
+      "boundary": "努力表扬可能包含能力不足信号；不能直接当作努力价值信息。",
+      "checkedAt": "2026-11-14",
+      "fullText": "not-reviewed"
     }
   ],
   "traditions": [
@@ -148,11 +192,15 @@
       ],
       "paperIds": [
         "400a335d-9621-8107-b286-c6125f88d479",
-        "400a335d-9621-8108-933c-c06c8e54f075"
+        "400a335d-9621-8108-933c-c06c8e54f075",
+        "400a335d-9621-8141-89ee-c7f8e05bd23b",
+        "400a335d-9621-8125-96ca-d1bb2b19fa13",
+        "400a335d-9621-817d-b2c2-ebe2a265fee9"
       ],
       "conceptIds": [
         "effort-ability",
-        "effort-behavior"
+        "effort-behavior",
+        "teacher-effort-value-messages"
       ],
       "gap": "课堂干预、长期保持与真实学习行为的覆盖仍有限。",
       "classification": "editorial-cross-disciplinary"
@@ -336,6 +384,26 @@
         "moral-effort"
       ],
       "status": "概念入口"
+    },
+    {
+      "id": "q-teacher-effort-value",
+      "title": "教师传递的努力价值信息，能否影响学生选择挑战和面对困难的坚持？",
+      "route": "concepts/teacher-effort-value-messages",
+      "sourceIds": [
+        "src-zhao22-teacher-value",
+        "src-ma25-teacher-value",
+        "src-zhao26-teacher-value",
+        "src-belief",
+        "src-learning",
+        "src-norms"
+      ],
+      "conceptIds": [
+        "teacher-effort-value-messages",
+        "effort-value",
+        "effort-ability",
+        "effort-behavior"
+      ],
+      "status": "研究问题 · 待理论与实验验证"
     }
   ],
   "comparisons": [
@@ -438,6 +506,17 @@
         "src-learning"
       ],
       "boundary": "主观费力、持续时长和客观学习收益不是可互换指标；量表与心理测量证据待全文提取。"
+    },
+    {
+      "id": "method-teacher-value-messages",
+      "name": "教师努力价值信息情境 / 旁听评价",
+      "target": "反馈信息的价值含义、能力暗示、挑战寻求与坚持的差异化检验",
+      "sourceIds": [
+        "src-zhao22-teacher-value",
+        "src-ma25-teacher-value",
+        "src-zhao26-teacher-value"
+      ],
+      "boundary": "先做语言材料效度和操纵检验；自然课堂反馈与旁听情境不可等同。挑战选择不是实际努力强度，坚持时长不是学习效果。"
     }
   ],
   "candidates": [
@@ -490,6 +569,19 @@
       ],
       "approach": "以原有题录补充综述摘要与研究问题；发现评论线索",
       "result": "新增教育与方法导读，评论留待核验。尚未完成系统前向引文追踪。"
+    },
+    {
+      "id": "research-connection-20261114",
+      "date": "2026-11-14",
+      "platform": "Global Effort Research Atlas（现有代表性文献）",
+      "queries": [
+        "教师努力价值信息",
+        "旁听评价与努力信念",
+        "挑战寻求与坚持",
+        "努力价值与努力成本"
+      ],
+      "approach": "概念连接与文献定位；未声称系统综述或完成全文复核",
+      "result": "新增教师努力价值信息专题、跨研究路线关联和行为结果导读；正式因果机制尚未检验。"
     }
   ]
 }
