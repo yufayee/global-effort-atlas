@@ -1401,7 +1401,10 @@
       "apa": {
         "text": "de Bruin, A. B. H., Biwer, F., Hui, L., Onan, E., David, L., & Wiradhany, W. (2023). Worth the Effort: the Start and Stick to Desirable Difficulties (S2D2) Framework. Educational Psychology Review, 35(2), Article 41. https://doi.org/10.1007/s10648-023-09766-w",
         "status": "metadata-complete"
-      }
+      },
+      "topics": [
+        "teacher-effort-value"
+      ]
     },
     {
       "id": "400a335d-9621-8111-a9ce-c91cb9a955f1",
@@ -1696,7 +1699,10 @@
       "apa": {
         "text": "Zohar, E., & Inzlicht, M. (2026). Effort norms encourage more exertion but not less. Journal of Experimental Psychology: General, 155(4), 1103–1119. https://doi.org/10.1037/xge0001904",
         "status": "metadata-complete"
-      }
+      },
+      "topics": [
+        "teacher-effort-value"
+      ]
     },
     {
       "id": "400a335d-9621-8117-aee6-ca2f55be9a60",
@@ -2138,7 +2144,10 @@
       "apa": {
         "text": "Zhao, X., & Hu, Y. (2026). The belief-behavior link: The relationship between children’s beliefs about constraints on academic achievement and their persistence and challenge-seeking behaviors. Journal of Experimental Child Psychology, 264, 106431. https://doi.org/10.1016/j.jecp.2025.106431",
         "status": "metadata-complete"
-      }
+      },
+      "topics": [
+        "teacher-effort-value"
+      ]
     },
     {
       "id": "400a335d-9621-8131-9558-f6a1973f8f03",
@@ -2517,7 +2526,10 @@
       "apa": {
         "text": "Zhao, L., Li, Y., Qin, W., Amemiya, J., Fang, F., Compton, B. J., & Heyman, G. D. (2022). Overheard evaluative comments: Implications for beliefs about effort and ability. Child Development, 93(6), 1889–1902. https://doi.org/10.1111/cdev.13829",
         "status": "metadata-complete"
-      }
+      },
+      "topics": [
+        "teacher-effort-value"
+      ]
     },
     {
       "id": "400a335d-9621-8141-bcf9-f8e67caee12f",
@@ -3256,7 +3268,10 @@
       "apa": {
         "text": "Ma, F., Tang, L., Jiang, Y., Luo, X., Compton, B. J., & Heyman, G. D. (2025). Overheard evaluative comments can affect young children’s effort. Journal of Experimental Psychology: General, 154(9), 2447–2455. https://doi.org/10.1037/xge0001785",
         "status": "metadata-complete"
-      }
+      },
+      "topics": [
+        "teacher-effort-value"
+      ]
     },
     {
       "id": "400a335d-9621-817d-be77-fea28b371f52",
@@ -3628,7 +3643,10 @@
       "apa": {
         "text": "Lam, S.-F., Yim, P.-S., & Ng, Y.-L. (2008). Is effort praise motivational? The role of beliefs in the effort–ability relationship. Contemporary Educational Psychology, 33(4), 694–710. https://doi.org/10.1016/j.cedpsych.2008.01.005",
         "status": "metadata-complete"
-      }
+      },
+      "topics": [
+        "teacher-effort-value"
+      ]
     },
     {
       "id": "400a335d-9621-81b2-97b8-e1f40dc1fa63",
@@ -3893,7 +3911,10 @@
       "apa": {
         "text": "Lin, H., Westbrook, A., Fan, F., & Inzlicht, M. (2024). An experimental manipulation of the value of effort. Nature Human Behaviour, 8(5), 988–1000. https://doi.org/10.1038/s41562-024-01842-7",
         "status": "metadata-complete"
-      }
+      },
+      "topics": [
+        "teacher-effort-value"
+      ]
     },
     {
       "id": "400a335d-9621-81cb-ac8b-f0ae921ba417",
@@ -4463,7 +4484,10 @@
       "apa": {
         "text": "Amemiya, J., & Wang, M.-T. (2018). Why Effort Praise Can Backfire in Adolescence. Child Development Perspectives, 12(3), 199–203. https://doi.org/10.1111/cdep.12284",
         "status": "metadata-complete"
-      }
+      },
+      "topics": [
+        "teacher-effort-value"
+      ]
     },
     {
       "id": "celniker-2023-moralization",
@@ -5180,6 +5204,62 @@
       ],
       "checkedAt": "2026-11-12",
       "provenanceNote": "编辑概念关联：对照规范信息、努力选择、成本价值与道德评价。不是共同作者、理论继承或已验证的因果机制。"
+    },
+    {
+      "id": "teacher-effort-value-messages-to-effort-value",
+      "from": "teacher-effort-value-messages",
+      "to": "effort-value",
+      "kind": "concept",
+      "verification": "editorial-synthesis",
+      "recordStatus": "draft",
+      "sourceURLs": [
+        "https://doi.org/10.1111/cdev.13829",
+        "https://doi.org/10.1038/s41562-024-01842-7"
+      ],
+      "checkedAt": "2026-11-14",
+      "provenanceNote": "编辑概念关联：努力价值的信息来源与价值操纵不同；此边是概念对照；不表示已验证的因果路径或理论继承。"
+    },
+    {
+      "id": "teacher-effort-value-messages-to-effort-ability",
+      "from": "teacher-effort-value-messages",
+      "to": "effort-ability",
+      "kind": "concept",
+      "verification": "editorial-synthesis",
+      "recordStatus": "draft",
+      "sourceURLs": [
+        "https://doi.org/10.1111/cdev.13829",
+        "https://doi.org/10.1111/cdep.12284"
+      ],
+      "checkedAt": "2026-11-14",
+      "provenanceNote": "编辑概念关联：反馈可同时涉及努力价值和能力诊断，需要分离；不表示已验证的因果路径或理论继承。"
+    },
+    {
+      "id": "teacher-effort-value-messages-to-effort-norms",
+      "from": "teacher-effort-value-messages",
+      "to": "effort-norms",
+      "kind": "concept",
+      "verification": "editorial-synthesis",
+      "recordStatus": "draft",
+      "sourceURLs": [
+        "https://doi.org/10.1037/xge0001904",
+        "https://doi.org/10.1111/cdev.13829"
+      ],
+      "checkedAt": "2026-11-14",
+      "provenanceNote": "编辑概念关联：描述性他人行为规范并不等于教师的评价性价值信息；不表示已验证的因果路径或理论继承。"
+    },
+    {
+      "id": "teacher-effort-value-messages-to-effort-behavior",
+      "from": "teacher-effort-value-messages",
+      "to": "effort-behavior",
+      "kind": "concept",
+      "verification": "editorial-synthesis",
+      "recordStatus": "draft",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.jecp.2025.106431",
+        "https://doi.org/10.1007/s10648-023-09766-w"
+      ],
+      "checkedAt": "2026-11-14",
+      "provenanceNote": "编辑概念关联：挑战寻求、坚持与实际学习成效需要分开测量；不表示已验证的因果路径或理论继承。"
     }
   ],
   "projects": [
@@ -5293,7 +5373,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-10-22",
+  "updatedAt": "2026-11-14",
   "topics": [
     {
       "id": "moral-value",
@@ -5311,6 +5391,40 @@
         "beliefs"
       ],
       "classificationNote": "价值与成本下的子类；与信念与意义交叉关联。分类为图谱策展结构。"
+    },
+    {
+      "id": "teacher-effort-value",
+      "nameZh": "教师努力价值信息",
+      "nameEn": "Teacher Effort Value Messages",
+      "question": "教师对努力的评价及意义解释，能否影响学生的挑战寻求与学业坚持？价值判断和努力—能力推断是否构成不同的解释？",
+      "boundary": "工作性研究专题，不能把努力表扬、成长型思维、描述性努力规范、任务价值合并为同一操纵；挑战寻求、坚持、策略调整与实际学习效果分别测量。",
+      "sourceURLs": [
+        "https://doi.org/10.1111/cdev.13829",
+        "https://doi.org/10.1037/xge0001785",
+        "https://doi.org/10.1016/j.jecp.2025.106431",
+        "https://doi.org/10.1007/s10648-023-09766-w",
+        "https://doi.org/10.1037/xge0001904"
+      ],
+      "parentThemeId": "beliefs",
+      "relatedThemeIds": [
+        "value",
+        "regulation",
+        "learning",
+        "moral"
+      ],
+      "classificationNote": "跨主题研究线索：信息来源与价值判断 → 努力—能力解释 → 挑战寻求/适应性坚持；部分关联研究不直接研究教师反馈，此处仅作理论对照。",
+      "recordStatus": "draft",
+      "verification": "editorial-synthesis",
+      "paperRoles": {
+        "400a335d-9621-8141-89ee-c7f8e05bd23b": "成人评价如何改变努力与能力判断（直接邻近证据）",
+        "400a335d-9621-817d-b2c2-ebe2a265fee9": "旁听评价与实际努力行为（直接邻近证据）",
+        "400a335d-9621-81fb-a8cc-d725b596738c": "努力表扬的风险与能力暗示（理论边界）",
+        "400a335d-9621-81a0-a655-cb2d8a7d235d": "努力表扬与努力—能力信念（理论边界）",
+        "400a335d-9621-8125-96ca-d1bb2b19fa13": "挑战寻求和坚持的区分性测量（结果变量参考）",
+        "400a335d-9621-8117-a2db-cbcbbe4d1bb1": "描述性努力规范（对照信息类型）",
+        "400a335d-9621-8108-933c-c06c8e54f075": "开始并坚持费力且有效的学习活动（教育框架）",
+        "400a335d-9621-81c4-b315-d12447f11234": "努力价值实验操纵（价值来源机制对照）"
+      }
     }
   ],
   "version": "0.3.0",
@@ -5545,6 +5659,44 @@
       "verification": "editorial-synthesis",
       "evidenceScope": "正式发表摘要范围内的概念导读；未全文核读。",
       "checkedAt": "2026-11-12"
+    },
+    {
+      "id": "teacher-effort-value-messages",
+      "nameZh": "教师努力价值信息",
+      "nameEn": "Teacher Messages Conveying the Value of Effort",
+      "themeIds": [
+        "beliefs",
+        "value",
+        "regulation",
+        "learning"
+      ],
+      "definition": "教师在学习互动中对努力的价值、意义或值得付出的程度所作的评价性或解释性信息。若仅为对全班的笼统倡导，应称为教师努力价值信息；仅在针对学生具体学习表现、过程或结果作出回应时，才严格称为反馈。该概念目前是研究工作性定义。",
+      "contributors": "研究连接入口：Zhao et al. (2022) 的旁听评价、Ma et al. (2025) 的行为研究、努力表扬文献、努力规范研究及 S2D2 框架；不是这些论文共同提出的现成标准构念。",
+      "measurement": "候选操纵为教师对努力的价值评价、工具性说明、能力暗示与中性反馈。需先开展信息理解和操纵检验，单独测量学生努力价值判断、努力—能力推断；行为结果分别测量挑战选择、受挫后的坚持及策略调整。",
+      "distinction": "不同于努力表扬（肯定既有努力）、成长型思维反馈（能力可发展线索）、努力的描述性规范（别人通常选择什么）及任务价值（学习任务或结果值得多少）；努力价值并不自动等于努力享受、道德评价或努力成本。",
+      "debate": "目前并无在本图谱核实的标准量表；教师信息是否真正改变努力价值、与能力暗示有何交互、能否同时预测挑战寻求与适应性坚持，均需预研究。挑战选择≠实际努力投入；坚持时长≠有效学习。原文全文和操纵材料仍需核读。",
+      "paperIds": [
+        "400a335d-9621-8141-89ee-c7f8e05bd23b",
+        "400a335d-9621-817d-b2c2-ebe2a265fee9",
+        "400a335d-9621-81fb-a8cc-d725b596738c",
+        "400a335d-9621-81a0-a655-cb2d8a7d235d",
+        "400a335d-9621-8117-a2db-cbcbbe4d1bb1",
+        "400a335d-9621-8125-96ca-d1bb2b19fa13",
+        "400a335d-9621-8108-933c-c06c8e54f075",
+        "400a335d-9621-81c4-b315-d12447f11234"
+      ],
+      "sourceURLs": [
+        "https://doi.org/10.1111/cdev.13829",
+        "https://doi.org/10.1037/xge0001785",
+        "https://doi.org/10.1111/cdep.12284",
+        "https://doi.org/10.1037/xge0001904",
+        "https://doi.org/10.1016/j.jecp.2025.106431",
+        "https://doi.org/10.1007/s10648-023-09766-w"
+      ],
+      "recordStatus": "draft",
+      "verification": "editorial-synthesis",
+      "evidenceScope": "策展式概念连接，不代表已验证因果效应；相关文献题录可核，全文未作统一复核。",
+      "checkedAt": "2026-11-14"
     }
   ]
 }
