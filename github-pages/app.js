@@ -68,7 +68,7 @@ function routeCards(){return `<div class="route-cards">${data.themes.map((t,i)=>
 
 function selectNetworkNode(id){networkControl?.select(id);}
 
-function topicCards(){return (data.topics??[]).map(t=>`<aside class="topic-feature"><div><p class="kicker">CROSS-CUTTING TOPIC / MORAL VALUE</p><h3>${e(t.nameZh)}</h3><p>${e(t.question)}</p><p class="small">${e(t.boundary)}</p></div><button data-topic="${t.id}">查看专题文献 ↗</button></aside>`).join('');}
+function topicCards(){return (data.topics??[]).map(t=>`<aside class="topic-feature"><div><p class="kicker">CROSS-CUTTING TOPIC / ${e(t.nameEn)}</p><h3>${e(t.nameZh)}</h3><p>${e(t.question)}</p><p class="small">${e(t.boundary)}</p></div><button data-topic="${t.id}">查看专题文献 ↗</button></aside>`).join('');}
 
 function bindKnowledge(r){
  view.querySelectorAll("[data-scroll]").forEach(b=>b.onclick=()=>document.getElementById(b.dataset.scroll)?.scrollIntoView({behavior:window.matchMedia?.("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));
