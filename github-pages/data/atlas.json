@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "importedAt": "2026-10-21",
-  "scope": "12组代表性种子，不是全球完整名录或文献计量样本",
+  "scope": "13组代表性研究组织与合作网络，不是全球完整名录或文献计量样本",
   "themes": [
     {
       "id": "beliefs",
@@ -298,6 +298,75 @@
         "sourceURL": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_populated_places_simple.geojson"
       },
       "checkedAt": "2026-10-21",
+      "locationRole": "institution-city",
+      "recordStatus": "verified"
+    },
+    {
+      "id": "nthu-tw",
+      "name": "National Tsing Hua University",
+      "city": "Hsinchu",
+      "country": "Taiwan, China",
+      "sourceURLs": [
+        "https://psy.site.nthu.edu.tw/p/404-1135-125414.php?Lang=zh-tw"
+      ],
+      "verification": "official-source-checked",
+      "locationNote": "城市级示意；同城点位略作区分；不代表精确校园或样本位置。",
+      "location": {
+        "coordinates": [
+          120.97,
+          24.8
+        ],
+        "precision": "city",
+        "label": "Hsinchu",
+        "sourceURL": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_populated_places_simple.geojson"
+      },
+      "checkedAt": "2026-12-07",
+      "locationRole": "institution-city",
+      "recordStatus": "verified"
+    },
+    {
+      "id": "ntu-tw",
+      "name": "National Taiwan University",
+      "city": "Taipei",
+      "country": "Taiwan, China",
+      "sourceURLs": [
+        "https://scholars.lib.ntu.edu.tw/entities/person/ea2f027e-13ea-4110-bffd-779609996e46"
+      ],
+      "verification": "official-source-checked",
+      "locationNote": "城市级示意；同城点位略作区分；不代表精确校园或样本位置。",
+      "location": {
+        "coordinates": [
+          121.56,
+          25.04
+        ],
+        "precision": "city",
+        "label": "Taipei",
+        "sourceURL": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_populated_places_simple.geojson"
+      },
+      "checkedAt": "2026-12-07",
+      "locationRole": "institution-city",
+      "recordStatus": "verified"
+    },
+    {
+      "id": "utaipei",
+      "name": "University of Taipei",
+      "city": "Taipei",
+      "country": "Taiwan, China",
+      "sourceURLs": [
+        "https://counsel.utaipei.edu.tw/p/412-1057-2.php?Lang=zh-tw"
+      ],
+      "verification": "official-source-checked",
+      "locationNote": "城市级示意；同城点位略作区分；不代表精确校园或样本位置。",
+      "location": {
+        "coordinates": [
+          121.52,
+          25.03
+        ],
+        "precision": "city",
+        "label": "Taipei",
+        "sourceURL": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_populated_places_simple.geojson"
+      },
+      "checkedAt": "2026-12-07",
       "locationRole": "institution-city",
       "recordStatus": "verified"
     }
@@ -1005,6 +1074,236 @@
         ],
         "scope": "官方页面的机构信息；不是论文样本所在地"
       }
+    },
+    {
+      "id": "shun-wen-chen",
+      "nameEn": "Shun-Wen Chen",
+      "nameZh": "陳舜文",
+      "family": "Chen",
+      "organizationId": "nthu-tw",
+      "themes": [
+        "beliefs",
+        "moral",
+        "regulation"
+      ],
+      "question": "文化心理学、努力信念、成就动机与社会化",
+      "website": "https://psy.site.nthu.edu.tw/p/404-1135-125414.php?Lang=zh-tw",
+      "methods": [],
+      "orcid": null,
+      "checkedAt": "2026-12-07",
+      "verifiedAffiliations": [
+        "nthu-tw"
+      ],
+      "pastAffiliations": [],
+      "status": "affiliation-verified",
+      "topicVerification": "publication-based",
+      "sources": [
+        "https://psy.site.nthu.edu.tw/p/404-1135-125414.php?Lang=zh-tw",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+      ],
+      "websiteKind": "university-or-lab",
+      "photo": {
+        "status": "placeholder",
+        "src": null,
+        "sourcePage": "https://psy.site.nthu.edu.tw/p/404-1135-125414.php?Lang=zh-tw",
+        "license": null,
+        "licenseStatus": "not-established",
+        "checkedAt": "2026-12-07",
+        "note": "未确认可复用肖像授权，使用字母占位。",
+        "candidateCount": 0
+      },
+      "profile": {
+        "bio": "文化心理学、努力信念、成就动机与社会化",
+        "contribution": "教师努力信念及双模式成就目标理论；关注家庭、学校社会化。",
+        "sourceURLs": [
+          "https://psy.site.nthu.edu.tw/p/404-1135-125414.php?Lang=zh-tw",
+          "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+          "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+        ],
+        "checkedAt": "2026-12-07",
+        "status": "publication-source-summary"
+      },
+      "recordStatus": "verified",
+      "affiliationReview": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-07",
+        "sourceURLs": [
+          "https://psy.site.nthu.edu.tw/p/404-1135-125414.php?Lang=zh-tw"
+        ],
+        "scope": "大学公开个人档案显示的机构关联；不推断所有研究在此开展。"
+      }
+    },
+    {
+      "id": "bih-jen-fwu",
+      "nameEn": "Bih-Jen Fwu",
+      "nameZh": "符碧真",
+      "family": "Fwu",
+      "organizationId": "ntu-tw",
+      "themes": [
+        "beliefs",
+        "moral",
+        "regulation"
+      ],
+      "question": "儒家学习观、努力道德意义与学业失败",
+      "website": "https://scholars.lib.ntu.edu.tw/entities/person/ea2f027e-13ea-4110-bffd-779609996e46",
+      "methods": [],
+      "orcid": null,
+      "checkedAt": "2026-12-07",
+      "verifiedAffiliations": [
+        "ntu-tw"
+      ],
+      "pastAffiliations": [],
+      "status": "affiliation-verified",
+      "topicVerification": "publication-based",
+      "sources": [
+        "https://scholars.lib.ntu.edu.tw/entities/person/ea2f027e-13ea-4110-bffd-779609996e46",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+      ],
+      "websiteKind": "university-or-lab",
+      "photo": {
+        "status": "placeholder",
+        "src": null,
+        "sourcePage": "https://scholars.lib.ntu.edu.tw/entities/person/ea2f027e-13ea-4110-bffd-779609996e46",
+        "license": null,
+        "licenseStatus": "not-established",
+        "checkedAt": "2026-12-07",
+        "note": "未确认可复用肖像授权，使用字母占位。",
+        "candidateCount": 0
+      },
+      "profile": {
+        "bio": "儒家学习观、努力道德意义与学业失败",
+        "contribution": "以努力相关信念、归因及道德情绪解释失败后的努力投入。",
+        "sourceURLs": [
+          "https://scholars.lib.ntu.edu.tw/entities/person/ea2f027e-13ea-4110-bffd-779609996e46",
+          "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+          "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+        ],
+        "checkedAt": "2026-12-07",
+        "status": "publication-source-summary"
+      },
+      "recordStatus": "verified",
+      "affiliationReview": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-07",
+        "sourceURLs": [
+          "https://scholars.lib.ntu.edu.tw/entities/person/ea2f027e-13ea-4110-bffd-779609996e46"
+        ],
+        "scope": "大学公开个人档案显示的机构关联；不推断所有研究在此开展。"
+      }
+    },
+    {
+      "id": "chih-fen-wei",
+      "nameEn": "Chih-Fen Wei",
+      "nameZh": "危芷芬",
+      "family": "Wei",
+      "organizationId": "utaipei",
+      "themes": [
+        "beliefs",
+        "moral",
+        "regulation"
+      ],
+      "question": "努力信念、道德评价与学业失败（共同论文）",
+      "website": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+      "methods": [],
+      "orcid": null,
+      "checkedAt": "2026-12-07",
+      "verifiedAffiliations": [],
+      "pastAffiliations": [],
+      "status": "affiliation-pending",
+      "topicVerification": "publication-based",
+      "sources": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+      ],
+      "websiteKind": "publication",
+      "photo": {
+        "status": "placeholder",
+        "src": null,
+        "sourcePage": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "license": null,
+        "licenseStatus": "not-established",
+        "checkedAt": "2026-12-07",
+        "note": "未确认可复用肖像授权，使用字母占位。",
+        "candidateCount": 0
+      },
+      "profile": {
+        "bio": "努力信念、道德评价与学业失败（共同论文）",
+        "contribution": "参与努力信念、教师态度及学业失败研究。",
+        "sourceURLs": [
+          "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+          "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+          "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+        ],
+        "checkedAt": "2026-12-07",
+        "status": "publication-source-summary"
+      },
+      "recordStatus": "pending",
+      "affiliationReview": {
+        "status": "recheck-pending",
+        "checkedAt": "2026-12-07",
+        "sourceURLs": [
+          "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+        ],
+        "scope": "2016、2018论文署名机构，当前任职待核；地图为历史关联示意。"
+      }
+    },
+    {
+      "id": "hsiou-huai-wang",
+      "nameEn": "Hsiou-Huai Wang",
+      "nameZh": "王秀槐",
+      "family": "Wang",
+      "organizationId": "ntu-tw",
+      "themes": [
+        "beliefs",
+        "moral",
+        "regulation"
+      ],
+      "question": "努力评价、教师教育与学业失败（共同论文）",
+      "website": "https://scholars.lib.ntu.edu.tw/entities/person/73c32936-9ac8-4080-9e8a-728a3c6f72a5",
+      "methods": [],
+      "orcid": null,
+      "checkedAt": "2026-12-07",
+      "verifiedAffiliations": [
+        "ntu-tw"
+      ],
+      "pastAffiliations": [],
+      "status": "affiliation-verified",
+      "topicVerification": "publication-based",
+      "sources": [
+        "https://scholars.lib.ntu.edu.tw/entities/person/73c32936-9ac8-4080-9e8a-728a3c6f72a5",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+      ],
+      "websiteKind": "university-or-lab",
+      "photo": {
+        "status": "placeholder",
+        "src": null,
+        "sourcePage": "https://scholars.lib.ntu.edu.tw/entities/person/73c32936-9ac8-4080-9e8a-728a3c6f72a5",
+        "license": null,
+        "licenseStatus": "not-established",
+        "checkedAt": "2026-12-07",
+        "note": "未确认可复用肖像授权，使用字母占位。",
+        "candidateCount": 0
+      },
+      "profile": {
+        "bio": "努力评价、教师教育与学业失败（共同论文）",
+        "contribution": "参与努力道德意义、教师态度与失败应对研究。",
+        "sourceURLs": [
+          "https://scholars.lib.ntu.edu.tw/entities/person/73c32936-9ac8-4080-9e8a-728a3c6f72a5",
+          "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+          "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+        ],
+        "checkedAt": "2026-12-07",
+        "status": "publication-source-summary"
+      },
+      "recordStatus": "verified",
+      "affiliationReview": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-07",
+        "sourceURLs": [
+          "https://scholars.lib.ntu.edu.tw/entities/person/73c32936-9ac8-4080-9e8a-728a3c6f72a5"
+        ],
+        "scope": "大学公开个人档案显示的机构关联；不推断所有研究在此开展。"
+      }
     }
   ],
   "teams": [
@@ -1200,6 +1499,27 @@
       "identityStatus": "name-needs-review",
       "sourceScope": "相关个人或论文来源已保留；实验室正式名称与成员范围仍待专项核实",
       "recordStatus": "pending"
+    },
+    {
+      "id": "chen-fwu-wei-wang",
+      "name": "Chen–Fwu–Wei–Wang · 儒家文化努力信念研究网络",
+      "teamType": "collaboration-network",
+      "memberIds": [
+        "shun-wen-chen",
+        "bih-jen-fwu",
+        "chih-fen-wei",
+        "hsiou-huai-wang"
+      ],
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://doi.org/10.1016/j.tsc.2018.01.004",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "checkedAt": "2026-12-07",
+      "membershipScope": "四位代表性共同作者；跨校合作网络，非正式实验室名册。",
+      "identityStatus": "coauthorship-based",
+      "sourceScope": "按共同发表论文建立的策展合作网络；非官方命名。研究涉及努力的工具性与道德性价值、教师态度、亲子社会化、归因、亏欠感与失败后坚持。",
+      "recordStatus": "verified"
     }
   ],
   "papers": [
@@ -4706,6 +5026,1043 @@
         "text": "Berry, Z., & Lucas, B. J. (2024). How Much Is Enough? The Relationship Between Prosocial Effort and Moral Character Judgments. Personality and Social Psychology Bulletin, 50(5), 659–678. https://doi.org/10.1177/01461672221135954",
         "status": "metadata-complete"
       }
+    },
+    {
+      "id": "fwu-2014-effort-counts",
+      "title": "Effort counts: The moral significance of effort in the patterns of credit assignment on math learning in the Confucian cultural context",
+      "citation": "Fwu et al. (2014)｜Effort counts: The moral significance of effort in the patterns of credit assignment on math learning in the Confucian cultural context",
+      "year": 2014,
+      "originalYear": 2014,
+      "onlineDate": null,
+      "journal": "International Journal of Educational Development",
+      "authors": [
+        {
+          "given": "Bih-Jen",
+          "family": "Fwu"
+        },
+        {
+          "given": "Chih-Fen",
+          "family": "Wei"
+        },
+        {
+          "given": "Shun-Wen",
+          "family": "Chen"
+        },
+        {
+          "given": "Hsiou-Huai",
+          "family": "Wang"
+        }
+      ],
+      "doi": "10.1016/j.ijedudev.2014.07.010",
+      "unverifiedDOI": null,
+      "publicationType": "journal-article",
+      "themes": [
+        "moral",
+        "beliefs"
+      ],
+      "evidenceType": "实证研究",
+      "method": null,
+      "population": null,
+      "outcomes": null,
+      "limitations": "题录核查与摘要/全文核读分开记录；不作因果或跨文化普遍性推断。",
+      "verification": "metadata-verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.ijedudev.2014.07.010",
+        "https://www.sciencedirect.com/science/article/pii/S0738059314000753"
+      ],
+      "checkedAt": "2026-12-07",
+      "importedAt": "2026-12-07",
+      "findingSummary": "努力在数学学习的评价中被赋予道德意义；具体设计与统计结果待全文核读。",
+      "keywords": [
+        "儒家文化",
+        "努力信念",
+        "Confucian cultural context",
+        "moral",
+        "beliefs"
+      ],
+      "researcherIds": [
+        "bih-jen-fwu",
+        "chih-fen-wei",
+        "shun-wen-chen",
+        "hsiou-huai-wang"
+      ],
+      "primaryURL": "https://doi.org/10.1016/j.ijedudev.2014.07.010",
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://doi.org/10.1016/j.ijedudev.2014.07.010",
+            "https://www.sciencedirect.com/science/article/pii/S0738059314000753"
+          ]
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://www.sciencedirect.com/science/article/pii/S0738059314000753"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        }
+      },
+      "researchQuestion": "努力与数学学习中的功劳分配及道德评价有何关系？",
+      "questionStatus": "abstract-based",
+      "summaryBasis": "abstract",
+      "recordStatus": "verified",
+      "theoreticalFramework": null,
+      "sampleLocations": [],
+      "relatedPaperIds": [
+        "chen-2016-teachers-effort",
+        "fwu-2017-self-exertion",
+        "fwu-2017-trapping",
+        "fwu-2018-b3a",
+        "chen-2019-effort-beliefs-count",
+        "wang-chen-2020-parent-effort",
+        "fwu-2021-negative-emotions",
+        "chen-2023-dual-mode"
+      ],
+      "conceptIds": [
+        "moral-effort"
+      ],
+      "bibliography": {
+        "volume": "39",
+        "issue": null,
+        "pages": "157–162",
+        "articleNumber": null,
+        "publisher": null,
+        "sourceURL": "https://www.sciencedirect.com/science/article/pii/S0738059314000753",
+        "checkedAt": "2026-12-07"
+      },
+      "publisherURL": "https://www.sciencedirect.com/science/article/pii/S0738059314000753",
+      "apa": {
+        "text": "Fwu, B.-J., Wei, C.-F., Chen, S.-W., Wang, H.-H. (2014). Effort counts: The moral significance of effort in the patterns of credit assignment on math learning in the Confucian cultural context. International Journal of Educational Development, 39, 157–162. https://doi.org/10.1016/j.ijedudev.2014.07.010",
+        "status": "metadata-complete"
+      },
+      "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
+    },
+    {
+      "id": "chen-2016-teachers-effort",
+      "title": "High-School Teachers’ Beliefs about Effort and Their Attitudes toward Struggling and Smart Students in a Confucian Society",
+      "citation": "Chen et al. (2016)｜High-School Teachers’ Beliefs about Effort and Their Attitudes toward Struggling and Smart Students in a Confucian Society",
+      "year": 2016,
+      "originalYear": 2016,
+      "onlineDate": null,
+      "journal": "Frontiers in Psychology",
+      "authors": [
+        {
+          "given": "Shun-Wen",
+          "family": "Chen"
+        },
+        {
+          "given": "Bih-Jen",
+          "family": "Fwu"
+        },
+        {
+          "given": "Chih-Fen",
+          "family": "Wei"
+        },
+        {
+          "given": "Hsiou-Huai",
+          "family": "Wang"
+        }
+      ],
+      "doi": "10.3389/fpsyg.2016.01366",
+      "unverifiedDOI": null,
+      "publicationType": "journal-article",
+      "themes": [
+        "beliefs",
+        "moral"
+      ],
+      "evidenceType": "实证研究",
+      "method": "教师问卷及情境模拟",
+      "population": "151名高中教师",
+      "outcomes": null,
+      "limitations": "题录核查与摘要/全文核读分开记录；不作因果或跨文化普遍性推断。",
+      "verification": "metadata-verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.01366",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+      ],
+      "checkedAt": "2026-12-07",
+      "importedAt": "2026-12-07",
+      "findingSummary": "区分进步导向与义务导向信念；151名高中教师的情境模拟研究，信念与不同学生的评价态度呈不同关联。",
+      "keywords": [
+        "儒家文化",
+        "努力信念",
+        "Confucian cultural context",
+        "beliefs",
+        "moral"
+      ],
+      "researcherIds": [
+        "shun-wen-chen",
+        "bih-jen-fwu",
+        "chih-fen-wei",
+        "hsiou-huai-wang"
+      ],
+      "primaryURL": "https://doi.org/10.3389/fpsyg.2016.01366",
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://doi.org/10.3389/fpsyg.2016.01366",
+            "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+          ]
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        }
+      },
+      "researchQuestion": "教师的努力信念如何关联对高努力普通表现与低努力优秀表现学生的态度？",
+      "questionStatus": "abstract-based",
+      "summaryBasis": "abstract",
+      "recordStatus": "verified",
+      "theoreticalFramework": null,
+      "sampleLocations": [],
+      "relatedPaperIds": [
+        "fwu-2014-effort-counts",
+        "fwu-2017-self-exertion",
+        "fwu-2017-trapping",
+        "fwu-2018-b3a",
+        "chen-2019-effort-beliefs-count",
+        "wang-chen-2020-parent-effort",
+        "fwu-2021-negative-emotions",
+        "chen-2023-dual-mode"
+      ],
+      "conceptIds": [
+        "effort-ability",
+        "moral-effort",
+        "improvement-effort-belief",
+        "obligation-effort-belief"
+      ],
+      "bibliography": {
+        "volume": "7",
+        "issue": null,
+        "pages": null,
+        "articleNumber": "1366",
+        "publisher": null,
+        "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "checkedAt": "2026-12-07"
+      },
+      "publisherURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+      "apa": {
+        "text": "Chen, S.-W., Fwu, B.-J., Wei, C.-F., Wang, H.-H. (2016). High-School Teachers’ Beliefs about Effort and Their Attitudes toward Struggling and Smart Students in a Confucian Society. Frontiers in Psychology, 7, 1366. https://doi.org/10.3389/fpsyg.2016.01366",
+        "status": "metadata-complete"
+      },
+      "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
+    },
+    {
+      "id": "fwu-2017-self-exertion",
+      "title": "The Mediating Role of Self-Exertion on the Effects of Effort on Learning Virtues and Emotional Distress in Academic Failure in a Confucian Context",
+      "citation": "Fwu et al. (2017)｜The Mediating Role of Self-Exertion on the Effects of Effort on Learning Virtues and Emotional Distress in Academic Failure in a Confucian Context",
+      "year": 2017,
+      "originalYear": 2017,
+      "onlineDate": "2017-01-09",
+      "journal": "Frontiers in Psychology",
+      "authors": [
+        {
+          "given": "Bih-Jen",
+          "family": "Fwu"
+        },
+        {
+          "given": "Shun-Wen",
+          "family": "Chen"
+        },
+        {
+          "given": "Chih-Fen",
+          "family": "Wei"
+        },
+        {
+          "given": "Hsiou-Huai",
+          "family": "Wang"
+        }
+      ],
+      "doi": "10.3389/fpsyg.2016.02047",
+      "unverifiedDOI": null,
+      "publicationType": "journal-article",
+      "themes": [
+        "moral",
+        "regulation"
+      ],
+      "evidenceType": "实证研究",
+      "method": null,
+      "population": null,
+      "outcomes": null,
+      "limitations": "题录核查与摘要/全文核读分开记录；不作因果或跨文化普遍性推断。",
+      "verification": "metadata-verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.02047",
+        "https://pubmed.ncbi.nlm.nih.gov/28119648/"
+      ],
+      "checkedAt": "2026-12-07",
+      "importedAt": "2026-12-07",
+      "findingSummary": null,
+      "keywords": [
+        "儒家文化",
+        "努力信念",
+        "Confucian cultural context",
+        "moral",
+        "regulation"
+      ],
+      "researcherIds": [
+        "bih-jen-fwu",
+        "shun-wen-chen",
+        "chih-fen-wei",
+        "hsiou-huai-wang"
+      ],
+      "primaryURL": "https://doi.org/10.3389/fpsyg.2016.02047",
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://doi.org/10.3389/fpsyg.2016.02047",
+            "https://pubmed.ncbi.nlm.nih.gov/28119648/"
+          ]
+        },
+        "abstract": {
+          "status": "not-reviewed",
+          "checkedAt": null,
+          "sourceURLs": []
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        }
+      },
+      "researchQuestion": "自我尽力如何关联学业失败中的努力、学习美德及情绪困扰？",
+      "questionStatus": "title-based",
+      "summaryBasis": "none",
+      "recordStatus": "verified",
+      "theoreticalFramework": null,
+      "sampleLocations": [],
+      "relatedPaperIds": [
+        "fwu-2014-effort-counts",
+        "chen-2016-teachers-effort",
+        "fwu-2017-trapping",
+        "fwu-2018-b3a",
+        "chen-2019-effort-beliefs-count",
+        "wang-chen-2020-parent-effort",
+        "fwu-2021-negative-emotions",
+        "chen-2023-dual-mode"
+      ],
+      "conceptIds": [
+        "moral-effort",
+        "effort-behavior"
+      ],
+      "bibliography": {
+        "volume": "7",
+        "issue": null,
+        "pages": null,
+        "articleNumber": "2047",
+        "publisher": null,
+        "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/28119648/",
+        "checkedAt": "2026-12-07"
+      },
+      "publisherURL": "https://pubmed.ncbi.nlm.nih.gov/28119648/",
+      "apa": {
+        "text": "Fwu, B.-J., Chen, S.-W., Wei, C.-F., Wang, H.-H. (2017). The Mediating Role of Self-Exertion on the Effects of Effort on Learning Virtues and Emotional Distress in Academic Failure in a Confucian Context. Frontiers in Psychology, 7, 2047. https://doi.org/10.3389/fpsyg.2016.02047",
+        "status": "metadata-complete"
+      },
+      "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
+    },
+    {
+      "id": "fwu-2017-trapping",
+      "title": "‘Feeling bad’ or ‘being bad?’ The trapping effect of effort in academic failure in a Confucian cultural context",
+      "citation": "Fwu et al. (2017)｜‘Feeling bad’ or ‘being bad?’ The trapping effect of effort in academic failure in a Confucian cultural context",
+      "year": 2017,
+      "originalYear": 2017,
+      "onlineDate": null,
+      "journal": "Educational Psychology",
+      "authors": [
+        {
+          "given": "Bih-Jen",
+          "family": "Fwu"
+        },
+        {
+          "given": "Hsiou-Huai",
+          "family": "Wang"
+        },
+        {
+          "given": "Shun-Wen",
+          "family": "Chen"
+        },
+        {
+          "given": "Chih-Fen",
+          "family": "Wei"
+        }
+      ],
+      "doi": "10.1080/01443410.2016.1152355",
+      "unverifiedDOI": null,
+      "publicationType": "journal-article",
+      "themes": [
+        "moral",
+        "regulation"
+      ],
+      "evidenceType": "实证研究",
+      "method": null,
+      "population": null,
+      "outcomes": null,
+      "limitations": "题录核查与摘要/全文核读分开记录；不作因果或跨文化普遍性推断。",
+      "verification": "metadata-verified",
+      "sourceURLs": [
+        "https://doi.org/10.1080/01443410.2016.1152355",
+        "https://www.tandfonline.com/doi/full/10.1080/01443410.2016.1152355"
+      ],
+      "checkedAt": "2026-12-07",
+      "importedAt": "2026-12-07",
+      "findingSummary": null,
+      "keywords": [
+        "儒家文化",
+        "努力信念",
+        "Confucian cultural context",
+        "moral",
+        "regulation"
+      ],
+      "researcherIds": [
+        "bih-jen-fwu",
+        "hsiou-huai-wang",
+        "shun-wen-chen",
+        "chih-fen-wei"
+      ],
+      "primaryURL": "https://doi.org/10.1080/01443410.2016.1152355",
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://doi.org/10.1080/01443410.2016.1152355",
+            "https://www.tandfonline.com/doi/full/10.1080/01443410.2016.1152355"
+          ]
+        },
+        "abstract": {
+          "status": "not-reviewed",
+          "checkedAt": null,
+          "sourceURLs": []
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        }
+      },
+      "researchQuestion": "努力后反复学业失败可能产生怎样的心理困境？",
+      "questionStatus": "title-based",
+      "summaryBasis": "none",
+      "recordStatus": "verified",
+      "theoreticalFramework": null,
+      "sampleLocations": [],
+      "relatedPaperIds": [
+        "fwu-2014-effort-counts",
+        "chen-2016-teachers-effort",
+        "fwu-2017-self-exertion",
+        "fwu-2018-b3a",
+        "chen-2019-effort-beliefs-count",
+        "wang-chen-2020-parent-effort",
+        "fwu-2021-negative-emotions",
+        "chen-2023-dual-mode"
+      ],
+      "conceptIds": [
+        "moral-effort",
+        "effort-behavior"
+      ],
+      "bibliography": {
+        "volume": "37",
+        "issue": "4",
+        "pages": "506–519",
+        "articleNumber": null,
+        "publisher": null,
+        "sourceURL": "https://www.tandfonline.com/doi/full/10.1080/01443410.2016.1152355",
+        "checkedAt": "2026-12-07"
+      },
+      "publisherURL": "https://www.tandfonline.com/doi/full/10.1080/01443410.2016.1152355",
+      "apa": {
+        "text": "Fwu, B.-J., Wang, H.-H., Chen, S.-W., Wei, C.-F. (2017). ‘Feeling bad’ or ‘being bad?’ The trapping effect of effort in academic failure in a Confucian cultural context. Educational Psychology, 37(4), 506–519. https://doi.org/10.1080/01443410.2016.1152355",
+        "status": "metadata-complete"
+      },
+      "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
+    },
+    {
+      "id": "fwu-2018-b3a",
+      "title": "I believe; therefore, I work harder: The significance of reflective thinking on effort-making in academic failure in a Confucian-heritage cultural context",
+      "citation": "Fwu et al. (2018)｜I believe; therefore, I work harder: The significance of reflective thinking on effort-making in academic failure in a Confucian-heritage cultural context",
+      "year": 2018,
+      "originalYear": 2018,
+      "onlineDate": null,
+      "journal": "Thinking Skills and Creativity",
+      "authors": [
+        {
+          "given": "Bih-Jen",
+          "family": "Fwu"
+        },
+        {
+          "given": "Shun-Wen",
+          "family": "Chen"
+        },
+        {
+          "given": "Chih-Fen",
+          "family": "Wei"
+        },
+        {
+          "given": "Hsiou-Huai",
+          "family": "Wang"
+        }
+      ],
+      "doi": "10.1016/j.tsc.2018.01.004",
+      "unverifiedDOI": null,
+      "publicationType": "journal-article",
+      "themes": [
+        "beliefs",
+        "moral",
+        "regulation"
+      ],
+      "evidenceType": "实证研究",
+      "method": "单次回溯性自陈问卷；CFA与SEM",
+      "population": "281名高一学生",
+      "outcomes": "失败归因、对父母及自己的亏欠感、后续努力投入",
+      "limitations": "同次测量，无法建立时间先后与因果关系；未直接验证文化差异。",
+      "verification": "metadata-verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.tsc.2018.01.004",
+        "https://www.sciencedirect.com/science/article/pii/S1871187117301517"
+      ],
+      "checkedAt": "2026-12-07",
+      "importedAt": "2026-12-07",
+      "findingSummary": "281名高一学生的回溯性自陈与SEM研究；进步导向信念经努力不足归因与亏欠感关联努力投入，义务导向信念另有直接关联。",
+      "keywords": [
+        "儒家文化",
+        "努力信念",
+        "Confucian cultural context",
+        "beliefs",
+        "moral",
+        "regulation"
+      ],
+      "researcherIds": [
+        "bih-jen-fwu",
+        "shun-wen-chen",
+        "chih-fen-wei",
+        "hsiou-huai-wang"
+      ],
+      "primaryURL": "https://doi.org/10.1016/j.tsc.2018.01.004",
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://doi.org/10.1016/j.tsc.2018.01.004",
+            "https://www.sciencedirect.com/science/article/pii/S1871187117301517"
+          ]
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://www.sciencedirect.com/science/article/pii/S1871187117301517"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        }
+      },
+      "researchQuestion": "两种努力信念如何通过归因与亏欠感关联失败后的持续努力？",
+      "questionStatus": "abstract-based",
+      "summaryBasis": "abstract",
+      "recordStatus": "verified",
+      "theoreticalFramework": "B-3A（信念—归因—情绪—行为）",
+      "sampleLocations": [],
+      "relatedPaperIds": [
+        "fwu-2014-effort-counts",
+        "chen-2016-teachers-effort",
+        "fwu-2017-self-exertion",
+        "fwu-2017-trapping",
+        "chen-2019-effort-beliefs-count",
+        "wang-chen-2020-parent-effort",
+        "fwu-2021-negative-emotions",
+        "chen-2023-dual-mode"
+      ],
+      "conceptIds": [
+        "effort-ability",
+        "effort-behavior",
+        "improvement-effort-belief",
+        "obligation-effort-belief",
+        "effort-indebtedness",
+        "effort-b3a",
+        "vertical-achievement-goal"
+      ],
+      "bibliography": {
+        "volume": "30",
+        "issue": null,
+        "pages": "19–30",
+        "articleNumber": null,
+        "publisher": null,
+        "sourceURL": "https://www.sciencedirect.com/science/article/pii/S1871187117301517",
+        "checkedAt": "2026-12-07"
+      },
+      "publisherURL": "https://www.sciencedirect.com/science/article/pii/S1871187117301517",
+      "apa": {
+        "text": "Fwu, B.-J., Chen, S.-W., Wei, C.-F., Wang, H.-H. (2018). I believe; therefore, I work harder: The significance of reflective thinking on effort-making in academic failure in a Confucian-heritage cultural context. Thinking Skills and Creativity, 30, 19–30. https://doi.org/10.1016/j.tsc.2018.01.004",
+        "status": "metadata-complete"
+      },
+      "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
+    },
+    {
+      "id": "chen-2019-effort-beliefs-count",
+      "title": "Effort beliefs count: The predictive effects of effort beliefs on students’ emotion, attribution, and behavior toward academic failure in a Confucian cultural context",
+      "citation": "Chen et al. (2019)｜Effort beliefs count: The predictive effects of effort beliefs on students’ emotion, attribution, and behavior toward academic failure in a Confucian cultural context",
+      "year": 2019,
+      "originalYear": 2019,
+      "onlineDate": null,
+      "journal": "Asian Education Miracles: In Search of Sociocultural and Psychological Explanations",
+      "authors": [
+        {
+          "given": "Shun-Wen",
+          "family": "Chen"
+        },
+        {
+          "given": "Bih-Jen",
+          "family": "Fwu"
+        },
+        {
+          "given": "Chih-Fen",
+          "family": "Wei"
+        },
+        {
+          "given": "Hsiou-Huai",
+          "family": "Wang"
+        }
+      ],
+      "doi": null,
+      "unverifiedDOI": null,
+      "publicationType": "book-chapter",
+      "themes": [
+        "beliefs",
+        "moral",
+        "regulation"
+      ],
+      "evidenceType": "书章（题录核查）",
+      "method": null,
+      "population": null,
+      "outcomes": null,
+      "limitations": "书章；题录来源已定位，编辑、页码或DOI缺失字段待补；不视为新期刊实证论文。",
+      "verification": "metadata-verified",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "checkedAt": "2026-12-07",
+      "importedAt": "2026-12-07",
+      "findingSummary": null,
+      "keywords": [
+        "儒家文化",
+        "努力信念",
+        "Confucian cultural context",
+        "beliefs",
+        "moral",
+        "regulation"
+      ],
+      "researcherIds": [
+        "shun-wen-chen",
+        "bih-jen-fwu",
+        "chih-fen-wei",
+        "hsiou-huai-wang"
+      ],
+      "primaryURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full",
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+          ]
+        },
+        "abstract": {
+          "status": "not-reviewed",
+          "checkedAt": null,
+          "sourceURLs": []
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        }
+      },
+      "researchQuestion": "努力信念如何关联大学生失败后的情绪、归因与行为？",
+      "questionStatus": "title-based",
+      "summaryBasis": "none",
+      "recordStatus": "verified",
+      "theoreticalFramework": null,
+      "sampleLocations": [],
+      "relatedPaperIds": [
+        "fwu-2014-effort-counts",
+        "chen-2016-teachers-effort",
+        "fwu-2017-self-exertion",
+        "fwu-2017-trapping",
+        "fwu-2018-b3a",
+        "wang-chen-2020-parent-effort",
+        "fwu-2021-negative-emotions",
+        "chen-2023-dual-mode"
+      ],
+      "conceptIds": [
+        "improvement-effort-belief",
+        "obligation-effort-belief",
+        "effort-b3a"
+      ],
+      "bibliography": {
+        "volume": null,
+        "issue": null,
+        "pages": "207–221",
+        "articleNumber": null,
+        "publisher": null,
+        "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full",
+        "checkedAt": "2026-12-07"
+      },
+      "publisherURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full",
+      "apa": {
+        "text": "Chen, S.-W., Fwu, B.-J., Wei, C.-F., Wang, H.-H. (2019). Effort beliefs count: The predictive effects of effort beliefs on students’ emotion, attribution, and behavior toward academic failure in a Confucian cultural context. Asian Education Miracles: In Search of Sociocultural and Psychological Explanations, 207–221. ",
+        "status": "incomplete"
+      },
+      "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
+    },
+    {
+      "id": "wang-chen-2020-parent-effort",
+      "title": "The predictive effects of parents’ beliefs about effort on their children’s learning engagement: Two mediated models",
+      "citation": "Wang & Chen (2020)｜The predictive effects of parents’ beliefs about effort on their children’s learning engagement: Two mediated models",
+      "year": 2020,
+      "originalYear": 2020,
+      "onlineDate": null,
+      "journal": "Indigenous Psychological Research in Chinese Societies",
+      "authors": [
+        {
+          "given": "Kuan-Hua",
+          "family": "Wang"
+        },
+        {
+          "given": "Shun-Wen",
+          "family": "Chen"
+        }
+      ],
+      "doi": "10.6254/IPRCS.202012_(54).0002",
+      "unverifiedDOI": null,
+      "publicationType": "journal-article",
+      "themes": [
+        "beliefs",
+        "moral",
+        "regulation"
+      ],
+      "evidenceType": "实证研究",
+      "method": "亲子配对问卷及SEM",
+      "population": "266对父母与小学生",
+      "outcomes": null,
+      "limitations": "题录核查与摘要/全文核读分开记录；不作因果或跨文化普遍性推断。",
+      "verification": "metadata-verified",
+      "sourceURLs": [
+        "https://doi.org/10.6254/IPRCS.202012_(54).0002",
+        "https://lawdata.com.tw/tw/detail.aspx?no=592"
+      ],
+      "checkedAt": "2026-12-07",
+      "importedAt": "2026-12-07",
+      "findingSummary": "266对亲子；儿童感知的父母努力信念与自身相应信念相关；义务导向信念与投入正相关，进步导向信念与投入未显著相关。",
+      "keywords": [
+        "儒家文化",
+        "努力信念",
+        "Confucian cultural context",
+        "beliefs",
+        "moral",
+        "regulation"
+      ],
+      "researcherIds": [
+        "shun-wen-chen"
+      ],
+      "primaryURL": "https://doi.org/10.6254/IPRCS.202012_(54).0002",
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://doi.org/10.6254/IPRCS.202012_(54).0002",
+            "https://lawdata.com.tw/tw/detail.aspx?no=592"
+          ]
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://lawdata.com.tw/tw/detail.aspx?no=592"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        }
+      },
+      "researchQuestion": "父母的努力信念如何通过儿童感知及自身努力信念关联学习投入？",
+      "questionStatus": "abstract-based",
+      "summaryBasis": "abstract",
+      "recordStatus": "verified",
+      "theoreticalFramework": null,
+      "sampleLocations": [],
+      "relatedPaperIds": [
+        "fwu-2014-effort-counts",
+        "chen-2016-teachers-effort",
+        "fwu-2017-self-exertion",
+        "fwu-2017-trapping",
+        "fwu-2018-b3a",
+        "chen-2019-effort-beliefs-count",
+        "fwu-2021-negative-emotions",
+        "chen-2023-dual-mode"
+      ],
+      "conceptIds": [
+        "improvement-effort-belief",
+        "obligation-effort-belief",
+        "vertical-achievement-goal",
+        "effort-behavior"
+      ],
+      "bibliography": {
+        "volume": "54",
+        "issue": null,
+        "pages": "63–111",
+        "articleNumber": null,
+        "publisher": null,
+        "sourceURL": "https://lawdata.com.tw/tw/detail.aspx?no=592",
+        "checkedAt": "2026-12-07"
+      },
+      "publisherURL": "https://lawdata.com.tw/tw/detail.aspx?no=592",
+      "apa": {
+        "text": "Wang, K.-H., Chen, S.-W. (2020). The predictive effects of parents’ beliefs about effort on their children’s learning engagement: Two mediated models. Indigenous Psychological Research in Chinese Societies, 54, 63–111. https://doi.org/10.6254/IPRCS.202012_(54).0002",
+        "status": "metadata-complete"
+      },
+      "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
+    },
+    {
+      "id": "fwu-2021-negative-emotions",
+      "title": "To work hard or not? The conflicting effects of negative emotions on persistence after academic failure in a Confucian heritage cultural context",
+      "citation": "Fwu et al. (2021)｜To work hard or not? The conflicting effects of negative emotions on persistence after academic failure in a Confucian heritage cultural context",
+      "year": 2021,
+      "originalYear": 2021,
+      "onlineDate": null,
+      "journal": "Emotions in Learning, Teaching, and Leadership: Asian Perspectives",
+      "authors": [
+        {
+          "given": "Bih-Jen",
+          "family": "Fwu"
+        },
+        {
+          "given": "Chih-Fen",
+          "family": "Wei"
+        },
+        {
+          "given": "Shun-Wen",
+          "family": "Chen"
+        },
+        {
+          "given": "Hsiou-Huai",
+          "family": "Wang"
+        }
+      ],
+      "doi": "10.4324/9780429353581-1",
+      "unverifiedDOI": null,
+      "publicationType": "book-chapter",
+      "themes": [
+        "moral",
+        "regulation"
+      ],
+      "evidenceType": "书章（题录核查）",
+      "method": null,
+      "population": null,
+      "outcomes": null,
+      "limitations": "书章；题录来源已定位，编辑、页码或DOI缺失字段待补；不视为新期刊实证论文。",
+      "verification": "metadata-verified",
+      "sourceURLs": [
+        "https://doi.org/10.4324/9780429353581-1",
+        "https://scholars.lib.ntu.edu.tw/entities/publication/1003a50b-3562-4228-bedb-e6dccd767ee8"
+      ],
+      "checkedAt": "2026-12-07",
+      "importedAt": "2026-12-07",
+      "findingSummary": null,
+      "keywords": [
+        "儒家文化",
+        "努力信念",
+        "Confucian cultural context",
+        "moral",
+        "regulation"
+      ],
+      "researcherIds": [
+        "bih-jen-fwu",
+        "chih-fen-wei",
+        "shun-wen-chen",
+        "hsiou-huai-wang"
+      ],
+      "primaryURL": "https://doi.org/10.4324/9780429353581-1",
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://doi.org/10.4324/9780429353581-1",
+            "https://scholars.lib.ntu.edu.tw/entities/publication/1003a50b-3562-4228-bedb-e6dccd767ee8"
+          ]
+        },
+        "abstract": {
+          "status": "not-reviewed",
+          "checkedAt": null,
+          "sourceURLs": []
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        }
+      },
+      "researchQuestion": null,
+      "questionStatus": "pending",
+      "summaryBasis": "none",
+      "recordStatus": "verified",
+      "theoreticalFramework": null,
+      "sampleLocations": [],
+      "relatedPaperIds": [
+        "fwu-2014-effort-counts",
+        "chen-2016-teachers-effort",
+        "fwu-2017-self-exertion",
+        "fwu-2017-trapping",
+        "fwu-2018-b3a",
+        "chen-2019-effort-beliefs-count",
+        "wang-chen-2020-parent-effort",
+        "chen-2023-dual-mode"
+      ],
+      "conceptIds": [
+        "effort-indebtedness",
+        "effort-behavior"
+      ],
+      "bibliography": {
+        "volume": null,
+        "issue": null,
+        "pages": null,
+        "articleNumber": null,
+        "publisher": null,
+        "sourceURL": "https://scholars.lib.ntu.edu.tw/entities/publication/1003a50b-3562-4228-bedb-e6dccd767ee8",
+        "checkedAt": "2026-12-07"
+      },
+      "publisherURL": "https://scholars.lib.ntu.edu.tw/entities/publication/1003a50b-3562-4228-bedb-e6dccd767ee8",
+      "apa": {
+        "text": "Fwu, B.-J., Wei, C.-F., Chen, S.-W., Wang, H.-H. (2021). To work hard or not? The conflicting effects of negative emotions on persistence after academic failure in a Confucian heritage cultural context. Emotions in Learning, Teaching, and Leadership: Asian Perspectives. https://doi.org/10.4324/9780429353581-1",
+        "status": "incomplete"
+      },
+      "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
+    },
+    {
+      "id": "chen-2023-dual-mode",
+      "title": "Learning motivations and effort beliefs in Confucian cultural context: A dual-mode theoretical framework of achievement goal",
+      "citation": "Chen (2023)｜Learning motivations and effort beliefs in Confucian cultural context: A dual-mode theoretical framework of achievement goal",
+      "year": 2023,
+      "originalYear": 2023,
+      "onlineDate": "2023-02-02",
+      "journal": "Frontiers in Psychology",
+      "authors": [
+        {
+          "given": "Shun-Wen",
+          "family": "Chen"
+        }
+      ],
+      "doi": "10.3389/fpsyg.2023.1058456",
+      "unverifiedDOI": null,
+      "publicationType": "journal-article",
+      "themes": [
+        "beliefs",
+        "moral",
+        "regulation"
+      ],
+      "evidenceType": "理论整合",
+      "method": null,
+      "population": null,
+      "outcomes": null,
+      "limitations": "题录核查与摘要/全文核读分开记录；不作因果或跨文化普遍性推断。",
+      "verification": "metadata-verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2023.1058456",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "checkedAt": "2026-12-07",
+      "importedAt": "2026-12-07",
+      "findingSummary": "理论整合：区分个人目标与垂直目标，讨论努力进步观、义务观及家庭和学校社会化；不是新增独立实验。",
+      "keywords": [
+        "儒家文化",
+        "努力信念",
+        "Confucian cultural context",
+        "beliefs",
+        "moral",
+        "regulation"
+      ],
+      "researcherIds": [
+        "shun-wen-chen"
+      ],
+      "primaryURL": "https://doi.org/10.3389/fpsyg.2023.1058456",
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://doi.org/10.3389/fpsyg.2023.1058456",
+            "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+          ]
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-07",
+          "sourceURLs": [
+            "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        }
+      },
+      "researchQuestion": "如何以双模式成就目标框架理解儒家文化中的学习动机与努力信念？",
+      "questionStatus": "abstract-based",
+      "summaryBasis": "abstract",
+      "recordStatus": "verified",
+      "theoreticalFramework": "双模式成就目标理论",
+      "sampleLocations": [],
+      "relatedPaperIds": [
+        "fwu-2014-effort-counts",
+        "chen-2016-teachers-effort",
+        "fwu-2017-self-exertion",
+        "fwu-2017-trapping",
+        "fwu-2018-b3a",
+        "chen-2019-effort-beliefs-count",
+        "wang-chen-2020-parent-effort",
+        "fwu-2021-negative-emotions"
+      ],
+      "conceptIds": [
+        "improvement-effort-belief",
+        "obligation-effort-belief",
+        "vertical-achievement-goal",
+        "effort-indebtedness",
+        "effort-b3a"
+      ],
+      "bibliography": {
+        "volume": "14",
+        "issue": null,
+        "pages": null,
+        "articleNumber": "1058456",
+        "publisher": null,
+        "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full",
+        "checkedAt": "2026-12-07"
+      },
+      "publisherURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full",
+      "apa": {
+        "text": "Chen, S.-W. (2023). Learning motivations and effort beliefs in Confucian cultural context: A dual-mode theoretical framework of achievement goal. Frontiers in Psychology, 14, 1058456. https://doi.org/10.3389/fpsyg.2023.1058456",
+        "status": "metadata-complete"
+      },
+      "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
     }
   ],
   "relations": [
@@ -5260,6 +6617,702 @@
       ],
       "checkedAt": "2026-11-14",
       "provenanceNote": "编辑概念关联：挑战寻求、坚持与实际学习成效需要分开测量；不表示已验证的因果路径或理论继承。"
+    },
+    {
+      "id": "fwu-2014-effort-counts-coauthor-0-1",
+      "from": "bih-jen-fwu",
+      "to": "chih-fen-wei",
+      "kind": "coauthor",
+      "paperId": "fwu-2014-effort-counts",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.ijedudev.2014.07.010",
+        "https://www.sciencedirect.com/science/article/pii/S0738059314000753"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2014-effort-counts-coauthor-0-2",
+      "from": "bih-jen-fwu",
+      "to": "shun-wen-chen",
+      "kind": "coauthor",
+      "paperId": "fwu-2014-effort-counts",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.ijedudev.2014.07.010",
+        "https://www.sciencedirect.com/science/article/pii/S0738059314000753"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2014-effort-counts-coauthor-0-3",
+      "from": "bih-jen-fwu",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "fwu-2014-effort-counts",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.ijedudev.2014.07.010",
+        "https://www.sciencedirect.com/science/article/pii/S0738059314000753"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2014-effort-counts-coauthor-1-2",
+      "from": "chih-fen-wei",
+      "to": "shun-wen-chen",
+      "kind": "coauthor",
+      "paperId": "fwu-2014-effort-counts",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.ijedudev.2014.07.010",
+        "https://www.sciencedirect.com/science/article/pii/S0738059314000753"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2014-effort-counts-coauthor-1-3",
+      "from": "chih-fen-wei",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "fwu-2014-effort-counts",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.ijedudev.2014.07.010",
+        "https://www.sciencedirect.com/science/article/pii/S0738059314000753"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2014-effort-counts-coauthor-2-3",
+      "from": "shun-wen-chen",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "fwu-2014-effort-counts",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.ijedudev.2014.07.010",
+        "https://www.sciencedirect.com/science/article/pii/S0738059314000753"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "chen-2016-teachers-effort-coauthor-0-1",
+      "from": "shun-wen-chen",
+      "to": "bih-jen-fwu",
+      "kind": "coauthor",
+      "paperId": "chen-2016-teachers-effort",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.01366",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "chen-2016-teachers-effort-coauthor-0-2",
+      "from": "shun-wen-chen",
+      "to": "chih-fen-wei",
+      "kind": "coauthor",
+      "paperId": "chen-2016-teachers-effort",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.01366",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "chen-2016-teachers-effort-coauthor-0-3",
+      "from": "shun-wen-chen",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "chen-2016-teachers-effort",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.01366",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "chen-2016-teachers-effort-coauthor-1-2",
+      "from": "bih-jen-fwu",
+      "to": "chih-fen-wei",
+      "kind": "coauthor",
+      "paperId": "chen-2016-teachers-effort",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.01366",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "chen-2016-teachers-effort-coauthor-1-3",
+      "from": "bih-jen-fwu",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "chen-2016-teachers-effort",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.01366",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "chen-2016-teachers-effort-coauthor-2-3",
+      "from": "chih-fen-wei",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "chen-2016-teachers-effort",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.01366",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2017-self-exertion-coauthor-0-1",
+      "from": "bih-jen-fwu",
+      "to": "shun-wen-chen",
+      "kind": "coauthor",
+      "paperId": "fwu-2017-self-exertion",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.02047",
+        "https://pubmed.ncbi.nlm.nih.gov/28119648/"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2017-self-exertion-coauthor-0-2",
+      "from": "bih-jen-fwu",
+      "to": "chih-fen-wei",
+      "kind": "coauthor",
+      "paperId": "fwu-2017-self-exertion",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.02047",
+        "https://pubmed.ncbi.nlm.nih.gov/28119648/"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2017-self-exertion-coauthor-0-3",
+      "from": "bih-jen-fwu",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "fwu-2017-self-exertion",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.02047",
+        "https://pubmed.ncbi.nlm.nih.gov/28119648/"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2017-self-exertion-coauthor-1-2",
+      "from": "shun-wen-chen",
+      "to": "chih-fen-wei",
+      "kind": "coauthor",
+      "paperId": "fwu-2017-self-exertion",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.02047",
+        "https://pubmed.ncbi.nlm.nih.gov/28119648/"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2017-self-exertion-coauthor-1-3",
+      "from": "shun-wen-chen",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "fwu-2017-self-exertion",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.02047",
+        "https://pubmed.ncbi.nlm.nih.gov/28119648/"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2017-self-exertion-coauthor-2-3",
+      "from": "chih-fen-wei",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "fwu-2017-self-exertion",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.02047",
+        "https://pubmed.ncbi.nlm.nih.gov/28119648/"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2017-trapping-coauthor-0-1",
+      "from": "bih-jen-fwu",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "fwu-2017-trapping",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1080/01443410.2016.1152355",
+        "https://www.tandfonline.com/doi/full/10.1080/01443410.2016.1152355"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2017-trapping-coauthor-0-2",
+      "from": "bih-jen-fwu",
+      "to": "shun-wen-chen",
+      "kind": "coauthor",
+      "paperId": "fwu-2017-trapping",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1080/01443410.2016.1152355",
+        "https://www.tandfonline.com/doi/full/10.1080/01443410.2016.1152355"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2017-trapping-coauthor-0-3",
+      "from": "bih-jen-fwu",
+      "to": "chih-fen-wei",
+      "kind": "coauthor",
+      "paperId": "fwu-2017-trapping",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1080/01443410.2016.1152355",
+        "https://www.tandfonline.com/doi/full/10.1080/01443410.2016.1152355"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2017-trapping-coauthor-1-2",
+      "from": "hsiou-huai-wang",
+      "to": "shun-wen-chen",
+      "kind": "coauthor",
+      "paperId": "fwu-2017-trapping",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1080/01443410.2016.1152355",
+        "https://www.tandfonline.com/doi/full/10.1080/01443410.2016.1152355"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2017-trapping-coauthor-1-3",
+      "from": "hsiou-huai-wang",
+      "to": "chih-fen-wei",
+      "kind": "coauthor",
+      "paperId": "fwu-2017-trapping",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1080/01443410.2016.1152355",
+        "https://www.tandfonline.com/doi/full/10.1080/01443410.2016.1152355"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2017-trapping-coauthor-2-3",
+      "from": "shun-wen-chen",
+      "to": "chih-fen-wei",
+      "kind": "coauthor",
+      "paperId": "fwu-2017-trapping",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1080/01443410.2016.1152355",
+        "https://www.tandfonline.com/doi/full/10.1080/01443410.2016.1152355"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2018-b3a-coauthor-0-1",
+      "from": "bih-jen-fwu",
+      "to": "shun-wen-chen",
+      "kind": "coauthor",
+      "paperId": "fwu-2018-b3a",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.tsc.2018.01.004",
+        "https://www.sciencedirect.com/science/article/pii/S1871187117301517"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2018-b3a-coauthor-0-2",
+      "from": "bih-jen-fwu",
+      "to": "chih-fen-wei",
+      "kind": "coauthor",
+      "paperId": "fwu-2018-b3a",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.tsc.2018.01.004",
+        "https://www.sciencedirect.com/science/article/pii/S1871187117301517"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2018-b3a-coauthor-0-3",
+      "from": "bih-jen-fwu",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "fwu-2018-b3a",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.tsc.2018.01.004",
+        "https://www.sciencedirect.com/science/article/pii/S1871187117301517"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2018-b3a-coauthor-1-2",
+      "from": "shun-wen-chen",
+      "to": "chih-fen-wei",
+      "kind": "coauthor",
+      "paperId": "fwu-2018-b3a",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.tsc.2018.01.004",
+        "https://www.sciencedirect.com/science/article/pii/S1871187117301517"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2018-b3a-coauthor-1-3",
+      "from": "shun-wen-chen",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "fwu-2018-b3a",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.tsc.2018.01.004",
+        "https://www.sciencedirect.com/science/article/pii/S1871187117301517"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2018-b3a-coauthor-2-3",
+      "from": "chih-fen-wei",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "fwu-2018-b3a",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.tsc.2018.01.004",
+        "https://www.sciencedirect.com/science/article/pii/S1871187117301517"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "chen-2019-effort-beliefs-count-coauthor-0-1",
+      "from": "shun-wen-chen",
+      "to": "bih-jen-fwu",
+      "kind": "coauthor",
+      "paperId": "chen-2019-effort-beliefs-count",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "chen-2019-effort-beliefs-count-coauthor-0-2",
+      "from": "shun-wen-chen",
+      "to": "chih-fen-wei",
+      "kind": "coauthor",
+      "paperId": "chen-2019-effort-beliefs-count",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "chen-2019-effort-beliefs-count-coauthor-0-3",
+      "from": "shun-wen-chen",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "chen-2019-effort-beliefs-count",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "chen-2019-effort-beliefs-count-coauthor-1-2",
+      "from": "bih-jen-fwu",
+      "to": "chih-fen-wei",
+      "kind": "coauthor",
+      "paperId": "chen-2019-effort-beliefs-count",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "chen-2019-effort-beliefs-count-coauthor-1-3",
+      "from": "bih-jen-fwu",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "chen-2019-effort-beliefs-count",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "chen-2019-effort-beliefs-count-coauthor-2-3",
+      "from": "chih-fen-wei",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "chen-2019-effort-beliefs-count",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2021-negative-emotions-coauthor-0-1",
+      "from": "bih-jen-fwu",
+      "to": "chih-fen-wei",
+      "kind": "coauthor",
+      "paperId": "fwu-2021-negative-emotions",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.4324/9780429353581-1",
+        "https://scholars.lib.ntu.edu.tw/entities/publication/1003a50b-3562-4228-bedb-e6dccd767ee8"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2021-negative-emotions-coauthor-0-2",
+      "from": "bih-jen-fwu",
+      "to": "shun-wen-chen",
+      "kind": "coauthor",
+      "paperId": "fwu-2021-negative-emotions",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.4324/9780429353581-1",
+        "https://scholars.lib.ntu.edu.tw/entities/publication/1003a50b-3562-4228-bedb-e6dccd767ee8"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2021-negative-emotions-coauthor-0-3",
+      "from": "bih-jen-fwu",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "fwu-2021-negative-emotions",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.4324/9780429353581-1",
+        "https://scholars.lib.ntu.edu.tw/entities/publication/1003a50b-3562-4228-bedb-e6dccd767ee8"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2021-negative-emotions-coauthor-1-2",
+      "from": "chih-fen-wei",
+      "to": "shun-wen-chen",
+      "kind": "coauthor",
+      "paperId": "fwu-2021-negative-emotions",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.4324/9780429353581-1",
+        "https://scholars.lib.ntu.edu.tw/entities/publication/1003a50b-3562-4228-bedb-e6dccd767ee8"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2021-negative-emotions-coauthor-1-3",
+      "from": "chih-fen-wei",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "fwu-2021-negative-emotions",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.4324/9780429353581-1",
+        "https://scholars.lib.ntu.edu.tw/entities/publication/1003a50b-3562-4228-bedb-e6dccd767ee8"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "fwu-2021-negative-emotions-coauthor-2-3",
+      "from": "shun-wen-chen",
+      "to": "hsiou-huai-wang",
+      "kind": "coauthor",
+      "paperId": "fwu-2021-negative-emotions",
+      "verification": "verified",
+      "sourceURLs": [
+        "https://doi.org/10.4324/9780429353581-1",
+        "https://scholars.lib.ntu.edu.tw/entities/publication/1003a50b-3562-4228-bedb-e6dccd767ee8"
+      ],
+      "recordStatus": "verified"
+    },
+    {
+      "id": "shun-wen-chen-beliefs",
+      "from": "shun-wen-chen",
+      "to": "beliefs",
+      "kind": "theme",
+      "verification": "curated",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "provenanceNote": "策展主题关联，不代表官方分类。",
+      "recordStatus": "draft"
+    },
+    {
+      "id": "shun-wen-chen-moral",
+      "from": "shun-wen-chen",
+      "to": "moral",
+      "kind": "theme",
+      "verification": "curated",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "provenanceNote": "策展主题关联，不代表官方分类。",
+      "recordStatus": "draft"
+    },
+    {
+      "id": "shun-wen-chen-regulation",
+      "from": "shun-wen-chen",
+      "to": "regulation",
+      "kind": "theme",
+      "verification": "curated",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "provenanceNote": "策展主题关联，不代表官方分类。",
+      "recordStatus": "draft"
+    },
+    {
+      "id": "bih-jen-fwu-beliefs",
+      "from": "bih-jen-fwu",
+      "to": "beliefs",
+      "kind": "theme",
+      "verification": "curated",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "provenanceNote": "策展主题关联，不代表官方分类。",
+      "recordStatus": "draft"
+    },
+    {
+      "id": "bih-jen-fwu-moral",
+      "from": "bih-jen-fwu",
+      "to": "moral",
+      "kind": "theme",
+      "verification": "curated",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "provenanceNote": "策展主题关联，不代表官方分类。",
+      "recordStatus": "draft"
+    },
+    {
+      "id": "bih-jen-fwu-regulation",
+      "from": "bih-jen-fwu",
+      "to": "regulation",
+      "kind": "theme",
+      "verification": "curated",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "provenanceNote": "策展主题关联，不代表官方分类。",
+      "recordStatus": "draft"
+    },
+    {
+      "id": "chih-fen-wei-beliefs",
+      "from": "chih-fen-wei",
+      "to": "beliefs",
+      "kind": "theme",
+      "verification": "curated",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "provenanceNote": "策展主题关联，不代表官方分类。",
+      "recordStatus": "draft"
+    },
+    {
+      "id": "chih-fen-wei-moral",
+      "from": "chih-fen-wei",
+      "to": "moral",
+      "kind": "theme",
+      "verification": "curated",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "provenanceNote": "策展主题关联，不代表官方分类。",
+      "recordStatus": "draft"
+    },
+    {
+      "id": "chih-fen-wei-regulation",
+      "from": "chih-fen-wei",
+      "to": "regulation",
+      "kind": "theme",
+      "verification": "curated",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "provenanceNote": "策展主题关联，不代表官方分类。",
+      "recordStatus": "draft"
+    },
+    {
+      "id": "hsiou-huai-wang-beliefs",
+      "from": "hsiou-huai-wang",
+      "to": "beliefs",
+      "kind": "theme",
+      "verification": "curated",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "provenanceNote": "策展主题关联，不代表官方分类。",
+      "recordStatus": "draft"
+    },
+    {
+      "id": "hsiou-huai-wang-moral",
+      "from": "hsiou-huai-wang",
+      "to": "moral",
+      "kind": "theme",
+      "verification": "curated",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "provenanceNote": "策展主题关联，不代表官方分类。",
+      "recordStatus": "draft"
+    },
+    {
+      "id": "hsiou-huai-wang-regulation",
+      "from": "hsiou-huai-wang",
+      "to": "regulation",
+      "kind": "theme",
+      "verification": "curated",
+      "sourceURLs": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+      ],
+      "provenanceNote": "策展主题关联，不代表官方分类。",
+      "recordStatus": "draft"
     }
   ],
   "projects": [
@@ -5373,7 +7426,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-07",
   "topics": [
     {
       "id": "moral-value",
@@ -5499,7 +7552,9 @@
       "paperIds": [
         "400a335d-9621-8107-b286-c6125f88d479",
         "400a335d-9621-81e4-b807-c4a641f65f9b",
-        "400a335d-9621-81ef-891f-e538bffc1ad6"
+        "400a335d-9621-81ef-891f-e538bffc1ad6",
+        "chen-2016-teachers-effort",
+        "fwu-2018-b3a"
       ],
       "sourceURLs": [
         "https://www.bc.edu/bc-web/schools/lynch-school/faculty-research/faculty-directory/david-miele.html"
@@ -5551,7 +7606,11 @@
       "paperIds": [
         "400a335d-9621-8117-a2db-cbcbbe4d1bb1",
         "celniker-2023-moralization",
-        "berry-lucas-2024-prosocial-effort"
+        "berry-lucas-2024-prosocial-effort",
+        "fwu-2014-effort-counts",
+        "chen-2016-teachers-effort",
+        "fwu-2017-self-exertion",
+        "fwu-2017-trapping"
       ],
       "sourceURLs": [
         "https://pubmed.ncbi.nlm.nih.gov/35901413/",
@@ -5577,7 +7636,12 @@
       "debate": "不能根据论文题名判断效应方向、大小或可推广范围。",
       "paperIds": [
         "400a335d-9621-8108-933c-c06c8e54f075",
-        "400a335d-9621-8153-b96f-c52e4b415761"
+        "400a335d-9621-8153-b96f-c52e4b415761",
+        "fwu-2017-self-exertion",
+        "fwu-2017-trapping",
+        "fwu-2018-b3a",
+        "wang-chen-2020-parent-effort",
+        "fwu-2021-negative-emotions"
       ],
       "sourceURLs": [
         "https://sites.edb.utexas.edu/slam/"
@@ -5697,6 +7761,154 @@
       "verification": "editorial-synthesis",
       "evidenceScope": "策展式概念连接，不代表已验证因果效应；相关文献题录可核，全文未作统一复核。",
       "checkedAt": "2026-11-14"
+    },
+    {
+      "id": "improvement-effort-belief",
+      "nameZh": "进步导向努力信念",
+      "nameEn": "Improvement-oriented Belief about Effort",
+      "themeIds": [
+        "beliefs",
+        "value"
+      ],
+      "definition": "相信努力可以克服能力限制并改善表现。",
+      "contributors": "Chen 等（2016）；Fwu 等（2018）。",
+      "measurement": "原始量表或模型见关联论文；测量学属性待专项核查。",
+      "distinction": "与能力可塑性相关但信念对象不同；能力发展与表现提升也需区分。",
+      "debate": "文化边界、区分效度、因果机制及社会化过程有待进一步检验。",
+      "paperIds": [
+        "chen-2016-teachers-effort",
+        "fwu-2018-b3a",
+        "chen-2019-effort-beliefs-count",
+        "wang-chen-2020-parent-effort",
+        "chen-2023-dual-mode"
+      ],
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.01366",
+        "https://doi.org/10.1016/j.tsc.2018.01.004",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full",
+        "https://doi.org/10.6254/IPRCS.202012_(54).0002",
+        "https://doi.org/10.3389/fpsyg.2023.1058456"
+      ],
+      "recordStatus": "draft",
+      "verification": "editorial-synthesis",
+      "evidenceScope": "公开学术来源支持的概念导读；不构成完整理论综述。",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "obligation-effort-belief",
+      "nameZh": "义务导向努力信念",
+      "nameEn": "Obligation-oriented Belief about Effort",
+      "themeIds": [
+        "beliefs",
+        "moral"
+      ],
+      "definition": "相信努力学习是学生应履行的角色义务。",
+      "contributors": "Chen 等（2016）；Fwu 等（2018）。",
+      "measurement": "原始量表或模型见关联论文；测量学属性待专项核查。",
+      "distinction": "义务认同不等同于努力有效性、外在认可或实际努力行为。",
+      "debate": "文化边界、区分效度、因果机制及社会化过程有待进一步检验。",
+      "paperIds": [
+        "chen-2016-teachers-effort",
+        "fwu-2018-b3a",
+        "chen-2019-effort-beliefs-count",
+        "wang-chen-2020-parent-effort",
+        "chen-2023-dual-mode"
+      ],
+      "sourceURLs": [
+        "https://doi.org/10.3389/fpsyg.2016.01366",
+        "https://doi.org/10.1016/j.tsc.2018.01.004",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full",
+        "https://doi.org/10.6254/IPRCS.202012_(54).0002",
+        "https://doi.org/10.3389/fpsyg.2023.1058456"
+      ],
+      "recordStatus": "draft",
+      "verification": "editorial-synthesis",
+      "evidenceScope": "公开学术来源支持的概念导读；不构成完整理论综述。",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "effort-indebtedness",
+      "nameZh": "对自己及父母的亏欠感",
+      "nameEn": "Indebtedness to Self and Parents",
+      "themeIds": [
+        "moral",
+        "regulation"
+      ],
+      "definition": "未达到自我期待或未回应父母付出与义务所伴随的负性道德情绪。",
+      "contributors": "Fwu 等（2018）。",
+      "measurement": "原始量表或模型见关联论文；测量学属性待专项核查。",
+      "distinction": "两种亏欠感相关但不同；负性情绪的动机激活不等于长期心理适应。",
+      "debate": "文化边界、区分效度、因果机制及社会化过程有待进一步检验。",
+      "paperIds": [
+        "fwu-2018-b3a",
+        "fwu-2021-negative-emotions",
+        "chen-2023-dual-mode"
+      ],
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.tsc.2018.01.004",
+        "https://doi.org/10.4324/9780429353581-1",
+        "https://doi.org/10.3389/fpsyg.2023.1058456"
+      ],
+      "recordStatus": "draft",
+      "verification": "editorial-synthesis",
+      "evidenceScope": "公开学术来源支持的概念导读；不构成完整理论综述。",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "vertical-achievement-goal",
+      "nameZh": "垂直成就目标",
+      "nameEn": "Vertical Achievement Goals",
+      "themeIds": [
+        "beliefs",
+        "moral"
+      ],
+      "definition": "追求社会认可的成就标准，与重要他人期待及角色义务相关。",
+      "contributors": "Chen（2023）的双模式框架。",
+      "measurement": "原始量表或模型见关联论文；测量学属性待专项核查。",
+      "distinction": "属于成就目标概念，不等同于努力信念或所有表现目标。",
+      "debate": "文化边界、区分效度、因果机制及社会化过程有待进一步检验。",
+      "paperIds": [
+        "fwu-2018-b3a",
+        "wang-chen-2020-parent-effort",
+        "chen-2023-dual-mode"
+      ],
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.tsc.2018.01.004",
+        "https://doi.org/10.6254/IPRCS.202012_(54).0002",
+        "https://doi.org/10.3389/fpsyg.2023.1058456"
+      ],
+      "recordStatus": "draft",
+      "verification": "editorial-synthesis",
+      "evidenceScope": "公开学术来源支持的概念导读；不构成完整理论综述。",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "effort-b3a",
+      "nameZh": "信念—归因—情绪—行为模型",
+      "nameEn": "Belief–Attribution–Affect–Action (B-3A)",
+      "themeIds": [
+        "beliefs",
+        "regulation"
+      ],
+      "definition": "用信念、失败归因、情绪及后续行动组织失败反思过程；不同信念可能有不同路径。",
+      "contributors": "Fwu 等（2018）。",
+      "measurement": "原始量表或模型见关联论文；测量学属性待专项核查。",
+      "distinction": "横断面结构路径不是已验证的时间或因果序列。",
+      "debate": "文化边界、区分效度、因果机制及社会化过程有待进一步检验。",
+      "paperIds": [
+        "fwu-2018-b3a",
+        "chen-2019-effort-beliefs-count",
+        "chen-2023-dual-mode"
+      ],
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.tsc.2018.01.004",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full",
+        "https://doi.org/10.3389/fpsyg.2023.1058456"
+      ],
+      "recordStatus": "draft",
+      "verification": "editorial-synthesis",
+      "evidenceScope": "公开学术来源支持的概念导读；不构成完整理论综述。",
+      "checkedAt": "2026-12-07"
     }
   ]
 }
