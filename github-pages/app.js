@@ -1,6 +1,6 @@
 import {networkShell,mountResearchNetwork} from './research-network.js';
-import {strandSection, evidenceComparison, myResearch, workbenchExport} from './research-workbench.js?v=20261208-workbench-1';
-import {knowledgePage,sectionFor,subNavigation,comparisonTable} from './knowledge.js?v=20261208-workbench-1';
+import {strandSection, evidenceComparison, myResearch, workbenchExport} from './research-workbench.js?v=20261208-scope-1';
+import {knowledgePage,sectionFor,subNavigation,comparisonTable} from './knowledge.js?v=20261208-scope-1';
 import {profileCard,profilePage,teamsPage,teamPage,conceptsPage,conceptPage} from './profiles.js';
 import {relationTypes} from './model.js';
 import {escapeHTML as e,safeURL,searchMatch,filterPapers,paperReviewLevel,csv,academicURL} from './core.js?v=20261208-library-1';
@@ -104,7 +104,7 @@ const skip=document.querySelector('.skip');if(skip)skip.onclick=ev=>{ev.preventD
 let toastTimer;function toast(s){$('#toast').textContent=s;$('#toast').style.display='block';clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').style.display='none',4000);}
 $('#detail .close').onclick=()=>$('#detail').close();$('#detail').addEventListener('click',ev=>{if(ev.target===$('#detail')){const r=ev.target.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)ev.target.close();}});
 $('#search').oninput=ev=>{state.q=ev.target.value;state.page=1;render();};$('#reset').onclick=()=>{for(const key of ['q','topic','theme','year','type','researcher','evidence','review','method','population','outcome','readingStatus'])state[key]='';state.page=1;$('#search').value='';render();};window.addEventListener('hashchange',()=>{if(data){document.title='Global Effort Research Atlas｜全球努力研究图谱';render();window.scrollTo({top:0});}});
-try{[data,world,audit]=await Promise.all([fetch('./data/atlas.json?v=20261208-workbench-1').then(r=>r.json()),fetch('./data/world.geojson').then(r=>r.json()),fetch('./data/link-audit.json').then(r=>r.ok?r.json():[]).catch(()=>[])]);readingAvailable=false;render();}catch(err){view.innerHTML='<p class="empty">本地数据未能加载。请通过 npm start 启动，并检查 public/data 文件。</p>';console.error(err);}
+try{[data,world,audit]=await Promise.all([fetch('./data/atlas.json?v=20261208-scope-1').then(r=>r.json()),fetch('./data/world.geojson').then(r=>r.json()),fetch('./data/link-audit.json').then(r=>r.ok?r.json():[]).catch(()=>[])]);readingAvailable=false;render();}catch(err){view.innerHTML='<p class="empty">本地数据未能加载。请通过 npm start 启动，并检查 public/data 文件。</p>';console.error(err);}
 
 function routeCards(){return `<div class="route-cards">${data.themes.map((t,i)=>`<button data-theme="${t.id}" class="route-card ${state.theme===t.id?'selected':''}"><span class="route-index">0${i+1} <span>↗</span></span><strong>${e(t.nameZh)}</strong><span class="route-en">${e(t.nameEn)}</span><span class="route-sub">${e(t.question)}</span></button>`).join('')}</div>`;}
 

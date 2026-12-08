@@ -82,7 +82,10 @@ function topicRows(data,topic,q=''){
       constructs:constructs.join('、')||'概念标引待补',
       method:[p.method,p.population,p.outcomes].filter(Boolean).join(' · ')||'方法与测量待核查',
       findings:checked?(p.findingSummary??'待整理发现'):'待核查，暂不归纳发现',
-      boundary:p.limitations??(checked?'摘要层笔记，推广范围待全文核读':'目前按题录定位，方法与结果待核查'),
+      boundary:[
+        data.researchWorkbench?.schoolEvidenceContext?.[topic.id]?.[p.id],
+        p.limitations??(checked?'摘要层笔记，推广范围待全文核读':'目前按题录定位，方法与结果待核查')
+      ].filter(Boolean).join(' '),
       implication:data.researchWorkbench?.implications?.[topic.id]?.[p.id]??topic.paperRoles?.[p.id]??'专题阅读用途待补',
       doi:p.doi,sourceURLs:p.sourceURLs
     };
@@ -107,7 +110,7 @@ function strandSection(data,q=''){
     papers:data.papers.filter(p=>s.paperIds.includes(p.id)).map(p=>p.title)
   },q));
   return `<section class="workbench-block" aria-label="当前研究脉络">
-    <div class="workbench-heading"><div><h2>当前研究脉络</h2><p>四条持续更新的关注线索，可交叉阅读。下方保留现有领域分类。</p></div>
+    <div class="workbench-heading"><div><h2>当前研究脉络</h2><p>四条跨年龄、跨情境的关注线索，可交叉阅读。现有领域分类见下方。</p></div>
       <button type="button" data-workbench-export="strands">导出脉络 Markdown</button></div>
     <div class="workbench-grid">${matches.map(strand=>{
       const concepts=data.concepts.filter(c=>strand.conceptIds.includes(c.id));
@@ -129,14 +132,14 @@ function evidenceComparison(data,id,q=''){
   if(!topic)return '<p class="empty">暂无可对照的专题。</p>';
   const rows=topicRows(data,topic,q);
   return `<section class="workbench-block">
-    <div class="workbench-heading"><div><h2>文献证据对照</h2><p>从同一问题出发比较研究。核心构念采用图谱标引，研究启发属于阅读与设计建议。</p></div>
+    <div class="workbench-heading"><div><h2>文献证据对照</h2><p>按专题比较研究对象、情境、方法与发现。核心构念采用图谱标引，研究启发属于阅读参考。</p></div>
       <button type="button" data-workbench-export="evidence"${rows.length?'':' disabled'}>导出当前对照 CSV</button></div>
     <div class="workbench-controls">
       <label for="workbench-topic">研究专题</label>
       <select id="workbench-topic">${data.topics.map(t=>`<option value="${e(t.id)}"${t.id===topic.id?' selected':''}>${e(t.nameZh)}</option>`).join('')}</select>
       <a href="#papers?topic=${e(topic.id)}">在文献库筛选此专题 ↗</a>
     </div>
-    <div class="workbench-intro"><h3>${e(topic.nameZh)}</h3><p>${e(topic.question)}</p><p class="small">${e(topic.boundary)}</p></div>
+    <div class="workbench-intro"><h3>${e(topic.nameZh)}</h3><p>${e(topic.question)}</p><p class="small">${e(topic.boundary)}${topic.id==='teacher-effort-value'?' 日常课堂线索的直接证据另见 <a href="#papers/400a335d-9621-81d1-83b8-dd9cc81d781f">Kroeper 等（2022）</a>，其结论限于大学生对教师信念的感知。':''}</p></div>
     ${rows.length?`<div class="comparison-scroll workbench-table" tabindex="0" aria-label="文献证据对照表，可横向滚动"><table class="comparison-table">
       <caption>${rows.length} 条文献 · 题录级记录的发现待核查</caption>
       <thead><tr>${columns.map(([,label])=>`<th scope="col">${label}</th>`).join('')}</tr></thead>
@@ -154,10 +157,10 @@ function myResearch(data,q=''){
     <div class="workbench-heading"><div><h2>我的研究</h2><p>持续更新的博士研究专题 · ${e(wb.updatedAt)}</p></div>
       <button type="button" data-workbench-export="research">导出研究专题 Markdown</button></div>
     <div class="workbench-intro"><h3>${e(r.title)}</h3><p>${e(r.interest)}</p><p><strong>${e(r.question)}</strong></p>
-      <a href="#synthesis/teacher-effort-value">对照成人反馈与努力价值相关证据 ↗</a></div>
+      <a href="#synthesis/teacher-effort-value">对照教师努力价值信息的相关证据 ↗</a></div>
     <section class="workbench-position"><h3>当前研究定位</h3>
       <ol>${r.stages.map(s=>`<li><strong>${e(s.label)}</strong><span>${e(s.detail)}</span></li>`).join('')}</ol>
-      <p class="small">这是提问顺序。环节间的关系、构念与方法均可随证据更新。</p>
+      <p class="small">三个方面构成当前的提问框架。心理体验和行为选择具有同等研究地位，是否关联以及关系方向均待探索。</p>
     </section>
     <div class="workbench-grid">${groups.map(([key,title,description])=>{
       const items=r[key].filter(item=>searchMatch({...item,papers:data.papers.filter(p=>item.paperIds.includes(p.id)).map(p=>p.title)},q));
@@ -199,7 +202,7 @@ function workbenchExport(data,kind,id,q=''){
     const r=wb.research;
     return {name:'effort-my-research.md',type:'text/markdown;charset=utf-8',content:[
       '# '+r.title,'','更新：'+wb.updatedAt,'',r.interest,'','核心问题：'+r.question,'',
-      '## 当前研究定位','',...r.stages.map(s=>'- '+s.label+'：'+s.detail),'',
+      '## 当前研究定位','',...r.stages.map(s=>'- '+s.label+'：'+s.detail),'','心理体验与行为选择具有同等研究地位，二者的关系待探索。','',
       ...groups.flatMap(([key,title])=>['## '+title,'',...r[key].flatMap(item=>[
         '### '+(item.date?item.date+' · ':'')+item.title,'',item.note,'',...refs(item.paperIds),''
       ])])
@@ -237,7 +240,7 @@ function validateWorkbench(data){
       })))errors.push('Research evidence awaits review: '+item.id);
     }
   }
-  for(const [topic,records] of Object.entries(wb.implications??{})){
+  for(const [topic,records] of [...Object.entries(wb.implications??{}),...Object.entries(wb.schoolEvidenceContext??{})]){
     refs([topic],data.topics,'Implication topic');
     refs(Object.keys(records),data.papers.filter(p=>p.topics?.includes(topic)),topic);
   }
