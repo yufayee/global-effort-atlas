@@ -98,46 +98,69 @@ button,.button,input,select{border-radius:6px}
 @media(max-width:580px){.map-area svg{min-height:0}.map-directory{padding:12px}.map-directory-items button{font-size:12px}.atlas-layout{border-radius:10px}}
 
 /* Klein blue, ivory and champagne: visual hierarchy */
-:root{--paper:#FAF8F2;--white:#fffefa;--ink:#172554;--navy:#172554;--accent:#2448E8;--muted:#526183;--soft:#EDF2FF;--line:#DCE3F3;--gold:#C99A45}
+:root{--paper:#FAF8F2;--white:#fffefa;--ink:#182e49;--navy:#182e49;--accent:#294e85;--muted:#526183;--soft:#eef2f6;--line:#d8e0e7;--gold:#C99A45}
 body{background:var(--paper);color:var(--ink)}
-.site-header,header{background:#fffefa;border-bottom:1px solid #dce3f3}
-nav a.active{color:#2448e8;text-decoration-thickness:2px}
-.atlas-overview{background:radial-gradient(ellipse at 90% 10%,#3559f0 0%,#203bbc 45%,#172554 100%);position:relative;border-bottom:3px solid #c99a45}
+.site-header,header{background:#fffefa;border-bottom:1px solid #d8e0e7}
+nav a.active{color:#294e85;text-decoration-thickness:2px}
+.atlas-overview{background:radial-gradient(ellipse at 90% 10%,#365a88 0%,#23436c 45%,#182e49 100%);position:relative;border-bottom:3px solid #c99a45}
 .atlas-overview h1{font-weight:650;letter-spacing:-.025em}
-.atlas-overview .atlas-name-en,.atlas-overview .atlas-deck{color:#e1e9ff}
-.atlas-directory{border-color:#7286d0}.atlas-directory a{border-color:#536ab8}
-.atlas-overview .action-light{background:#fffefa;color:#172554;border-color:#fffefa}
+.atlas-overview .atlas-name-en,.atlas-overview .atlas-deck{color:#e0e9f1}
+.atlas-directory{border-color:#7e98b5}.atlas-directory a{border-color:#5c7799}
+.atlas-overview .action-light{background:#fffefa;color:#182e49;border-color:#fffefa}
 .atlas-overview .hero-actions a:first-child{box-shadow:0 6px 20px #0a164329}
-.atlas-layout{border-color:#cbd8f2;box-shadow:0 18px 48px #2448e812;background:#eaf2ff}
-.map-area{background:radial-gradient(ellipse at 45% 30%,#f7faff 0%,#eaf2ff 60%,#dceaff 100%)}
-.map-area .land{fill:#c7d5f5;stroke:#f8fbff;stroke-width:.7}
-.map-area .graticule{stroke:#8aa7d4;opacity:.24}
-.map-area .map-label{fill:#5975a5;letter-spacing:3px}
-.map-area .marker circle{fill:#2448e8;stroke:#fffefa;stroke-width:2}
-.map-area .marker .marker-halo{fill:#2448e8;opacity:.13;stroke:none}
-.map-area .marker text{fill:#172554;stroke:#f5f8ff;font-weight:650}
-.marker-leader{stroke:#6e8ac5}
+.atlas-layout{border-color:#cbd8e2;box-shadow:0 18px 48px #294e8512;background:#eaf1f5}
+.map-area{background:radial-gradient(ellipse at 45% 30%,#f7faff 0%,#eaf1f5 60%,#dce8ef 100%)}
+.map-area .land{fill:#bbcddd;stroke:#f8fbff;stroke-width:.7}
+.map-area .graticule{stroke:#8fa9bf;opacity:.24}
+.map-area .map-label{fill:#536f89;letter-spacing:3px}
+.map-area .marker circle{fill:#294e85;stroke:#fffefa;stroke-width:2}
+.map-area .marker .marker-halo{fill:#294e85;opacity:.13;stroke:none}
+.map-area .marker text{fill:#182e49;stroke:#f5f8fa;font-weight:650}
+.marker-leader{stroke:#7892ab}
 .map-area .marker:hover circle,.map-area .marker:focus circle,.map-area .marker.is-selected circle{fill:#c99a45}
 .map-area .marker.is-selected circle:not(.marker-halo){r:7;stroke:#fffefa;stroke-width:2.5}
 .map-area .marker.is-selected .marker-halo{r:15;fill:#c99a45;opacity:.24}
-.map-area .marker.is-selected text{font-weight:800;fill:#172554;stroke:#fff5de;stroke-width:5px}
+.map-area .marker.is-selected text{font-weight:800;fill:#182e49;stroke:#fff5de;stroke-width:5px}
 .map-area .marker.is-selected .marker-leader{stroke:#a77825;stroke-width:1.4}
-.map-area .location-pending circle:not(.marker-halo){fill:#fffefa;stroke:#2448e8;stroke-dasharray:2 1}
-.map-sidebar{background:#fffefa;border-left-color:#dce3f3;border-top:3px solid #c99a45}
-.map-sidebar h3{font-weight:750;color:#172554;font-size:20px}
-.map-directory{background:#f6f8ff;border-top-color:#dce3f3}
-.map-directory-heading{color:#172554}.map-directory-heading span{color:#526183}
-.map-directory-items button{background:#fffefa;border-color:#dce3f3;color:#32456b}
-.map-directory-items button:hover{background:#edf2ff;border-color:#2448e8}
-.map-directory-items button.is-selected{background:#172554;color:#fffefa;border-color:#c99a45;box-shadow:inset 3px 0 #c99a45;font-weight:650}
-.theme-tabs button.active,.primary{background:#2448e8;color:white;border-color:#2448e8;box-shadow:0 4px 14px #2448e826}
-.section-head h2,.atlas-home-section h2,.world-section h2{color:#172554;font-weight:700}
-.eyebrow,.editorial-label,.kicker{color:#2448e8}
+.map-area .location-pending circle:not(.marker-halo){fill:#fffefa;stroke:#294e85;stroke-dasharray:2 1}
+.map-sidebar{background:#fffefa;border-left-color:#d8e0e7;border-top:3px solid #c99a45}
+.map-sidebar h3{font-weight:750;color:#182e49;font-size:20px}
+.map-directory{background:#f5f7f9;border-top-color:#d8e0e7}
+.map-directory-heading{color:#182e49}.map-directory-heading span{color:#526183}
+.map-directory-items button{background:#fffefa;border-color:#d8e0e7;color:#32456b}
+.map-directory-items button:hover{background:#eef2f6;border-color:#294e85}
+.map-directory-items button.is-selected{background:#182e49;color:#fffefa;border-color:#c99a45;box-shadow:inset 3px 0 #c99a45;font-weight:650}
+.theme-tabs button.active,.primary{background:#294e85;color:white;border-color:#294e85;box-shadow:0 4px 14px #294e8526}
+.section-head h2,.atlas-home-section h2,.world-section h2{color:#182e49;font-weight:700}
+.eyebrow,.editorial-label,.kicker{color:#294e85}
 .atlas-overview .eyebrow,.atlas-overview .kicker{color:#e7c989}
-.team-card,.concept-card,.paper-row{background:#fffefa;border-color:#dce3f3;box-shadow:0 6px 24px #17255406}
-.team-card:hover,.concept-card:hover{border-color:#9aaef5;box-shadow:0 10px 28px #2448e812}
-.badge,.tag-list a{background:#edf2ff;color:#2448b8}
-.network-node circle{fill:#2448e8}.network-node.theme circle{fill:#172554}.network-node.highlight circle{fill:#c99a45}
-.map-controls button{background:#fffefa;color:#172554;border-color:#cbd8f2;box-shadow:0 3px 10px #1725540b}
-:focus-visible{outline:3px solid #2448e8;outline-offset:4px}
+.team-card,.concept-card,.paper-row{background:#fffefa;border-color:#d8e0e7;box-shadow:0 6px 24px #182e4906}
+.team-card:hover,.concept-card:hover{border-color:#8fa9c5;box-shadow:0 10px 28px #294e8512}
+.badge,.tag-list a{background:#eef2f6;color:#294e85}
+.network-node circle{fill:#294e85}.network-node.theme circle{fill:#182e49}.network-node.highlight circle{fill:#c99a45}
+.map-controls button{background:#fffefa;color:#182e49;border-color:#cbd8e2;box-shadow:0 3px 10px #182e490b}
+:focus-visible{outline:3px solid #294e85;outline-offset:4px}
 @media(prefers-reduced-motion:no-preference){button,.team-card,.concept-card{transition:background .18s,border-color .18s,box-shadow .18s}.marker circle{transition:fill .18s,r .18s}}
+
+/* Unified mineral-blue system. All legacy theme tokens are defined here. */
+:root{--navy:#182e49;--deep:#13263c;--blue:#294e85;--accent:#294e85;--teal:#7897ad;--sage:#7897ad;--ice:#eaf1f5;--paper:#faf8f2;--white:#fffefa;--ink:#182e49;--muted:#536477;--line:#d8e0e7;--soft:#eef2f6;--copper:#a67b35;--gold:#c99a45}
+.atlas-overview{background:linear-gradient(115deg,#182e49 0%,#234263 100%);border-bottom:2px solid #c99a45}
+.atlas-overview .atlas-name-en,.atlas-overview .atlas-deck{color:#e0e9f1}
+.atlas-directory{border-color:#617c96}.atlas-directory a{border-color:#526b84}
+.map-area{background:radial-gradient(ellipse at 45% 30%,#f8fafb 0%,#eaf1f5 70%,#e0eaf0 100%)}
+.map-area .land{fill:#bbcddd;stroke:#f8fafb}
+.map-area .marker circle{fill:#294e85}
+.map-area .marker .marker-halo{fill:#294e85;opacity:.08}
+.map-area .marker.is-selected circle,.map-area .marker:hover circle,.map-area .marker:focus circle{fill:#c99a45}
+.map-area .marker.is-selected .marker-halo{fill:#c99a45;opacity:.23}
+.map-area .location-pending circle:not(.marker-halo){fill:#fffefa;stroke:#294e85}
+.map-area .marker.is-selected.location-pending circle:not(.marker-halo){fill:#c99a45}
+.atlas-layout{box-shadow:0 12px 32px #182e490b}
+.primary,.theme-tabs button.active{box-shadow:none}
+.route-card,.atlas-lenses article,.atlas-topic-grid article,.concept-card,.team-card{background:#fffefa;border-color:#d8e0e7}
+.route-card:hover,.atlas-lenses article:hover,.atlas-topic-grid article:hover{background:#eef2f6}
+.route-card strong,.atlas-lenses h3,.atlas-topic-grid h3{color:#182e49}
+.sub-navigation{background:#faf8f2;border-color:#d8e0e7}
+.sub-navigation a.active{color:#294e85;border-color:#294e85;background:#eef2f6}
+.network-wrap,.network-related{background:#f8fafb}.network-edge.coauthor{stroke:#486e99}.network-edge.team-member{stroke:#7897ad}.network-node rect{fill:#7897ad}.network-node path{fill:#a67b35}
+.network-node.theme circle{fill:#182e49}.network-node.highlight circle{fill:#c99a45}
