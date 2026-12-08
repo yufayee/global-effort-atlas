@@ -1,5 +1,6 @@
 import {networkShell,mountResearchNetwork} from './research-network.js';
-import {knowledgePage,sectionFor,subNavigation,comparisonTable} from './knowledge.js';
+import {strandSection, evidenceComparison, myResearch, workbenchExport} from './research-workbench.js?v=20261208-workbench-1';
+import {knowledgePage,sectionFor,subNavigation,comparisonTable} from './knowledge.js?v=20261208-workbench-1';
 import {profileCard,profilePage,teamsPage,teamPage,conceptsPage,conceptPage} from './profiles.js';
 import {relationTypes} from './model.js';
 import {escapeHTML as e,safeURL,searchMatch,filterPapers,paperReviewLevel,csv,academicURL} from './core.js?v=20261208-library-1';
@@ -32,7 +33,26 @@ function render(){
  document.querySelectorAll('nav a[data-section]').forEach(a=>a.classList.toggle('active',a.dataset.section===sectionFor(route())));$('#sub-navigation').innerHTML=subNavigation(route());
  $('#theme-tabs').innerHTML=[['','全部研究路线'],...data.themes.map(t=>[t.id,t.nameZh])].map(([id,name],i)=>`<button data-theme="${id}" class="${state.theme===id?'active':''}">${i?'<span class="dot"></span>':''}${name}</button>`).join('');$('#theme-tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{state.theme=b.dataset.theme;state.page=1;render();});
  $('#scope-count').textContent=`当前匹配 / 全库 · 研究者 ${people().length} / ${data.researchers.length} · 文献 ${papers().length} / ${data.papers.length}`;
- const r=requestedNetworkId?'network':route().split('?')[0];document.body.dataset.page=r.split('/')[0];const page=knowledgePage(r,data,state.q);if(page!==null){view.innerHTML=page;bindKnowledge(r);}else if(r.startsWith('concepts/'))view.innerHTML=conceptPage(data,r.slice(9));else if(r==='concepts')view.innerHTML=conceptsPage(data,state);else if(r.startsWith('teams/'))view.innerHTML=teamPage(data,r.slice(6));else if(r==='teams')view.innerHTML=teamsPage(data,state);else if(r==='global-map')renderMap();else if(r.startsWith('papers/'))renderPaperDetail(r.slice(7));else if(r.startsWith('researchers/'))renderPersonDetail(r.slice(12));else if(r==='explore')renderMap();else if(r==='researchers')renderPeople();else if(r==='network')renderNetwork(requestedNetworkId);else if(r==='papers')renderPapers();else if(r==='themes')renderThemes();else if(r==='timeline')renderTimeline();else if(r==='library')renderReading();else renderSources();bind();
+ const r=requestedNetworkId?'network':route().split('?')[0];document.body.dataset.page=r.split('/')[0];const [section,topicId]=r.split('/');
+ const hasWorkbench=Boolean(data.researchWorkbench);
+ let page;
+ if(hasWorkbench&&section==='synthesis')page=evidenceComparison(data,topicId,state.q);
+ else if(hasWorkbench&&r==='my-research')page=myResearch(data,state.q);
+ else page=knowledgePage(r,data,state.q);
+ if(page!==null){
+  view.innerHTML=r==='landscape'&&hasWorkbench
+   ? page.replace('<div class="landscape-layout">',strandSection(data,state.q)+'<div class="landscape-layout">')
+   : page;
+  bindKnowledge(r);
+  const topicControl=$('#workbench-topic');
+  if(topicControl)topicControl.onchange=()=>{location.hash='synthesis/'+topicControl.value;};
+  view.querySelectorAll('[data-workbench-export]').forEach(button=>{
+   button.onclick=()=>{
+    const file=workbenchExport(data,button.dataset.workbenchExport,topicId,state.q);
+    if(file)download(file.name,file.content,file.type);
+   };
+  });
+ }else if(r.startsWith('concepts/'))view.innerHTML=conceptPage(data,r.slice(9));else if(r==='concepts')view.innerHTML=conceptsPage(data,state);else if(r.startsWith('teams/'))view.innerHTML=teamPage(data,r.slice(6));else if(r==='teams')view.innerHTML=teamsPage(data,state);else if(r==='global-map')renderMap();else if(r.startsWith('papers/'))renderPaperDetail(r.slice(7));else if(r.startsWith('researchers/'))renderPersonDetail(r.slice(12));else if(r==='explore')renderMap();else if(r==='researchers')renderPeople();else if(r==='network')renderNetwork(requestedNetworkId);else if(r==='papers')renderPapers();else if(r==='themes')renderThemes();else if(r==='timeline')renderTimeline();else if(r==='library')renderReading();else renderSources();bind();
 }
 function renderMap(){const list=people();view.innerHTML=(route()==='explore'?routeCards():'')+head('世界研究地图','01 / WORLD ATLAS','机构所在城市，不代表历史论文的研究地点或样本来源。缺少已核坐标的机构保留在列表中。',`<button id="map-toggle">${state.mapMode==='map'?'切换列表':'切换地图'}</button>`)+(state.mapMode==='map'?`<div class="atlas-layout"><div class="map-area"><div class="map-controls"><button id="zoom-in" aria-label="放大地图">＋</button><button id="zoom-out" aria-label="缩小地图">−</button><button id="zoom-reset">复位</button></div><div id="world-map" style="display:flex;flex:1"></div><div class="map-credit">Natural Earth · 城市级示意（非校园坐标） · 拖动平移 / 滚轮缩放</div></div><aside class="map-sidebar" id="map-side"><p class="kicker">PEOPLE IN FOCUS</p><h3>${list.length} 位研究者</h3><p class="small">点击地图标记，查看当地机构与研究者。</p>${list.map(mini).join('')||'<p class="small">没有匹配结果。</p>'}</aside></div>`:`<div class="cards">${list.map(personCard).join('')}</div>`);
  $('#map-toggle').onclick=()=>{state.mapMode=state.mapMode==='map'?'list':'map';render();};if(state.mapMode==='map'){mapControl=drawMap($('#world-map'),world,data.organizations,list,id=>{const o=data.organizations.find(o=>o.id===id);$('#map-side').innerHTML=`<p class="kicker">${e(o.country)} / ${e(o.city)}</p><h3>${e(o.name)}</h3><p class="small">${e(o.locationNote)}</p>${list.filter(r=>r.organizationId===id).map(mini).join('')}<h4>研究组织</h4>${data.teams.filter(t=>t.memberIds.some(mid=>list.some(r=>r.id===mid&&r.organizationId===id))).map(t=>`<p><a href="#teams/${t.id}">${e(t.name)} ↗</a></p>`).join('')}<h4>相关作者论文</h4>${data.papers.filter(p=>p.researcherIds.some(mid=>list.some(r=>r.id===mid&&r.organizationId===id))).slice(0,4).map(p=>`<p><a href="#papers/${p.id}">${e(p.title)}</a></p>`).join('')}<p class="small">作者现任机构不等于该论文完成机构。</p><button id="org-detail" style="margin-top:15px">机构与来源 ↗</button>`;$('#org-detail').onclick=()=>openDialog(`<p class="kicker">INSTITUTION</p><h2>${e(o.name)}</h2><p>${e(o.locationNote)}</p><p>核查日期：${o.checkedAt}</p>${sourceLinks([...o.sourceURLs,o.location?.sourceURL].filter(Boolean))}`);bind();});$('#zoom-in').onclick=()=>mapControl.zoom(1.3);$('#zoom-out').onclick=()=>mapControl.zoom(1/1.3);$('#zoom-reset').onclick=()=>mapControl.reset();}}
@@ -54,7 +74,7 @@ function renderReadingGuide(){
   return ['<li><a href="#papers/'+e(id)+'">'+e(label+' ('+paper.year+')')+'</a><span>'+e(role)+'</span></li>'];
  }).join('');
  const detail=featured
-  ? '<h3>'+e(featured.nameZh)+'</h3><p>'+e(featured.question)+'</p>'+(items?'<ol class="reading-guide-list">'+items+'</ol>':'')+'<p class="small">'+e(featured.boundary)+'</p>'
+  ? '<h3>'+e(featured.nameZh)+'</h3><p>'+e(featured.question)+'</p>'+(items?'<ol class="reading-guide-list">'+items+'</ol>':'')+'<p class="small">'+e(featured.boundary)+'</p>'+(data.researchWorkbench?'<p><a href="#synthesis/'+e(featured.id)+'">对照本专题的文献证据 ↗</a></p>':'')
   : '';
  return topics.length?'<section class="reading-guide" aria-label="专题阅读"><h3>按专题读文献</h3><div class="reading-guide-topics">'+buttons+'</div>'+detail+'</section>':'';
 }
@@ -84,7 +104,7 @@ const skip=document.querySelector('.skip');if(skip)skip.onclick=ev=>{ev.preventD
 let toastTimer;function toast(s){$('#toast').textContent=s;$('#toast').style.display='block';clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').style.display='none',4000);}
 $('#detail .close').onclick=()=>$('#detail').close();$('#detail').addEventListener('click',ev=>{if(ev.target===$('#detail')){const r=ev.target.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)ev.target.close();}});
 $('#search').oninput=ev=>{state.q=ev.target.value;state.page=1;render();};$('#reset').onclick=()=>{for(const key of ['q','topic','theme','year','type','researcher','evidence','review','method','population','outcome','readingStatus'])state[key]='';state.page=1;$('#search').value='';render();};window.addEventListener('hashchange',()=>{if(data){document.title='Global Effort Research Atlas｜全球努力研究图谱';render();window.scrollTo({top:0});}});
-try{[data,world,audit]=await Promise.all([fetch('./data/atlas.json?v=20261208-library-1').then(r=>r.json()),fetch('./data/world.geojson').then(r=>r.json()),fetch('./data/link-audit.json').then(r=>r.ok?r.json():[]).catch(()=>[])]);readingAvailable=false;render();}catch(err){view.innerHTML='<p class="empty">本地数据未能加载。请通过 npm start 启动，并检查 public/data 文件。</p>';console.error(err);}
+try{[data,world,audit]=await Promise.all([fetch('./data/atlas.json?v=20261208-workbench-1').then(r=>r.json()),fetch('./data/world.geojson').then(r=>r.json()),fetch('./data/link-audit.json').then(r=>r.ok?r.json():[]).catch(()=>[])]);readingAvailable=false;render();}catch(err){view.innerHTML='<p class="empty">本地数据未能加载。请通过 npm start 启动，并检查 public/data 文件。</p>';console.error(err);}
 
 function routeCards(){return `<div class="route-cards">${data.themes.map((t,i)=>`<button data-theme="${t.id}" class="route-card ${state.theme===t.id?'selected':''}"><span class="route-index">0${i+1} <span>↗</span></span><strong>${e(t.nameZh)}</strong><span class="route-en">${e(t.nameEn)}</span><span class="route-sub">${e(t.question)}</span></button>`).join('')}</div>`;}
 

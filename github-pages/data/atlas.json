@@ -9347,5 +9347,256 @@
       "evidenceScope": "公开学术来源支持的概念导读；不构成完整理论综述。",
       "checkedAt": "2026-12-07"
     }
-  ]
+  ],
+  "researchWorkbench": {
+    "schemaVersion": 1,
+    "updatedAt": "2026-12-08",
+    "strands": [
+      {
+        "id": "effort-meaning",
+        "title": "努力的概念与意义",
+        "question": "研究中的“努力”指什么？投入、费力感和赋予努力的价值如何区分？",
+        "theory": "从努力悖论切入，区分行动前预期的成本、行动中的体验，以及事后对过程或成果的评价。工具性价值、享受与道德赞许可分别讨论。",
+        "boundary": "不同研究可能都用“努力”一词，但测量的是选择、主观感受或旁观者评价。比较前须核对操作化。",
+        "conceptIds": [
+          "effort-cost",
+          "effort-value",
+          "effort-enjoyment",
+          "moral-effort"
+        ],
+        "paperIds": [
+          "400a335d-9621-8117-aee6-ca2f55be9a60",
+          "job-2024-least-effort",
+          "celniker-2023-moralization",
+          "zhao-kushnir-2023-moral-cost"
+        ],
+        "teamIds": [
+          "work-play",
+          "job-group"
+        ],
+        "topicIds": [
+          "effort-and-learning-choices",
+          "moral-value"
+        ]
+      },
+      {
+        "id": "belief-structure",
+        "title": "努力信念的内涵与结构",
+        "question": "相信努力有用、认为努力应尽义务、喜欢努力过程，以及用努力推断能力，有何区别？",
+        "theory": "并置努力与能力推断、进步导向与义务导向努力信念，以及努力享受信念。把它们作为待比较的理论区分，后续可检查是否随情境、年龄而变化。",
+        "boundary": "这些概念来自不同研究传统。当前整合是阅读框架，构念之间的结构关系仍需检验。",
+        "conceptIds": [
+          "effort-ability",
+          "improvement-effort-belief",
+          "obligation-effort-belief",
+          "effort-enjoyment"
+        ],
+        "paperIds": [
+          "400a335d-9621-8107-b286-c6125f88d479",
+          "chen-2023-dual-mode",
+          "400a335d-9621-81cb-ac8b-f0ae921ba417",
+          "yang-2024-strivers-naturals"
+        ],
+        "teamIds": [
+          "lamb",
+          "mml",
+          "chen-fwu-wei-wang"
+        ],
+        "topicIds": [
+          "child-achievement-reasoning",
+          "moral-value"
+        ]
+      },
+      {
+        "id": "social-formation",
+        "title": "努力信念的社会形成",
+        "question": "儿童如何从反馈、旁听评价、成人示范与成败结果，推断努力的意义？",
+        "theory": "按信息来源比较直接表扬、成人行动、旁听评价和家庭互动。研究可同时关注儿童接收了什么，以及他们如何解释这些信息。",
+        "boundary": "短时判断、自然观察的纵向关联与长期信念改变有不同证据要求。成人示范与教师课堂实践也需分别核查。",
+        "conceptIds": [
+          "teacher-effort-value-messages",
+          "effort-ability",
+          "effort-norms",
+          "effort-value"
+        ],
+        "paperIds": [
+          "leonard-2020-adult-testimony",
+          "400a335d-9621-8141-89ee-c7f8e05bd23b",
+          "gunderson-2013-parent-praise",
+          "wang-chen-2020-parent-effort"
+        ],
+        "teamIds": [
+          "zhao-group",
+          "lamb",
+          "chen-fwu-wei-wang"
+        ],
+        "topicIds": [
+          "teacher-effort-value",
+          "social-learning-of-effort"
+        ]
+      },
+      {
+        "id": "behavior-mechanisms",
+        "title": "努力行为的心理机制",
+        "question": "个体如何根据回报、成就限制与费力体验，决定开始、继续或调整努力？",
+        "theory": "把控制的期望价值、费力感的元认知解释，以及收益变化下的适应性坚持放在一起比较。不同框架对应的解释层次需要分开标注。",
+        "boundary": "选择难题、坚持时间、策略切换与延迟学习结果是不同指标。信念和行为的相关性仍需因果设计验证。",
+        "conceptIds": [
+          "expected-value-control",
+          "effort-choice",
+          "effort-behavior",
+          "effort-cost"
+        ],
+        "paperIds": [
+          "400a335d-9621-813e-bebe-da2016047e06",
+          "400a335d-9621-8125-96ca-d1bb2b19fa13",
+          "kim-2025-adaptive-persistence",
+          "400a335d-9621-8121-b00b-ff13296f1dc9"
+        ],
+        "teamIds": [
+          "shenhav-lab",
+          "zhao-group",
+          "s2d2-network"
+        ],
+        "topicIds": [
+          "adaptive-persistence",
+          "effort-and-learning-choices"
+        ]
+      }
+    ],
+    "research": {
+      "title": "从努力信念的社会形成到努力行为的心理机制",
+      "interest": "关注儿童怎样从成人反馈、示范与情境中的成败线索理解努力，以及这些解释何时体现在选择挑战、继续尝试或调整策略上。",
+      "question": "不同社会信息如何改变儿童对努力的理解？哪些理解会在什么条件下关联后续努力行为？",
+      "stages": [
+        {
+          "strandId": "social-formation",
+          "label": "社会信息",
+          "detail": "反馈、示范、旁听与成败线索"
+        },
+        {
+          "strandId": "belief-structure",
+          "label": "努力解释与信念",
+          "detail": "价值、能力暗示及可控性等候选解释"
+        },
+        {
+          "strandId": "behavior-mechanisms",
+          "label": "行为与结果",
+          "detail": "选择挑战、坚持、策略调整与学习结果"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "overheard-valuation",
+          "title": "旁听评价与努力判断",
+          "note": "在特定旁听实验中，听到成人肯定低努力表现的儿童，相比非评价基线更倾向于降低对努力的评价。该研究测量儿童判断。",
+          "paperIds": [
+            "400a335d-9621-8141-89ee-c7f8e05bd23b"
+          ]
+        },
+        {
+          "id": "adult-model-persistence",
+          "title": "成人示范与幼儿坚持",
+          "note": "在幼儿实验中，成人示范的成败和言行结合与随后任务中的坚持有关。研究覆盖短时实验任务。",
+          "paperIds": [
+            "leonard-2020-adult-testimony"
+          ]
+        },
+        {
+          "id": "belief-behavior-distinction",
+          "title": "挑战寻求与坚持的分离",
+          "note": "赵欣与胡颖分别测量挑战寻求和坚持。两类成就限制信念与两种行为呈现不同关联。",
+          "paperIds": [
+            "400a335d-9621-8125-96ca-d1bb2b19fa13"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "interpretation-gap",
+          "title": "信息如何被理解？",
+          "note": "待探索。儿童可能将同一句鼓励解释为努力有意义、需要改变策略，或成人认为自己能力不够。需先检查儿童实际听出了什么。",
+          "paperIds": [
+            "400a335d-9621-8141-89ee-c7f8e05bd23b",
+            "400a335d-9621-81fb-a8cc-d725b596738c"
+          ]
+        },
+        {
+          "id": "transfer-gap",
+          "title": "判断会转化为哪些行为？",
+          "note": "待探索。比较即时判断、接下来是否选挑战，以及遇阻后是否继续。现有收录为比较提供入口，整个领域的证据缺口仍待专项检索。",
+          "paperIds": [
+            "400a335d-9621-8125-96ca-d1bb2b19fa13",
+            "400a335d-9621-8121-b00b-ff13296f1dc9"
+          ]
+        }
+      ],
+      "reflections": [
+        {
+          "id": "separate-process",
+          "title": "把信息、解释和反应分别记录",
+          "note": "研究启发。把成人表达、儿童接收到的含义与后续行为作为三个分析环节。价值、能力暗示、可控性和情绪可作为并列解释。",
+          "paperIds": [
+            "leonard-2020-adult-testimony",
+            "400a335d-9621-8141-89ee-c7f8e05bd23b"
+          ]
+        },
+        {
+          "id": "adaptive-effort",
+          "title": "把调整策略纳入努力行为",
+          "note": "研究启发。继续尝试的价值取决于目标、投入与回报。研究设计可同时记录何时继续、何时换方法，并说明预期的适应性标准。",
+          "paperIds": [
+            "kim-2025-adaptive-persistence"
+          ]
+        }
+      ],
+      "ideas": [
+        {
+          "id": "meaning-candidate",
+          "title": "候选构想 · 先找出儿童对努力话语的解释",
+          "note": "可考虑从开放式回答或简短情境比较入手，观察不同儿童是否读出了价值、能力暗示或策略建议。目标群体、材料和编码方式待定。",
+          "paperIds": [
+            "400a335d-9621-8141-89ee-c7f8e05bd23b",
+            "mueller-dweck-1998"
+          ]
+        },
+        {
+          "id": "choice-persistence-candidate",
+          "title": "候选构想 · 从解释到挑战选择与遇阻反应",
+          "note": "在确认信息确实被按预期理解后，再考虑比较后续选择与反应，并区分继续、切换策略或退出。设计顺序、构念、测量与因果识别方案待定。",
+          "paperIds": [
+            "400a335d-9621-8125-96ca-d1bb2b19fa13",
+            "kim-2025-adaptive-persistence"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "title": "收束到社会形成与行为机制之间的联系",
+          "note": "以教师努力价值信息为起点，暂将成人信息、儿童解释及后续行为分开。选题汇报前优先比较证据及测量差异。",
+          "paperIds": [],
+          "id": "2026-12-08-scope"
+        }
+      ]
+    },
+    "implications": {
+      "teacher-effort-value": {
+        "mueller-dweck-1998": "为直接反馈设计不同的比较条件，并分别记录失败前后的目标、行为和表现。",
+        "leonard-2020-adult-testimony": "把成人说什么、做什么和是否成功分别编码，避免把组合效应归给一句口号。",
+        "400a335d-9621-8141-89ee-c7f8e05bd23b": "在行为测量前加入信息理解检查，区分对努力的评价和对能力的推断。",
+        "400a335d-9621-817d-b2c2-ebe2a265fee9": "旁听评价与行为测量可以同一研究安排，等待行为的适用性需按研究目标评估。",
+        "400a335d-9621-8125-96ca-d1bb2b19fa13": "将挑战选择和遇到困难后的坚持设为分开的结果，并分别描述能力限制与资源限制。",
+        "400a335d-9621-81c4-b315-d12447f11234": "若拟检验信念或价值变化，区分任务内即时反应、近迁移和远迁移。",
+        "400a335d-9621-8117-a2db-cbcbbe4d1bb1": "把他人通常怎么做的描述性信息，与教师对行为的价值评价分开。",
+        "400a335d-9621-8108-933c-c06c8e54f075": "可用于规划阶段：区分是否开始、何时继续，以及活动对学习有无收益。",
+        "400a335d-9621-81fb-a8cc-d725b596738c": "为反馈加入可能的低能力暗示这一替代解释，核查年龄与情境限制。",
+        "400a335d-9621-81a0-a655-cb2d8a7d235d": "比较接受努力表扬之前已有的努力与能力信念。"
+      },
+      "adaptive-persistence": {
+        "kim-2025-adaptive-persistence": "在任务收益变化时记录切换的时点，解释坚持行为对应的实际收益。",
+        "400a335d-9621-8125-96ca-d1bb2b19fa13": "分开分析信念对初次挑战选择和受阻后继续行为的关联。"
+      }
+    }
+  }
 }
