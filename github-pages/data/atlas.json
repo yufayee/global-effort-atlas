@@ -2318,17 +2318,18 @@
         "learning"
       ],
       "evidenceType": "实验/干预",
-      "method": null,
-      "population": null,
-      "outcomes": null,
-      "limitations": null,
+      "method": "实验比较不同努力框架下的主观费力感、学习判断与交错练习决策。",
+      "population": "学习策略实验参与者",
+      "outcomes": "费力感、感知学习成效与交错选择",
+      "limitations": "改变解释与改变行为是不同结果，结论需限定于所用材料和操纵。",
       "verification": "metadata-verified",
       "sourceURLs": [
         "https://doi.org/10.1007/s11409-025-09446-w",
         "https://api.crossref.org/works/10.1007/s11409-025-09446-w",
-        "https://api.crossref.org/works/10.1007%2Fs11409-025-09446-w"
+        "https://api.crossref.org/works/10.1007%2Fs11409-025-09446-w",
+        "https://link.springer.com/article/10.1007/s11409-025-09446-w"
       ],
-      "checkedAt": "2026-10-21",
+      "checkedAt": "2026-12-08",
       "importedAt": "2026-10-21",
       "keywords": [
         "努力与有效学习",
@@ -2348,22 +2349,29 @@
           ]
         },
         "abstract": {
-          "status": "not-reviewed",
-          "sourceURLs": []
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://link.springer.com/article/10.1007/s11409-025-09446-w"
+          ]
         },
         "fullText": {
           "status": "not-reviewed",
           "sourceURLs": []
         }
       },
-      "researchQuestion": null,
-      "questionStatus": "pending",
-      "summaryBasis": "none",
-      "findingSummary": null,
+      "researchQuestion": "重新解释费力体验，能否改变学习判断及交错练习选择？",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "findingSummary": "重新框定努力改变了主观费力感及其与感知学习的关系，但未观察到交错练习选择发生相应变化。",
       "recordStatus": "verified",
       "theoreticalFramework": null,
       "sampleLocations": [],
-      "relatedPaperIds": [],
+      "relatedPaperIds": [
+        "400a335d-9621-8147-816c-cd739b5d6ec1",
+        "400a335d-9621-81c4-b315-d12447f11234",
+        "job-2024-least-effort"
+      ],
       "conceptIds": [],
       "bibliography": {
         "volume": "20",
@@ -2378,7 +2386,10 @@
       "apa": {
         "text": "Fralick, C. M., & Yan, V. X. (2025). Testing the misinterpreted effort hypothesis: reframing effort changes perceived effort and its relationship to perceived learning, but does not affect decisions to interleave. Metacognition and Learning, 20(1), Article 45. https://doi.org/10.1007/s11409-025-09446-w",
         "status": "metadata-complete"
-      }
+      },
+      "topics": [
+        "effort-and-learning-choices"
+      ]
     },
     {
       "id": "400a335d-9621-8125-96ca-d1bb2b19fa13",
@@ -2405,18 +2416,19 @@
         "beliefs"
       ],
       "evidenceType": "相关/纵向",
-      "method": null,
-      "population": null,
-      "outcomes": null,
-      "limitations": null,
+      "method": "分别测量儿童对内部与外部限制的信念，并考察坚持与挑战选择。",
+      "population": "中国 4–9 岁儿童",
+      "outcomes": "坚持与挑战寻求分别测量",
+      "limitations": "信念与行为的关联不能证明直接改变信念会提高坚持或挑战寻求。",
       "verification": "metadata-verified",
       "sourceURLs": [
         "https://doi.org/10.1016/j.jecp.2025.106431",
         "https://api.crossref.org/works/10.1016/j.jecp.2025.106431",
         "https://api.crossref.org/works/10.1016%2Fj.jecp.2025.106431",
-        "https://ccdlabecnu.mysxl.cn/"
+        "https://ccdlabecnu.mysxl.cn/",
+        "https://www.sciencedirect.com/science/article/pii/S0022096525002383"
       ],
-      "checkedAt": "2026-10-21",
+      "checkedAt": "2026-12-08",
       "importedAt": "2026-10-21",
       "keywords": [
         "信念与意义",
@@ -2436,22 +2448,29 @@
           ]
         },
         "abstract": {
-          "status": "not-reviewed",
-          "sourceURLs": []
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://www.sciencedirect.com/science/article/pii/S0022096525002383"
+          ]
         },
         "fullText": {
           "status": "not-reviewed",
           "sourceURLs": []
         }
       },
-      "researchQuestion": null,
-      "questionStatus": "pending",
-      "summaryBasis": "none",
-      "findingSummary": null,
+      "researchQuestion": "儿童对能力和教育资源限制的信念，分别与坚持和挑战寻求有何关联？",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "findingSummary": "相信可以克服外部限制与更高坚持相关，相信可以克服内部限制与更高挑战寻求相关。",
       "recordStatus": "verified",
       "theoreticalFramework": null,
       "sampleLocations": [],
-      "relatedPaperIds": [],
+      "relatedPaperIds": [
+        "zhao-yang-2023-constraints",
+        "yang-2024-strivers-naturals",
+        "hu-2026-performance-trajectories"
+      ],
       "conceptIds": [],
       "bibliography": {
         "volume": "264",
@@ -2468,7 +2487,9 @@
         "status": "metadata-complete"
       },
       "topics": [
-        "teacher-effort-value"
+        "teacher-effort-value",
+        "child-achievement-reasoning",
+        "adaptive-persistence"
       ]
     },
     {
@@ -2790,17 +2811,18 @@
         "beliefs"
       ],
       "evidenceType": "实验/干预",
-      "method": null,
-      "population": null,
-      "outcomes": null,
-      "limitations": null,
+      "method": "三项研究比较旁听不同评价与不含评价的对话。",
+      "population": "中国汉族 5 岁儿童，合计 N＝270",
+      "outcomes": "关于努力和能力的信念与评价",
+      "limitations": "测量的是儿童判断，不能据此推断其学习成果。该文作者为 Li Zhao 等。",
       "verification": "metadata-verified",
       "sourceURLs": [
         "https://doi.org/10.1111/cdev.13829",
         "https://api.crossref.org/works/10.1111/cdev.13829",
-        "https://academic.oup.com/chidev/article/93/6/1889/8255120"
+        "https://academic.oup.com/chidev/article/93/6/1889/8255120",
+        "https://srcd.onlinelibrary.wiley.com/doi/abs/10.1111/cdev.13829"
       ],
-      "checkedAt": "2026-10-22",
+      "checkedAt": "2026-12-08",
       "importedAt": "2026-10-21",
       "keywords": [
         "信念与意义",
@@ -2818,22 +2840,28 @@
           ]
         },
         "abstract": {
-          "status": "not-reviewed",
-          "sourceURLs": []
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://srcd.onlinelibrary.wiley.com/doi/abs/10.1111/cdev.13829"
+          ]
         },
         "fullText": {
           "status": "not-reviewed",
           "sourceURLs": []
         }
       },
-      "researchQuestion": null,
-      "questionStatus": "pending",
-      "summaryBasis": "none",
-      "findingSummary": null,
+      "researchQuestion": "儿童旁听成人评价他人是否轻松成功，会改变其对努力价值的判断吗？",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "findingSummary": "旁听成人肯定低努力表现的儿童，相比非评价基线，更倾向于降低对努力的评价。",
       "recordStatus": "verified",
       "theoreticalFramework": null,
       "sampleLocations": [],
-      "relatedPaperIds": [],
+      "relatedPaperIds": [
+        "400a335d-9621-817d-b2c2-ebe2a265fee9",
+        "leonard-2020-adult-testimony"
+      ],
       "conceptIds": [],
       "bibliography": {
         "volume": "93",
@@ -2850,7 +2878,8 @@
         "status": "metadata-complete"
       },
       "topics": [
-        "teacher-effort-value"
+        "teacher-effort-value",
+        "social-learning-of-effort"
       ]
     },
     {
@@ -2967,17 +2996,18 @@
         "learning"
       ],
       "evidenceType": "实验/干预",
-      "method": null,
-      "population": null,
-      "outcomes": null,
-      "limitations": null,
+      "method": "比较交错与集中练习、提取练习与重学，采集费力感、学习判断和策略选择。",
+      "population": "四项学习策略研究的参与者",
+      "outcomes": "主观费力感、学习成效判断、下次策略选择与部分研究中的延迟保持",
+      "limitations": "费力感与选择的统计中介关系不能单独确立因果，长期保持的结论需区分实验。",
       "verification": "metadata-verified",
       "sourceURLs": [
         "https://doi.org/10.1016/j.cogpsych.2019.101237",
         "https://api.crossref.org/works/10.1016/j.cogpsych.2019.101237",
-        "https://api.crossref.org/works/10.1016%2Fj.cogpsych.2019.101237"
+        "https://api.crossref.org/works/10.1016%2Fj.cogpsych.2019.101237",
+        "https://pubmed.ncbi.nlm.nih.gov/31470194/"
       ],
-      "checkedAt": "2026-10-21",
+      "checkedAt": "2026-12-08",
       "importedAt": "2026-10-21",
       "keywords": [
         "努力与有效学习",
@@ -2995,22 +3025,29 @@
           ]
         },
         "abstract": {
-          "status": "not-reviewed",
-          "sourceURLs": []
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://pubmed.ncbi.nlm.nih.gov/31470194/"
+          ]
         },
         "fullText": {
           "status": "not-reviewed",
           "sourceURLs": []
         }
       },
-      "researchQuestion": null,
-      "questionStatus": "pending",
-      "summaryBasis": "none",
-      "findingSummary": null,
+      "researchQuestion": "为什么学习者可能放弃费力却有利于长期记忆的策略？",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "findingSummary": "参与者更常把感觉费力的策略判断为学习效果较差，也更少选择该策略。研究 3 中选择较费力策略与更好的长期保持相关。",
       "recordStatus": "verified",
       "theoreticalFramework": null,
       "sampleLocations": [],
-      "relatedPaperIds": [],
+      "relatedPaperIds": [
+        "400a335d-9621-8121-b00b-ff13296f1dc9",
+        "400a335d-9621-81c4-b315-d12447f11234",
+        "job-2024-least-effort"
+      ],
       "conceptIds": [],
       "bibliography": {
         "volume": "115",
@@ -3025,7 +3062,10 @@
       "apa": {
         "text": "Kirk-Johnson, A., Galla, B. M., & Fraundorf, S. H. (2019). Perceiving effort as poor learning: The misinterpreted-effort hypothesis of how experienced effort and perceived learning relate to study strategy choice. Cognitive Psychology, 115, 101237. https://doi.org/10.1016/j.cogpsych.2019.101237",
         "status": "metadata-complete"
-      }
+      },
+      "topics": [
+        "effort-and-learning-choices"
+      ]
     },
     {
       "id": "400a335d-9621-8153-b96f-c52e4b415761",
@@ -3332,73 +3372,95 @@
     },
     {
       "id": "400a335d-9621-8164-8aa2-f046b9f897fe",
-      "citation": "Nicholls (1978)｜努力与能力推理的早期研究（题录待核）",
-      "title": "努力与能力推理的早期研究（题录待核）",
+      "citation": "Nicholls (1978)｜The Development of the Concepts of Effort and Ability, Perception of Academic Attainment, and the Understanding That Difficult Tasks Require More Ability",
+      "title": "The Development of the Concepts of Effort and Ability, Perception of Academic Attainment, and the Understanding That Difficult Tasks Require More Ability",
       "year": 1978,
       "originalYear": 1978,
       "onlineDate": null,
-      "journal": null,
-      "authors": [],
-      "doi": null,
+      "journal": "Child Development",
+      "authors": [
+        {
+          "given": "John G.",
+          "family": "Nicholls"
+        }
+      ],
+      "doi": "10.2307/1128250",
       "unverifiedDOI": null,
-      "publicationType": "unknown",
+      "publicationType": "journal-article",
       "themes": [
         "beliefs"
       ],
       "evidenceType": "理论/综述",
-      "method": null,
-      "population": null,
-      "outcomes": null,
-      "limitations": null,
-      "verification": "pending",
-      "sourceURLs": [],
-      "checkedAt": null,
+      "method": "分析不同年龄儿童的努力与能力因果解释。",
+      "population": "5–13 岁儿童",
+      "outcomes": "关于努力、能力、任务难度与成就的推断",
+      "limitations": "历史研究的年龄趋势受题目表述及样本约束。",
+      "verification": "metadata-verified",
+      "sourceURLs": [
+        "https://doi.org/10.2307/1128250",
+        "https://eric.ed.gov/?id=EJ191018"
+      ],
+      "checkedAt": "2026-12-08",
       "importedAt": "2026-10-21",
       "keywords": [
         "信念与意义",
-        "Beliefs & Meaning"
+        "Beliefs & Meaning",
+        "努力与能力概念的发展"
       ],
       "researcherIds": [],
-      "primaryURL": null,
+      "primaryURL": "https://doi.org/10.2307/1128250",
       "review": {
         "bibliographic": {
-          "status": "pending",
-          "checkedAt": null,
-          "sourceURLs": []
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.2307/1128250",
+            "https://eric.ed.gov/?id=EJ191018"
+          ]
         },
         "abstract": {
-          "status": "not-reviewed",
-          "sourceURLs": []
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://eric.ed.gov/?id=EJ191018"
+          ]
         },
         "fullText": {
           "status": "not-reviewed",
           "sourceURLs": []
         }
       },
-      "researchQuestion": null,
-      "questionStatus": "pending",
-      "summaryBasis": "none",
-      "findingSummary": null,
-      "resolutionNote": "原始记录仅有概括性题名；未确认唯一对应论文，不匹配推测 DOI。",
-      "recordStatus": "pending",
+      "researchQuestion": "儿童对努力、能力与任务难度的解释如何随年龄变化？",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "findingSummary": "报告四种努力与能力因果解释随年龄变化的趋势，并讨论儿童对难度和成就的理解。",
+      "resolutionNote": "原记录：Nicholls (1978)｜努力与能力推理的早期研究（题录待核）。已据作者、年份及主题匹配正式题录。",
+      "recordStatus": "verified",
       "theoreticalFramework": null,
       "sampleLocations": [],
-      "relatedPaperIds": [],
-      "conceptIds": [],
+      "relatedPaperIds": [
+        "400a335d-9621-81b2-97b8-e1f40dc1fa63",
+        "folmer-2008-effort-ability"
+      ],
+      "conceptIds": [
+        "effort-ability"
+      ],
       "bibliography": {
-        "volume": null,
-        "issue": null,
-        "pages": null,
+        "volume": "49",
+        "issue": "3",
+        "pages": "800-814",
         "articleNumber": null,
-        "publisher": null,
-        "sourceURL": null,
-        "checkedAt": null
+        "sourceURL": "https://eric.ed.gov/?id=EJ191018",
+        "checkedAt": "2026-12-08"
       },
       "publisherURL": null,
       "apa": {
-        "text": "[作者待核] (1978). 努力与能力推理的早期研究（题录待核）. [期刊待核].",
-        "status": "incomplete"
-      }
+        "text": "Nicholls, J. G. (1978). The Development of the Concepts of Effort and Ability, Perception of Academic Attainment, and the Understanding That Difficult Tasks Require More Ability. Child Development, 49(3), 800–814. https://doi.org/10.2307/1128250",
+        "status": "metadata-complete"
+      },
+      "topics": [
+        "child-achievement-reasoning"
+      ]
     },
     {
       "id": "400a335d-9621-8171-853e-fe64241ddad6",
@@ -3532,17 +3594,18 @@
         "regulation"
       ],
       "evidenceType": "实验/干预",
-      "method": null,
-      "population": null,
-      "outcomes": null,
-      "limitations": null,
+      "method": "四项实验比较旁听不同类型评价或描述后的等待表现。",
+      "population": "中国 5 岁儿童，合计 N＝180",
+      "outcomes": "等待意愿（该研究衡量努力的行为指标）",
+      "limitations": "等待行为是特定实验中的代理指标，与学习投入、挑战难度选择或坚持后的实际产出不同。",
       "verification": "metadata-verified",
       "sourceURLs": [
         "https://doi.org/10.1037/xge0001785",
         "https://api.crossref.org/works/10.1037/xge0001785",
-        "https://doi.apa.org/doi/10.1037/xge0001785"
+        "https://doi.apa.org/doi/10.1037/xge0001785",
+        "https://pubmed.ncbi.nlm.nih.gov/40569726/"
       ],
-      "checkedAt": "2026-10-21",
+      "checkedAt": "2026-12-08",
       "importedAt": "2026-10-21",
       "keywords": [
         "选择与调节",
@@ -3560,22 +3623,28 @@
           ]
         },
         "abstract": {
-          "status": "not-reviewed",
-          "sourceURLs": []
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://pubmed.ncbi.nlm.nih.gov/40569726/"
+          ]
         },
         "fullText": {
           "status": "not-reviewed",
           "sourceURLs": []
         }
       },
-      "researchQuestion": null,
-      "questionStatus": "pending",
-      "summaryBasis": "none",
-      "findingSummary": null,
+      "researchQuestion": "旁听他人被评价的方式，是否影响幼儿随后愿意等待多久？",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "findingSummary": "有些具体评价改变了儿童的等待行为，而非评价性描述和笼统负面评价未观察到相同效果。",
       "recordStatus": "verified",
       "theoreticalFramework": null,
       "sampleLocations": [],
-      "relatedPaperIds": [],
+      "relatedPaperIds": [
+        "400a335d-9621-8141-89ee-c7f8e05bd23b",
+        "leonard-2020-adult-testimony"
+      ],
       "conceptIds": [],
       "bibliography": {
         "volume": "154",
@@ -3592,7 +3661,8 @@
         "status": "metadata-complete"
       },
       "topics": [
-        "teacher-effort-value"
+        "teacher-effort-value",
+        "social-learning-of-effort"
       ]
     },
     {
@@ -3972,16 +4042,21 @@
     },
     {
       "id": "400a335d-9621-81b2-97b8-e1f40dc1fa63",
-      "citation": "Nicholls (1984)｜目标卷入与能力判断理论（题录待核）",
-      "title": "目标卷入与能力判断理论（题录待核）",
+      "citation": "Nicholls (1984)｜Achievement motivation: Conceptions of ability, subjective experience, task choice, and performance",
+      "title": "Achievement motivation: Conceptions of ability, subjective experience, task choice, and performance",
       "year": 1984,
       "originalYear": 1984,
       "onlineDate": null,
-      "journal": null,
-      "authors": [],
-      "doi": null,
+      "journal": "Psychological Review",
+      "authors": [
+        {
+          "given": "John G.",
+          "family": "Nicholls"
+        }
+      ],
+      "doi": "10.1037/0033-295X.91.3.328",
       "unverifiedDOI": null,
-      "publicationType": "unknown",
+      "publicationType": "journal-article",
       "themes": [
         "beliefs"
       ],
@@ -3990,21 +4065,28 @@
       "population": null,
       "outcomes": null,
       "limitations": null,
-      "verification": "pending",
-      "sourceURLs": [],
-      "checkedAt": null,
+      "verification": "metadata-verified",
+      "sourceURLs": [
+        "https://doi.org/10.1037/0033-295X.91.3.328",
+        "https://doi.org/10.1037/0033-295X.91.3.328"
+      ],
+      "checkedAt": "2026-12-08",
       "importedAt": "2026-10-21",
       "keywords": [
         "信念与意义",
-        "Beliefs & Meaning"
+        "Beliefs & Meaning",
+        "目标卷入与能力判断"
       ],
       "researcherIds": [],
-      "primaryURL": null,
+      "primaryURL": "https://doi.org/10.1037/0033-295X.91.3.328",
       "review": {
         "bibliographic": {
-          "status": "pending",
-          "checkedAt": null,
-          "sourceURLs": []
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.1037/0033-295X.91.3.328",
+            "https://doi.org/10.1037/0033-295X.91.3.328"
+          ]
         },
         "abstract": {
           "status": "not-reviewed",
@@ -4019,26 +4101,33 @@
       "questionStatus": "pending",
       "summaryBasis": "none",
       "findingSummary": null,
-      "resolutionNote": "原始记录仅有概括性题名；未确认唯一对应论文，不匹配推测 DOI。",
-      "recordStatus": "pending",
+      "resolutionNote": "原记录：Nicholls (1984)｜目标卷入与能力判断理论（题录待核）。已据作者、年份及主题匹配正式题录。",
+      "recordStatus": "verified",
       "theoreticalFramework": null,
       "sampleLocations": [],
-      "relatedPaperIds": [],
-      "conceptIds": [],
+      "relatedPaperIds": [
+        "400a335d-9621-8164-8aa2-f046b9f897fe",
+        "folmer-2008-effort-ability"
+      ],
+      "conceptIds": [
+        "effort-ability"
+      ],
       "bibliography": {
-        "volume": null,
-        "issue": null,
-        "pages": null,
+        "volume": "91",
+        "issue": "3",
+        "pages": "328-346",
         "articleNumber": null,
-        "publisher": null,
-        "sourceURL": null,
-        "checkedAt": null
+        "sourceURL": "https://doi.org/10.1037/0033-295X.91.3.328",
+        "checkedAt": "2026-12-08"
       },
       "publisherURL": null,
       "apa": {
-        "text": "[作者待核] (1984). 目标卷入与能力判断理论（题录待核）. [期刊待核].",
-        "status": "incomplete"
-      }
+        "text": "Nicholls, J. G. (1984). Achievement motivation: Conceptions of ability, subjective experience, task choice, and performance. Psychological Review, 91(3), 328–346. https://doi.org/10.1037/0033-295X.91.3.328",
+        "status": "metadata-complete"
+      },
+      "topics": [
+        "child-achievement-reasoning"
+      ]
     },
     {
       "id": "400a335d-9621-81b2-bbae-f43812d46c31",
@@ -4170,17 +4259,18 @@
         "value"
       ],
       "evidenceType": "实验/干预",
-      "method": null,
-      "population": null,
-      "outcomes": null,
-      "limitations": null,
+      "method": "注册报告在训练阶段区分奖励高努力选择与奖励好表现，随后测量无奖选择。",
+      "population": "认知任务实验参与者",
+      "outcomes": "无奖励时对高难任务的选择；近迁移与远迁移",
+      "limitations": "奖励停止后的任务选择不等同于稳定价值观，迁移结果需按任务分别解读。",
       "verification": "metadata-verified",
       "sourceURLs": [
         "https://doi.org/10.1038/s41562-024-01842-7",
         "https://api.crossref.org/works/10.1038/s41562-024-01842-7",
-        "https://api.crossref.org/works/10.1038%2Fs41562-024-01842-7"
+        "https://api.crossref.org/works/10.1038%2Fs41562-024-01842-7",
+        "https://www.nature.com/articles/s41562-024-01842-7"
       ],
-      "checkedAt": "2026-10-21",
+      "checkedAt": "2026-12-08",
       "importedAt": "2026-10-21",
       "keywords": [
         "价值与成本",
@@ -4201,22 +4291,29 @@
           ]
         },
         "abstract": {
-          "status": "not-reviewed",
-          "sourceURLs": []
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://www.nature.com/articles/s41562-024-01842-7"
+          ]
         },
         "fullText": {
           "status": "not-reviewed",
           "sourceURLs": []
         }
       },
-      "researchQuestion": null,
-      "questionStatus": "pending",
-      "summaryBasis": "none",
-      "findingSummary": null,
+      "researchQuestion": "奖励选择费力任务能否形成奖励停止后仍保留的努力偏好？",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "findingSummary": "奖励努力选择后，原任务中的近迁移证据有限，新任务中的远迁移结果混合。",
       "recordStatus": "verified",
       "theoreticalFramework": null,
       "sampleLocations": [],
-      "relatedPaperIds": [],
+      "relatedPaperIds": [
+        "400a335d-9621-8147-816c-cd739b5d6ec1",
+        "400a335d-9621-8121-b00b-ff13296f1dc9",
+        "job-2024-least-effort"
+      ],
       "conceptIds": [
         "effort-value"
       ],
@@ -4235,7 +4332,9 @@
         "status": "metadata-complete"
       },
       "topics": [
-        "teacher-effort-value"
+        "teacher-effort-value",
+        "adaptive-persistence",
+        "effort-and-learning-choices"
       ]
     },
     {
@@ -4909,7 +5008,9 @@
       "recordStatus": "verified",
       "theoreticalFramework": null,
       "sampleLocations": [],
-      "relatedPaperIds": [],
+      "relatedPaperIds": [
+        "zhao-kushnir-2023-moral-cost"
+      ],
       "conceptIds": [
         "moral-effort"
       ],
@@ -5140,7 +5241,7 @@
       },
       "publisherURL": "https://www.sciencedirect.com/science/article/pii/S0738059314000753",
       "apa": {
-        "text": "Fwu, B.-J., Wei, C.-F., Chen, S.-W., Wang, H.-H. (2014). Effort counts: The moral significance of effort in the patterns of credit assignment on math learning in the Confucian cultural context. International Journal of Educational Development, 39, 157–162. https://doi.org/10.1016/j.ijedudev.2014.07.010",
+        "text": "Fwu, B.-J., Wei, C.-F., Chen, S.-W., & Wang, H.-H. (2014). Effort counts: The moral significance of effort in the patterns of credit assignment on math learning in the Confucian cultural context. International Journal of Educational Development, 39, 157–162. https://doi.org/10.1016/j.ijedudev.2014.07.010",
         "status": "metadata-complete"
       },
       "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
@@ -5259,7 +5360,7 @@
       },
       "publisherURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01366/full",
       "apa": {
-        "text": "Chen, S.-W., Fwu, B.-J., Wei, C.-F., Wang, H.-H. (2016). High-School Teachers’ Beliefs about Effort and Their Attitudes toward Struggling and Smart Students in a Confucian Society. Frontiers in Psychology, 7, 1366. https://doi.org/10.3389/fpsyg.2016.01366",
+        "text": "Chen, S.-W., Fwu, B.-J., Wei, C.-F., & Wang, H.-H. (2016). High-School Teachers’ Beliefs about Effort and Their Attitudes toward Struggling and Smart Students in a Confucian Society. Frontiers in Psychology, 7, Article 1366. https://doi.org/10.3389/fpsyg.2016.01366",
         "status": "metadata-complete"
       },
       "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
@@ -5374,7 +5475,7 @@
       },
       "publisherURL": "https://pubmed.ncbi.nlm.nih.gov/28119648/",
       "apa": {
-        "text": "Fwu, B.-J., Chen, S.-W., Wei, C.-F., Wang, H.-H. (2017). The Mediating Role of Self-Exertion on the Effects of Effort on Learning Virtues and Emotional Distress in Academic Failure in a Confucian Context. Frontiers in Psychology, 7, 2047. https://doi.org/10.3389/fpsyg.2016.02047",
+        "text": "Fwu, B.-J., Chen, S.-W., Wei, C.-F., & Wang, H.-H. (2017). The Mediating Role of Self-Exertion on the Effects of Effort on Learning Virtues and Emotional Distress in Academic Failure in a Confucian Context. Frontiers in Psychology, 7, Article 2047. https://doi.org/10.3389/fpsyg.2016.02047",
         "status": "metadata-complete"
       },
       "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
@@ -5489,7 +5590,7 @@
       },
       "publisherURL": "https://www.tandfonline.com/doi/full/10.1080/01443410.2016.1152355",
       "apa": {
-        "text": "Fwu, B.-J., Wang, H.-H., Chen, S.-W., Wei, C.-F. (2017). ‘Feeling bad’ or ‘being bad?’ The trapping effect of effort in academic failure in a Confucian cultural context. Educational Psychology, 37(4), 506–519. https://doi.org/10.1080/01443410.2016.1152355",
+        "text": "Fwu, B.-J., Wang, H.-H., Chen, S.-W., & Wei, C.-F. (2017). ‘Feeling bad’ or ‘being bad?’ The trapping effect of effort in academic failure in a Confucian cultural context. Educational Psychology, 37(4), 506–519. https://doi.org/10.1080/01443410.2016.1152355",
         "status": "metadata-complete"
       },
       "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
@@ -5613,7 +5714,7 @@
       },
       "publisherURL": "https://www.sciencedirect.com/science/article/pii/S1871187117301517",
       "apa": {
-        "text": "Fwu, B.-J., Chen, S.-W., Wei, C.-F., Wang, H.-H. (2018). I believe; therefore, I work harder: The significance of reflective thinking on effort-making in academic failure in a Confucian-heritage cultural context. Thinking Skills and Creativity, 30, 19–30. https://doi.org/10.1016/j.tsc.2018.01.004",
+        "text": "Fwu, B.-J., Chen, S.-W., Wei, C.-F., & Wang, H.-H. (2018). I believe; therefore, I work harder: The significance of reflective thinking on effort-making in academic failure in a Confucian-heritage cultural context. Thinking Skills and Creativity, 30, 19–30. https://doi.org/10.1016/j.tsc.2018.01.004",
         "status": "metadata-complete"
       },
       "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
@@ -5659,9 +5760,10 @@
       "limitations": "书章；题录来源已定位，编辑、页码或DOI缺失字段待补；不视为新期刊实证论文。",
       "verification": "metadata-verified",
       "sourceURLs": [
-        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full",
+        "https://psy.site.nthu.edu.tw/p/404-1135-125414.php?Lang=zh-tw"
       ],
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "importedAt": "2026-12-07",
       "findingSummary": null,
       "keywords": [
@@ -5682,9 +5784,9 @@
       "review": {
         "bibliographic": {
           "status": "verified",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-08",
           "sourceURLs": [
-            "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full"
+            "https://psy.site.nthu.edu.tw/p/404-1135-125414.php?Lang=zh-tw"
           ]
         },
         "abstract": {
@@ -5721,18 +5823,19 @@
       "bibliography": {
         "volume": null,
         "issue": null,
-        "pages": "207–221",
+        "pages": "207-221",
         "articleNumber": null,
-        "publisher": null,
-        "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full",
-        "checkedAt": "2026-12-07"
+        "publisher": "Routledge",
+        "sourceURL": "https://psy.site.nthu.edu.tw/p/404-1135-125414.php?Lang=zh-tw",
+        "checkedAt": "2026-12-08"
       },
       "publisherURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full",
       "apa": {
-        "text": "Chen, S.-W., Fwu, B.-J., Wei, C.-F., Wang, H.-H. (2019). Effort beliefs count: The predictive effects of effort beliefs on students’ emotion, attribution, and behavior toward academic failure in a Confucian cultural context. Asian Education Miracles: In Search of Sociocultural and Psychological Explanations, 207–221. ",
+        "text": "Chen, S.-W., Fwu, B.-J., Wei, C.-F., & Wang, H.-H. (2019). Effort beliefs count: The predictive effects of effort beliefs on students’ emotion, attribution, and behavior toward academic failure in a Confucian cultural context. Asian Education Miracles: In Search of Sociocultural and Psychological Explanations, 207–221.",
         "status": "incomplete"
       },
-      "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
+      "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。",
+      "resolutionNote": "已据作者所在大学的著作目录核对出版物、编者与页码。章节 DOI 尚待核实。"
     },
     {
       "id": "wang-chen-2020-parent-effort",
@@ -5839,7 +5942,7 @@
       },
       "publisherURL": "https://lawdata.com.tw/tw/detail.aspx?no=592",
       "apa": {
-        "text": "Wang, K.-H., Chen, S.-W. (2020). The predictive effects of parents’ beliefs about effort on their children’s learning engagement: Two mediated models. Indigenous Psychological Research in Chinese Societies, 54, 63–111. https://doi.org/10.6254/IPRCS.202012_(54).0002",
+        "text": "Wang, K.-H., & Chen, S.-W. (2020). The predictive effects of parents’ beliefs about effort on their children’s learning engagement: Two mediated models. Indigenous Psychological Research in Chinese Societies, 54, 63–111. https://doi.org/10.6254/IPRCS.202012_(54).0002",
         "status": "metadata-complete"
       },
       "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
@@ -5954,7 +6057,7 @@
       },
       "publisherURL": "https://scholars.lib.ntu.edu.tw/entities/publication/1003a50b-3562-4228-bedb-e6dccd767ee8",
       "apa": {
-        "text": "Fwu, B.-J., Wei, C.-F., Chen, S.-W., Wang, H.-H. (2021). To work hard or not? The conflicting effects of negative emotions on persistence after academic failure in a Confucian heritage cultural context. Emotions in Learning, Teaching, and Leadership: Asian Perspectives. https://doi.org/10.4324/9780429353581-1",
+        "text": "Fwu, B.-J., Wei, C.-F., Chen, S.-W., & Wang, H.-H. (2021). To work hard or not? The conflicting effects of negative emotions on persistence after academic failure in a Confucian heritage cultural context. Emotions in Learning, Teaching, and Leadership: Asian Perspectives. https://doi.org/10.4324/9780429353581-1",
         "status": "incomplete"
       },
       "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
@@ -6061,10 +6164,1219 @@
       },
       "publisherURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1058456/full",
       "apa": {
-        "text": "Chen, S.-W. (2023). Learning motivations and effort beliefs in Confucian cultural context: A dual-mode theoretical framework of achievement goal. Frontiers in Psychology, 14, 1058456. https://doi.org/10.3389/fpsyg.2023.1058456",
+        "text": "Chen, S.-W. (2023). Learning motivations and effort beliefs in Confucian cultural context: A dual-mode theoretical framework of achievement goal. Frontiers in Psychology, 14, Article 1058456. https://doi.org/10.3389/fpsyg.2023.1058456",
         "status": "metadata-complete"
       },
       "provenanceNote": "公开学术资料新增；私人阅读笔记独立保存。"
+    },
+    {
+      "id": "mueller-dweck-1998",
+      "title": "Praise for intelligence can undermine children's motivation and performance",
+      "year": 1998,
+      "originalYear": 1998,
+      "onlineDate": null,
+      "journal": "Journal of Personality and Social Psychology",
+      "authors": [
+        {
+          "given": "Claudia M.",
+          "family": "Mueller"
+        },
+        {
+          "given": "Carol S.",
+          "family": "Dweck"
+        }
+      ],
+      "doi": "10.1037/0022-3514.75.1.33",
+      "publicationType": "journal-article",
+      "evidenceType": "实验/干预",
+      "primaryURL": "https://doi.org/10.1037/0022-3514.75.1.33",
+      "sourceURLs": [
+        "https://doi.org/10.1037/0022-3514.75.1.33",
+        "https://pubmed.ncbi.nlm.nih.gov/9686450/"
+      ],
+      "themes": [
+        "beliefs",
+        "learning"
+      ],
+      "primaryTheme": "beliefs",
+      "conceptIds": [
+        "effort-ability",
+        "effort-behavior"
+      ],
+      "topics": [
+        "teacher-effort-value",
+        "social-learning-of-effort"
+      ],
+      "keywords": [
+        "努力",
+        "努力表扬"
+      ],
+      "researcherIds": [],
+      "relatedPaperIds": [
+        "gunderson-2013-parent-praise",
+        "haimovitz-dweck-2016-failure"
+      ],
+      "sampleLocations": [],
+      "verification": "metadata-verified",
+      "recordStatus": "verified",
+      "citation": "Mueller & Dweck (1998)｜Praise for intelligence can undermine children's motivation and performance",
+      "bibliography": {
+        "volume": "75",
+        "issue": "1",
+        "pages": "33-52",
+        "articleNumber": null,
+        "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/9686450/",
+        "checkedAt": "2026-12-08"
+      },
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.1037/0022-3514.75.1.33",
+            "https://pubmed.ncbi.nlm.nih.gov/9686450/"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://pubmed.ncbi.nlm.nih.gov/9686450/"
+          ]
+        }
+      },
+      "researchQuestion": "智力表扬和努力表扬如何改变失败后的反应？",
+      "method": "六项实验比较成功后的智力与努力表扬。",
+      "population": "五年级学生",
+      "outcomes": "学习与表现目标、失败后坚持、任务享受和表现",
+      "findingSummary": "与表扬努力相比，表扬智力的学生更偏向表现目标，遇到失败后坚持较少、享受较少，后续任务表现也较差。",
+      "limitations": "比较针对特定反馈措辞和短期任务，不能直接推广到所有年龄与课堂。",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "checkedAt": "2026-12-08",
+      "apa": {
+        "text": "Mueller, C. M., & Dweck, C. S. (1998). Praise for intelligence can undermine children's motivation and performance. Journal of Personality and Social Psychology, 75(1), 33–52. https://doi.org/10.1037/0022-3514.75.1.33",
+        "status": "metadata-complete"
+      }
+    },
+    {
+      "id": "gunderson-2013-parent-praise",
+      "title": "Parent praise to 1- to 3-year-olds predicts children's motivational frameworks 5 years later",
+      "year": 2013,
+      "originalYear": 2013,
+      "onlineDate": "2013-02-11",
+      "journal": "Child Development",
+      "authors": [
+        {
+          "given": "Elizabeth A.",
+          "family": "Gunderson"
+        },
+        {
+          "given": "Sarah J.",
+          "family": "Gripshover"
+        },
+        {
+          "given": "Carissa",
+          "family": "Romero"
+        },
+        {
+          "given": "Carol S.",
+          "family": "Dweck"
+        },
+        {
+          "given": "Susan",
+          "family": "Goldin-Meadow"
+        },
+        {
+          "given": "Susan C.",
+          "family": "Levine"
+        }
+      ],
+      "doi": "10.1111/cdev.12064",
+      "publicationType": "journal-article",
+      "evidenceType": "纵向观察",
+      "primaryURL": "https://doi.org/10.1111/cdev.12064",
+      "sourceURLs": [
+        "https://doi.org/10.1111/cdev.12064",
+        "https://pubmed.ncbi.nlm.nih.gov/23397904/"
+      ],
+      "themes": [
+        "beliefs",
+        "learning"
+      ],
+      "primaryTheme": "beliefs",
+      "conceptIds": [
+        "effort-ability"
+      ],
+      "topics": [
+        "social-learning-of-effort"
+      ],
+      "keywords": [
+        "努力",
+        "家庭过程表扬"
+      ],
+      "researcherIds": [],
+      "relatedPaperIds": [
+        "mueller-dweck-1998",
+        "haimovitz-dweck-2016-failure"
+      ],
+      "sampleLocations": [],
+      "verification": "metadata-verified",
+      "recordStatus": "verified",
+      "citation": "Gunderson et al. (2013)｜Parent praise to 1- to 3-year-olds predicts children's motivational frameworks 5 years later",
+      "bibliography": {
+        "volume": "84",
+        "issue": "5",
+        "pages": "1526-1541",
+        "articleNumber": null,
+        "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/23397904/",
+        "checkedAt": "2026-12-08"
+      },
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.1111/cdev.12064",
+            "https://pubmed.ncbi.nlm.nih.gov/23397904/"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://pubmed.ncbi.nlm.nih.gov/23397904/"
+          ]
+        }
+      },
+      "researchQuestion": "家庭中自然出现的过程表扬能否预测儿童后来的动机信念？",
+      "method": "对亲子自然互动中的表扬进行编码，随访约五年。",
+      "population": "53 名儿童，家庭观察时 14–38 个月，随访时 7–8 岁",
+      "outcomes": "过程表扬及增量动机框架",
+      "findingSummary": "早期过程表扬预测后续增量动机框架。早期针对儿童内在特质的表扬与后续固定能力框架未见相应关联。",
+      "limitations": "自然观察和小样本随访支持预测关系，无法排除共同影响家庭语言与儿童信念的因素。",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "checkedAt": "2026-12-08",
+      "apa": {
+        "text": "Gunderson, E. A., Gripshover, S. J., Romero, C., Dweck, C. S., Goldin-Meadow, S., & Levine, S. C. (2013). Parent praise to 1- to 3-year-olds predicts children's motivational frameworks 5 years later. Child Development, 84(5), 1526–1541. https://doi.org/10.1111/cdev.12064",
+        "status": "metadata-complete"
+      }
+    },
+    {
+      "id": "haimovitz-dweck-2016-failure",
+      "title": "Parents’ Views of Failure Predict Children’s Fixed and Growth Intelligence Mind-Sets",
+      "year": 2016,
+      "originalYear": 2016,
+      "onlineDate": "2016-04-25",
+      "journal": "Psychological Science",
+      "authors": [
+        {
+          "given": "Kyla",
+          "family": "Haimovitz"
+        },
+        {
+          "given": "Carol S.",
+          "family": "Dweck"
+        }
+      ],
+      "doi": "10.1177/0956797616639727",
+      "publicationType": "journal-article",
+      "evidenceType": "混合设计",
+      "primaryURL": "https://doi.org/10.1177/0956797616639727",
+      "sourceURLs": [
+        "https://doi.org/10.1177/0956797616639727",
+        "https://pubmed.ncbi.nlm.nih.gov/27113733/",
+        "https://doi.org/10.1177/0956797617697952"
+      ],
+      "themes": [
+        "beliefs",
+        "learning"
+      ],
+      "primaryTheme": "beliefs",
+      "conceptIds": [
+        "effort-ability"
+      ],
+      "topics": [
+        "social-learning-of-effort"
+      ],
+      "keywords": [
+        "努力",
+        "失败反馈"
+      ],
+      "researcherIds": [],
+      "relatedPaperIds": [
+        "mueller-dweck-1998",
+        "gunderson-2013-parent-praise"
+      ],
+      "sampleLocations": [],
+      "verification": "metadata-verified",
+      "recordStatus": "verified",
+      "citation": "Haimovitz & Dweck (2016)｜Parents’ Views of Failure Predict Children’s Fixed and Growth Intelligence Mind-Sets",
+      "bibliography": {
+        "volume": "27",
+        "issue": "6",
+        "pages": "859-869",
+        "articleNumber": null,
+        "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/27113733/",
+        "checkedAt": "2026-12-08"
+      },
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.1177/0956797616639727",
+            "https://pubmed.ncbi.nlm.nih.gov/27113733/",
+            "https://doi.org/10.1177/0956797617697952"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://pubmed.ncbi.nlm.nih.gov/27113733/"
+          ]
+        }
+      },
+      "researchQuestion": "父母如何看待失败，是否与儿童的智力可塑性信念相关？",
+      "method": "结合亲子关联研究和对父母失败观的实验操纵，考察其对儿童失败的反应。",
+      "population": "父母与儿童；部分研究以父母作答为主",
+      "outcomes": "父母失败观、反馈倾向和儿童智力信念",
+      "findingSummary": "父母将失败视为损害性经历时，更倾向关注表现与能力。儿童能感知父母的失败观，该信念与其固定智力观相关。",
+      "limitations": "对父母反应的实验发现与亲子信念的关联发现来自不同分析，不能合并为已验证的长期因果链。",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "checkedAt": "2026-12-08",
+      "resolutionNote": "采用 2017 年勘误后的题名。勘误说明，原分析并未比较父母两类信念对儿童智力观的预测强弱。",
+      "apa": {
+        "text": "Haimovitz, K., & Dweck, C. S. (2016). Parents’ Views of Failure Predict Children’s Fixed and Growth Intelligence Mind-Sets. Psychological Science, 27(6), 859–869. https://doi.org/10.1177/0956797616639727",
+        "status": "metadata-complete"
+      }
+    },
+    {
+      "id": "leonard-2017-infant-persistence",
+      "title": "Infants make more attempts to achieve a goal when they see adults persist",
+      "year": 2017,
+      "originalYear": 2017,
+      "onlineDate": null,
+      "journal": "Science",
+      "authors": [
+        {
+          "given": "Julia A.",
+          "family": "Leonard"
+        },
+        {
+          "given": "Yuna",
+          "family": "Lee"
+        },
+        {
+          "given": "Laura E.",
+          "family": "Schulz"
+        }
+      ],
+      "doi": "10.1126/science.aan2317",
+      "publicationType": "journal-article",
+      "evidenceType": "实验/干预",
+      "primaryURL": "https://doi.org/10.1126/science.aan2317",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.aan2317",
+        "https://dspace.mit.edu/entities/publication/20eb68c8-36d9-4b4a-b093-84384ba532b1"
+      ],
+      "themes": [
+        "regulation",
+        "learning"
+      ],
+      "primaryTheme": "regulation",
+      "conceptIds": [
+        "effort-behavior"
+      ],
+      "topics": [
+        "social-learning-of-effort"
+      ],
+      "keywords": [
+        "努力",
+        "成人示范"
+      ],
+      "researcherIds": [],
+      "relatedPaperIds": [
+        "leonard-2020-adult-testimony",
+        "kim-2025-adaptive-persistence"
+      ],
+      "sampleLocations": [],
+      "verification": "metadata-verified",
+      "recordStatus": "verified",
+      "citation": "Leonard et al. (2017)｜Infants make more attempts to achieve a goal when they see adults persist",
+      "bibliography": {
+        "volume": "357",
+        "issue": "6357",
+        "pages": "1290-1294",
+        "articleNumber": null,
+        "sourceURL": "https://dspace.mit.edu/entities/publication/20eb68c8-36d9-4b4a-b093-84384ba532b1",
+        "checkedAt": "2026-12-08"
+      },
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.1126/science.aan2317",
+            "https://dspace.mit.edu/entities/publication/20eb68c8-36d9-4b4a-b093-84384ba532b1"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://dspace.mit.edu/entities/publication/20eb68c8-36d9-4b4a-b093-84384ba532b1"
+          ]
+        }
+      },
+      "researchQuestion": "成人遇阻后反复尝试，是否改变婴儿面对新任务时的行为？",
+      "method": "比较成人多次尝试后达成目标、轻松达成目标和基线情境，然后给婴儿新任务。",
+      "population": "15 个月婴儿，三项研究合计 N＝262",
+      "outcomes": "新任务中为达到目标所做的尝试次数",
+      "findingSummary": "观察成人多次尝试后成功的婴儿，在新任务中尝试次数更多。教学线索调节了效应。",
+      "limitations": "短时新任务中的尝试次数与长期学业坚持是不同指标。",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "checkedAt": "2026-12-08",
+      "apa": {
+        "text": "Leonard, J. A., Lee, Y., & Schulz, L. E. (2017). Infants make more attempts to achieve a goal when they see adults persist. Science, 357(6357), 1290–1294. https://doi.org/10.1126/science.aan2317",
+        "status": "metadata-complete"
+      }
+    },
+    {
+      "id": "leonard-2020-adult-testimony",
+      "title": "How Adults’ Actions, Outcomes, and Testimony Affect Preschoolers’ Persistence",
+      "year": 2020,
+      "originalYear": 2020,
+      "onlineDate": "2019-09-09",
+      "journal": "Child Development",
+      "authors": [
+        {
+          "given": "Julia A.",
+          "family": "Leonard"
+        },
+        {
+          "given": "Andrea",
+          "family": "Garcia"
+        },
+        {
+          "given": "Laura E.",
+          "family": "Schulz"
+        }
+      ],
+      "doi": "10.1111/cdev.13305",
+      "publicationType": "journal-article",
+      "evidenceType": "实验/干预",
+      "primaryURL": "https://doi.org/10.1111/cdev.13305",
+      "sourceURLs": [
+        "https://doi.org/10.1111/cdev.13305",
+        "https://srcd.onlinelibrary.wiley.com/doi/abs/10.1111/cdev.13305"
+      ],
+      "themes": [
+        "regulation",
+        "learning",
+        "value"
+      ],
+      "primaryTheme": "regulation",
+      "conceptIds": [
+        "effort-value",
+        "effort-behavior",
+        "teacher-effort-value-messages"
+      ],
+      "topics": [
+        "social-learning-of-effort",
+        "adaptive-persistence",
+        "teacher-effort-value"
+      ],
+      "keywords": [
+        "努力",
+        "成人示范与价值信息"
+      ],
+      "researcherIds": [],
+      "relatedPaperIds": [
+        "400a335d-9621-8141-89ee-c7f8e05bd23b",
+        "400a335d-9621-817d-b2c2-ebe2a265fee9",
+        "leonard-2017-infant-persistence",
+        "kim-2025-adaptive-persistence"
+      ],
+      "sampleLocations": [],
+      "verification": "metadata-verified",
+      "recordStatus": "verified",
+      "citation": "Leonard et al. (2020)｜How Adults’ Actions, Outcomes, and Testimony Affect Preschoolers’ Persistence",
+      "bibliography": {
+        "volume": "91",
+        "issue": "4",
+        "pages": "1254-1271",
+        "articleNumber": null,
+        "sourceURL": "https://srcd.onlinelibrary.wiley.com/doi/abs/10.1111/cdev.13305",
+        "checkedAt": "2026-12-08"
+      },
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.1111/cdev.13305",
+            "https://srcd.onlinelibrary.wiley.com/doi/abs/10.1111/cdev.13305"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://srcd.onlinelibrary.wiley.com/doi/abs/10.1111/cdev.13305"
+          ]
+        }
+      },
+      "researchQuestion": "成人的行动、成败和口头强调努力价值，分别怎样影响幼儿坚持？",
+      "method": "四项实验比较成人努力程度、任务结果和语言信息。",
+      "population": "4–5 岁儿童，N＝520",
+      "outcomes": "儿童在随后任务中的坚持行为",
+      "findingSummary": "成人示范成功比失败更能促使儿童坚持。成人努力程度的影响出现在成功条件下。成人成功且以行动示范所倡导的努力价值时，儿童最坚持。",
+      "limitations": "实验操纵包括示范者的行动和结果，不能仅归因于一句鼓励，也未测量长期课堂学习。",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "checkedAt": "2026-12-08",
+      "apa": {
+        "text": "Leonard, J. A., Garcia, A., & Schulz, L. E. (2020). How Adults’ Actions, Outcomes, and Testimony Affect Preschoolers’ Persistence. Child Development, 91(4), 1254–1271. https://doi.org/10.1111/cdev.13305",
+        "status": "metadata-complete"
+      }
+    },
+    {
+      "id": "kim-2025-adaptive-persistence",
+      "title": "Should I Stay or Should I Go? Children's Persistence in the Context of Diminishing Rewards",
+      "year": 2025,
+      "originalYear": 2025,
+      "onlineDate": null,
+      "journal": "Developmental Science",
+      "authors": [
+        {
+          "given": "Seokyung",
+          "family": "Kim"
+        },
+        {
+          "given": "Daniel",
+          "family": "Berry"
+        },
+        {
+          "given": "Stephanie M.",
+          "family": "Carlson"
+        }
+      ],
+      "doi": "10.1111/desc.13585",
+      "publicationType": "journal-article",
+      "evidenceType": "任务观察",
+      "primaryURL": "https://doi.org/10.1111/desc.13585",
+      "sourceURLs": [
+        "https://doi.org/10.1111/desc.13585",
+        "https://pubmed.ncbi.nlm.nih.gov/39472310/"
+      ],
+      "themes": [
+        "regulation",
+        "mechanisms"
+      ],
+      "primaryTheme": "regulation",
+      "conceptIds": [
+        "effort-choice",
+        "effort-behavior"
+      ],
+      "topics": [
+        "adaptive-persistence"
+      ],
+      "keywords": [
+        "努力",
+        "适应性坚持"
+      ],
+      "researcherIds": [],
+      "relatedPaperIds": [
+        "leonard-2017-infant-persistence",
+        "leonard-2020-adult-testimony"
+      ],
+      "sampleLocations": [],
+      "verification": "metadata-verified",
+      "recordStatus": "verified",
+      "citation": "Kim et al. (2025)｜Should I Stay or Should I Go? Children's Persistence in the Context of Diminishing Rewards",
+      "bibliography": {
+        "volume": "28",
+        "issue": "1",
+        "pages": null,
+        "articleNumber": "e13585",
+        "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/39472310/",
+        "checkedAt": "2026-12-08"
+      },
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.1111/desc.13585",
+            "https://pubmed.ncbi.nlm.nih.gov/39472310/"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://pubmed.ncbi.nlm.nih.gov/39472310/"
+          ]
+        }
+      },
+      "researchQuestion": "收益下降时，儿童如何在继续探索和回到较有利选项之间调整？",
+      "method": "模拟钓鱼任务设定递减成功概率，用潜类别分析选项序列。",
+      "population": "美国中西部 3–7 岁儿童，N＝136",
+      "outcomes": "探索新池、留在原池或返回较有利的池子",
+      "findingSummary": "样本中出现偏探索、偏利用和先探索再利用三种模式。年龄较大的儿童更可能利用已有信息或在探索与利用之间切换。",
+      "limitations": "类别取决于研究任务和统计模型，不能把它们当成稳定的人格类型。",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "checkedAt": "2026-12-08",
+      "apa": {
+        "text": "Kim, S., Berry, D., & Carlson, S. M. (2025). Should I Stay or Should I Go? Children's Persistence in the Context of Diminishing Rewards. Developmental Science, 28(1), Article e13585. https://doi.org/10.1111/desc.13585",
+        "status": "metadata-complete"
+      }
+    },
+    {
+      "id": "zhao-yang-2023-constraints",
+      "title": "She succeeded despite lack of ability or resources: Children's consideration of constraint in beliefs and reasoning about academic achievement",
+      "year": 2023,
+      "originalYear": 2023,
+      "onlineDate": "2022-10-06",
+      "journal": "Developmental Psychology",
+      "authors": [
+        {
+          "given": "Xin",
+          "family": "Zhao"
+        },
+        {
+          "given": "Xin",
+          "family": "Yang"
+        }
+      ],
+      "doi": "10.1037/dev0001465",
+      "publicationType": "journal-article",
+      "evidenceType": "情境判断",
+      "primaryURL": "https://doi.org/10.1037/dev0001465",
+      "sourceURLs": [
+        "https://doi.org/10.1037/dev0001465",
+        "https://pubmed.ncbi.nlm.nih.gov/36201816/"
+      ],
+      "themes": [
+        "beliefs",
+        "learning"
+      ],
+      "primaryTheme": "beliefs",
+      "conceptIds": [
+        "effort-ability",
+        "effort-value"
+      ],
+      "topics": [
+        "child-achievement-reasoning"
+      ],
+      "keywords": [
+        "努力",
+        "赵欣",
+        "儿童成就归因"
+      ],
+      "researcherIds": [
+        "zhao"
+      ],
+      "relatedPaperIds": [
+        "400a335d-9621-8125-96ca-d1bb2b19fa13",
+        "yang-2024-strivers-naturals",
+        "hu-2026-performance-trajectories"
+      ],
+      "sampleLocations": [],
+      "verification": "metadata-verified",
+      "recordStatus": "verified",
+      "citation": "Zhao & Yang (2023)｜She succeeded despite lack of ability or resources: Children's consideration of constraint in beliefs and reasoning about academic achievement",
+      "bibliography": {
+        "volume": "59",
+        "issue": "3",
+        "pages": "594-608",
+        "articleNumber": null,
+        "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/36201816/",
+        "checkedAt": "2026-12-08"
+      },
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.1037/dev0001465",
+            "https://pubmed.ncbi.nlm.nih.gov/36201816/"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://pubmed.ncbi.nlm.nih.gov/36201816/"
+          ]
+        }
+      },
+      "researchQuestion": "成就相同的情况下，儿童怎样理解克服能力或资源限制的成功者？",
+      "method": "用故事匹配考试成绩，比较有无能力或教育资源限制的角色。",
+      "population": "中国汉族 4–9 岁儿童 98 名及家长 92 名",
+      "outcomes": "能否克服限制的信念、努力推断和人物评价",
+      "findingSummary": "年龄较大的儿童更相信限制可以克服，更倾向推断克服限制者付出了较多努力，也更积极地评价该角色。",
+      "limitations": "故事判断反映对成就的解释，无法说明实际教育资源限制可以通过个人努力消除。",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "checkedAt": "2026-12-08",
+      "apa": {
+        "text": "Zhao, X., & Yang, X. (2023). She succeeded despite lack of ability or resources: Children's consideration of constraint in beliefs and reasoning about academic achievement. Developmental Psychology, 59(3), 594–608. https://doi.org/10.1037/dev0001465",
+        "status": "metadata-complete"
+      }
+    },
+    {
+      "id": "yang-2024-strivers-naturals",
+      "title": "The development and predictors of a preference for strivers over naturals in the United States and China",
+      "year": 2024,
+      "originalYear": 2024,
+      "onlineDate": "2023-09-25",
+      "journal": "Child Development",
+      "authors": [
+        {
+          "given": "Xin",
+          "family": "Yang"
+        },
+        {
+          "given": "Xin",
+          "family": "Zhao"
+        },
+        {
+          "given": "Yarrow",
+          "family": "Dunham"
+        },
+        {
+          "given": "Lin",
+          "family": "Bian"
+        }
+      ],
+      "doi": "10.1111/cdev.14012",
+      "publicationType": "journal-article",
+      "evidenceType": "情境判断",
+      "primaryURL": "https://doi.org/10.1111/cdev.14012",
+      "sourceURLs": [
+        "https://doi.org/10.1111/cdev.14012",
+        "https://pubmed.ncbi.nlm.nih.gov/37749890/"
+      ],
+      "themes": [
+        "beliefs",
+        "value"
+      ],
+      "primaryTheme": "beliefs",
+      "conceptIds": [
+        "effort-ability",
+        "effort-value"
+      ],
+      "topics": [
+        "child-achievement-reasoning"
+      ],
+      "keywords": [
+        "努力",
+        "赵欣",
+        "跨文化",
+        "勤奋者偏好"
+      ],
+      "researcherIds": [
+        "zhao"
+      ],
+      "relatedPaperIds": [
+        "400a335d-9621-8125-96ca-d1bb2b19fa13",
+        "zhao-yang-2023-constraints",
+        "hu-2026-performance-trajectories"
+      ],
+      "sampleLocations": [],
+      "verification": "metadata-verified",
+      "recordStatus": "verified",
+      "citation": "Yang et al. (2024)｜The development and predictors of a preference for strivers over naturals in the United States and China",
+      "bibliography": {
+        "volume": "95",
+        "issue": "2",
+        "pages": "593-608",
+        "articleNumber": null,
+        "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/37749890/",
+        "checkedAt": "2026-12-08"
+      },
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.1111/cdev.14012",
+            "https://pubmed.ncbi.nlm.nih.gov/37749890/"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://pubmed.ncbi.nlm.nih.gov/37749890/"
+          ]
+        }
+      },
+      "researchQuestion": "儿童何时开始偏爱勤奋者？哪些信念与这种偏好有关？",
+      "method": "三项预注册研究比较对勤奋者和有天赋者的偏好，并测量相关信念。",
+      "population": "中国与美国 4–9 岁儿童 221 名及家长 218 名",
+      "outcomes": "人物偏好、成功预期、努力与天赋的可控性信念",
+      "findingSummary": "两地样本从约 7 岁开始偏爱勤奋者。预期勤奋者更容易成功、认为努力比天赋更可控的儿童，更偏爱勤奋者。",
+      "limitations": "人物偏好与本人选择高努力任务是不同指标。两地样本也无法代表所有文化。",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "checkedAt": "2026-12-08",
+      "apa": {
+        "text": "Yang, X., Zhao, X., Dunham, Y., & Bian, L. (2024). The development and predictors of a preference for strivers over naturals in the United States and China. Child Development, 95(2), 593–608. https://doi.org/10.1111/cdev.14012",
+        "status": "metadata-complete"
+      }
+    },
+    {
+      "id": "hu-2026-performance-trajectories",
+      "title": "Children consider changes in performance over time when reasoning about academic achievements",
+      "year": 2026,
+      "originalYear": 2026,
+      "onlineDate": "2026-01-21",
+      "journal": "npj Science of Learning",
+      "authors": [
+        {
+          "given": "Ying",
+          "family": "Hu"
+        },
+        {
+          "given": "Yuhang",
+          "family": "Shu"
+        },
+        {
+          "given": "Xin",
+          "family": "Zhao"
+        }
+      ],
+      "doi": "10.1038/s41539-026-00401-1",
+      "publicationType": "journal-article",
+      "evidenceType": "情境判断",
+      "primaryURL": "https://doi.org/10.1038/s41539-026-00401-1",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41539-026-00401-1",
+        "https://pubmed.ncbi.nlm.nih.gov/41565694/"
+      ],
+      "themes": [
+        "beliefs",
+        "learning"
+      ],
+      "primaryTheme": "beliefs",
+      "conceptIds": [
+        "effort-ability",
+        "effort-value"
+      ],
+      "topics": [
+        "child-achievement-reasoning"
+      ],
+      "keywords": [
+        "努力",
+        "赵欣",
+        "胡颖",
+        "成绩轨迹"
+      ],
+      "researcherIds": [
+        "zhao"
+      ],
+      "relatedPaperIds": [
+        "400a335d-9621-8125-96ca-d1bb2b19fa13",
+        "zhao-yang-2023-constraints",
+        "yang-2024-strivers-naturals"
+      ],
+      "sampleLocations": [],
+      "verification": "metadata-verified",
+      "recordStatus": "verified",
+      "citation": "Hu et al. (2026)｜Children consider changes in performance over time when reasoning about academic achievements",
+      "bibliography": {
+        "volume": "11",
+        "issue": "1",
+        "pages": null,
+        "articleNumber": "13",
+        "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/41565694/",
+        "checkedAt": "2026-12-08"
+      },
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.1038/s41539-026-00401-1",
+            "https://pubmed.ncbi.nlm.nih.gov/41565694/"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://pubmed.ncbi.nlm.nih.gov/41565694/"
+          ]
+        }
+      },
+      "researchQuestion": "儿童是否根据成绩的变化轨迹区分努力和能力？",
+      "method": "三项预注册研究操纵故事角色的成绩轨迹与最终成绩。",
+      "population": "中国汉族 4–10 岁儿童，N＝256",
+      "outcomes": "努力与聪明程度推断、角色偏好",
+      "findingSummary": "最终成绩相同时，年龄较大的儿童更常将进步者判断为更勤奋、较不聪明，并更偏好进步者。改变最终成绩和总体成绩的匹配方式后，较年幼的儿童也表现出对进步者的偏好。",
+      "limitations": "实验使用虚构成绩轨迹，评价结果不能直接推广到儿童的真实学习表现。",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "checkedAt": "2026-12-08",
+      "apa": {
+        "text": "Hu, Y., Shu, Y., & Zhao, X. (2026). Children consider changes in performance over time when reasoning about academic achievements. npj Science of Learning, 11(1), Article 13. https://doi.org/10.1038/s41539-026-00401-1",
+        "status": "metadata-complete"
+      }
+    },
+    {
+      "id": "zhao-kushnir-2023-moral-cost",
+      "title": "When it's not easy to do the right thing: Developmental changes in understanding cost drive evaluations of moral praiseworthiness",
+      "year": 2023,
+      "originalYear": 2023,
+      "onlineDate": "2022-04-01",
+      "journal": "Developmental Science",
+      "authors": [
+        {
+          "given": "Xin",
+          "family": "Zhao"
+        },
+        {
+          "given": "Tamar",
+          "family": "Kushnir"
+        }
+      ],
+      "doi": "10.1111/desc.13257",
+      "publicationType": "journal-article",
+      "evidenceType": "情境判断",
+      "primaryURL": "https://doi.org/10.1111/desc.13257",
+      "sourceURLs": [
+        "https://doi.org/10.1111/desc.13257",
+        "https://pubmed.ncbi.nlm.nih.gov/35301779/"
+      ],
+      "themes": [
+        "moral",
+        "value"
+      ],
+      "primaryTheme": "moral",
+      "conceptIds": [
+        "moral-effort",
+        "effort-cost"
+      ],
+      "topics": [
+        "moral-value"
+      ],
+      "keywords": [
+        "努力",
+        "赵欣",
+        "道德赞许",
+        "身体与心理成本"
+      ],
+      "researcherIds": [
+        "zhao"
+      ],
+      "relatedPaperIds": [
+        "celniker-2023-moralization"
+      ],
+      "sampleLocations": [],
+      "verification": "metadata-verified",
+      "recordStatus": "verified",
+      "citation": "Zhao & Kushnir (2023)｜When it's not easy to do the right thing: Developmental changes in understanding cost drive evaluations of moral praiseworthiness",
+      "bibliography": {
+        "volume": "26",
+        "issue": "1",
+        "pages": null,
+        "articleNumber": "e13257",
+        "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/35301779/",
+        "checkedAt": "2026-12-08"
+      },
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.1111/desc.13257",
+            "https://pubmed.ncbi.nlm.nih.gov/35301779/"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://pubmed.ncbi.nlm.nih.gov/35301779/"
+          ]
+        }
+      },
+      "researchQuestion": "在道德行为相同的情况下，儿童何时开始因行为人承担成本而给予更高评价？",
+      "method": "两项研究比较为道德行为付出心理或身体成本的角色与无此成本的角色。",
+      "population": "4–9 岁儿童 192 名，成人 193 名",
+      "outcomes": "对角色是否值得赞许的判断，以及动机推断",
+      "findingSummary": "6–7 岁儿童已能认可承担身体成本的道德行为。8–9 岁儿童及成人还认可承担心理成本的行为。",
+      "limitations": "情境题测量道德赞许，不能用来推断真实品格、助人行为频率或学业努力价值。",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "checkedAt": "2026-12-08",
+      "apa": {
+        "text": "Zhao, X., & Kushnir, T. (2023). When it's not easy to do the right thing: Developmental changes in understanding cost drive evaluations of moral praiseworthiness. Developmental Science, 26(1), Article e13257. https://doi.org/10.1111/desc.13257",
+        "status": "metadata-complete"
+      }
+    },
+    {
+      "id": "folmer-2008-effort-ability",
+      "title": "Age-related changes in children’s understanding of effort and ability: Implications for attribution theory and motivation",
+      "year": 2008,
+      "originalYear": 2008,
+      "onlineDate": null,
+      "journal": "Journal of Experimental Child Psychology",
+      "authors": [
+        {
+          "given": "Amy S.",
+          "family": "Folmer"
+        },
+        {
+          "given": "David A.",
+          "family": "Cole"
+        },
+        {
+          "given": "Amanda B.",
+          "family": "Sigal"
+        },
+        {
+          "given": "Lovisa D.",
+          "family": "Benbow"
+        },
+        {
+          "given": "Lindsay F.",
+          "family": "Satterwhite"
+        },
+        {
+          "given": "Katherine E.",
+          "family": "Swygert"
+        },
+        {
+          "given": "Jeffrey A.",
+          "family": "Ciesla"
+        }
+      ],
+      "doi": "10.1016/j.jecp.2007.09.003",
+      "publicationType": "journal-article",
+      "evidenceType": "情境判断",
+      "primaryURL": "https://doi.org/10.1016/j.jecp.2007.09.003",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.jecp.2007.09.003",
+        "https://www.sciencedirect.com/science/article/pii/S0022096507001385"
+      ],
+      "themes": [
+        "beliefs",
+        "learning"
+      ],
+      "primaryTheme": "beliefs",
+      "conceptIds": [
+        "effort-ability"
+      ],
+      "topics": [
+        "child-achievement-reasoning"
+      ],
+      "keywords": [
+        "努力",
+        "努力",
+        "能力归因"
+      ],
+      "researcherIds": [],
+      "relatedPaperIds": [
+        "400a335d-9621-8164-8aa2-f046b9f897fe",
+        "400a335d-9621-81b2-97b8-e1f40dc1fa63"
+      ],
+      "sampleLocations": [],
+      "verification": "metadata-verified",
+      "recordStatus": "verified",
+      "citation": "Folmer et al. (2008)｜Age-related changes in children’s understanding of effort and ability: Implications for attribution theory and motivation",
+      "bibliography": {
+        "volume": "99",
+        "issue": "2",
+        "pages": "114-134",
+        "articleNumber": null,
+        "sourceURL": "https://www.sciencedirect.com/science/article/pii/S0022096507001385",
+        "checkedAt": "2026-12-08"
+      },
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.1016/j.jecp.2007.09.003",
+            "https://www.sciencedirect.com/science/article/pii/S0022096507001385"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://www.sciencedirect.com/science/article/pii/S0022096507001385"
+          ]
+        }
+      },
+      "researchQuestion": "儿童在解释负面结果时，何时开始区分努力和能力？",
+      "method": "比较不同年龄儿童与青少年对负面结果的解释。",
+      "population": "5–15 岁儿童与青少年，N＝166",
+      "outcomes": "对努力与能力关系的因果判断",
+      "findingSummary": "较年幼的儿童多将聪明与肯努力联系起来，较年长的儿童更常判断聪明者在同等情境下无需那么努力。",
+      "limitations": "年龄组的相关性与个体随时间的变化是不同证据。",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "checkedAt": "2026-12-08",
+      "apa": {
+        "text": "Folmer, A. S., Cole, D. A., Sigal, A. B., Benbow, L. D., Satterwhite, L. F., Swygert, K. E., & Ciesla, J. A. (2008). Age-related changes in children’s understanding of effort and ability: Implications for attribution theory and motivation. Journal of Experimental Child Psychology, 99(2), 114–134. https://doi.org/10.1016/j.jecp.2007.09.003",
+        "status": "metadata-complete"
+      }
+    },
+    {
+      "id": "job-2024-least-effort",
+      "title": "Challenging the law of least effort",
+      "year": 2024,
+      "originalYear": 2024,
+      "onlineDate": null,
+      "journal": "Current Opinion in Psychology",
+      "authors": [
+        {
+          "given": "Veronika",
+          "family": "Job"
+        },
+        {
+          "given": "Christopher",
+          "family": "Mlynski"
+        },
+        {
+          "given": "Jana",
+          "family": "Nikitin"
+        }
+      ],
+      "doi": "10.1016/j.copsyc.2024.101881",
+      "publicationType": "journal-article",
+      "evidenceType": "理论/综述",
+      "primaryURL": "https://doi.org/10.1016/j.copsyc.2024.101881",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.copsyc.2024.101881",
+        "https://pubmed.ncbi.nlm.nih.gov/39278167/"
+      ],
+      "themes": [
+        "value",
+        "mechanisms"
+      ],
+      "primaryTheme": "value",
+      "conceptIds": [
+        "effort-cost",
+        "effort-value",
+        "effort-enjoyment"
+      ],
+      "topics": [
+        "effort-and-learning-choices"
+      ],
+      "keywords": [
+        "努力",
+        "努力悖论",
+        "最省力原则"
+      ],
+      "researcherIds": [
+        "job"
+      ],
+      "relatedPaperIds": [
+        "400a335d-9621-8147-816c-cd739b5d6ec1",
+        "400a335d-9621-8121-b00b-ff13296f1dc9",
+        "400a335d-9621-81c4-b315-d12447f11234"
+      ],
+      "sampleLocations": [],
+      "verification": "metadata-verified",
+      "recordStatus": "verified",
+      "citation": "Job et al. (2024)｜Challenging the law of least effort",
+      "bibliography": {
+        "volume": "60",
+        "issue": null,
+        "pages": null,
+        "articleNumber": "101881",
+        "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/39278167/",
+        "checkedAt": "2026-12-08"
+      },
+      "review": {
+        "bibliographic": {
+          "status": "verified",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://doi.org/10.1016/j.copsyc.2024.101881",
+            "https://pubmed.ncbi.nlm.nih.gov/39278167/"
+          ]
+        },
+        "fullText": {
+          "status": "not-reviewed",
+          "sourceURLs": []
+        },
+        "abstract": {
+          "status": "checked",
+          "checkedAt": "2026-12-08",
+          "sourceURLs": [
+            "https://pubmed.ncbi.nlm.nih.gov/39278167/"
+          ]
+        }
+      },
+      "researchQuestion": "没有直接外在收益时，人们为什么还会主动选择费力活动？",
+      "method": "叙述性综述，比较进化、主观体验与行为研究的解释。",
+      "population": "综述，无新增样本",
+      "outcomes": "努力寻求、努力回避和努力信念",
+      "findingSummary": "作者提出，努力与回报的学习经验、努力自身的意义及发展需求，都可能支持主动寻求费力活动。",
+      "limitations": "综述提出的是待区分的解释，暂无统一干预效应估计。",
+      "questionStatus": "abstract-checked",
+      "summaryBasis": "abstract",
+      "checkedAt": "2026-12-08",
+      "apa": {
+        "text": "Job, V., Mlynski, C., & Nikitin, J. (2024). Challenging the law of least effort. Current Opinion in Psychology, 60, Article 101881. https://doi.org/10.1016/j.copsyc.2024.101881",
+        "status": "metadata-complete"
+      }
     }
   ],
   "relations": [
@@ -7445,7 +8757,10 @@
         "value",
         "beliefs"
       ],
-      "classificationNote": "价值与成本下的子类；与信念与意义交叉关联。分类为图谱策展结构。"
+      "classificationNote": "价值与成本下的子类；与信念与意义交叉关联。分类为图谱策展结构。",
+      "paperRoles": {
+        "zhao-kushnir-2023-moral-cost": "发展证据：儿童区分承担身体与心理成本的道德行为"
+      }
     },
     {
       "id": "teacher-effort-value",
@@ -7458,7 +8773,9 @@
         "https://doi.org/10.1037/xge0001785",
         "https://doi.org/10.1016/j.jecp.2025.106431",
         "https://doi.org/10.1007/s10648-023-09766-w",
-        "https://doi.org/10.1037/xge0001904"
+        "https://doi.org/10.1037/xge0001904",
+        "https://doi.org/10.1037/0022-3514.75.1.33",
+        "https://doi.org/10.1111/cdev.13305"
       ],
       "parentThemeId": "beliefs",
       "relatedThemeIds": [
@@ -7478,8 +8795,110 @@
         "400a335d-9621-8125-96ca-d1bb2b19fa13": "挑战寻求和坚持的区分性测量（结果变量参考）",
         "400a335d-9621-8117-a2db-cbcbbe4d1bb1": "描述性努力规范（对照信息类型）",
         "400a335d-9621-8108-933c-c06c8e54f075": "开始并坚持费力且有效的学习活动（教育框架）",
-        "400a335d-9621-81c4-b315-d12447f11234": "努力价值实验操纵（价值来源机制对照）"
+        "400a335d-9621-81c4-b315-d12447f11234": "努力价值实验操纵（价值来源机制对照）",
+        "mueller-dweck-1998": "经典对照：智力表扬与努力表扬",
+        "leonard-2020-adult-testimony": "成人行动、成功与口头价值信息的对照"
       }
+    },
+    {
+      "id": "child-achievement-reasoning",
+      "nameZh": "儿童如何理解努力与成就",
+      "nameEn": "Children’s Reasoning About Achievement",
+      "parentThemeId": "beliefs",
+      "question": "儿童如何从相同成绩、能力与资源限制、以及成绩变化推断一个人有多努力？",
+      "boundary": "区分成就归因、角色偏好和儿童自己的努力行为。",
+      "sourceURLs": [
+        "https://doi.org/10.2307/1128250",
+        "https://doi.org/10.1037/0033-295X.91.3.328",
+        "https://doi.org/10.1016/j.jecp.2007.09.003",
+        "https://doi.org/10.1037/dev0001465",
+        "https://doi.org/10.1111/cdev.14012",
+        "https://doi.org/10.1038/s41539-026-00401-1",
+        "https://doi.org/10.1016/j.jecp.2025.106431"
+      ],
+      "paperRoles": {
+        "400a335d-9621-8164-8aa2-f046b9f897fe": "概念发展：先读努力、能力和任务难度",
+        "400a335d-9621-81b2-97b8-e1f40dc1fa63": "理论背景：能力判断与成就动机",
+        "folmer-2008-effort-ability": "发展证据：遇到负面结果时的解释",
+        "zhao-yang-2023-constraints": "华东师大：能力与资源限制",
+        "yang-2024-strivers-naturals": "中美比较：勤奋者与天赋者偏好",
+        "hu-2026-performance-trajectories": "华东师大：努力推断与成绩轨迹",
+        "400a335d-9621-8125-96ca-d1bb2b19fa13": "行为关联：从解释延伸到挑战选择与坚持"
+      },
+      "recordStatus": "verified",
+      "verification": "editorial-synthesis"
+    },
+    {
+      "id": "social-learning-of-effort",
+      "nameZh": "努力信息的社会学习",
+      "nameEn": "Social Learning About Effort",
+      "parentThemeId": "learning",
+      "question": "儿童从成人反馈、旁听、行为示范和成败结果中学到了什么？",
+      "boundary": "区分直接反馈、旁听评价、家庭纵向关联和实验示范。",
+      "sourceURLs": [
+        "https://doi.org/10.1037/0022-3514.75.1.33",
+        "https://doi.org/10.1111/cdev.12064",
+        "https://doi.org/10.1177/0956797616639727",
+        "https://doi.org/10.1126/science.aan2317",
+        "https://doi.org/10.1111/cdev.13305",
+        "https://doi.org/10.1111/cdev.13829",
+        "https://doi.org/10.1037/xge0001785"
+      ],
+      "paperRoles": {
+        "mueller-dweck-1998": "直接反馈：努力与智力表扬",
+        "gunderson-2013-parent-praise": "家庭纵向观察：早期过程表扬",
+        "haimovitz-dweck-2016-failure": "家庭信念：父母如何看待失败",
+        "leonard-2017-infant-persistence": "婴儿实验：观察成人反复尝试",
+        "leonard-2020-adult-testimony": "幼儿实验：成人言行与成败",
+        "400a335d-9621-8141-89ee-c7f8e05bd23b": "旁听：努力与能力判断",
+        "400a335d-9621-817d-b2c2-ebe2a265fee9": "旁听：实验中的等待行为"
+      },
+      "recordStatus": "verified",
+      "verification": "editorial-synthesis"
+    },
+    {
+      "id": "adaptive-persistence",
+      "nameZh": "挑战选择与适应性坚持",
+      "nameEn": "Challenge Choice and Adaptive Persistence",
+      "parentThemeId": "regulation",
+      "question": "什么时候开始费力、继续尝试，什么时候应该调整策略？",
+      "boundary": "挑战选择、坚持时长、策略切换和成绩分别解读。",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.jecp.2025.106431",
+        "https://doi.org/10.1111/desc.13585",
+        "https://doi.org/10.1038/s41562-024-01842-7",
+        "https://doi.org/10.1111/cdev.13305"
+      ],
+      "paperRoles": {
+        "400a335d-9621-8125-96ca-d1bb2b19fa13": "坚持与挑战寻求的分离",
+        "kim-2025-adaptive-persistence": "收益下降时的探索与切换",
+        "400a335d-9621-81c4-b315-d12447f11234": "奖励撤除后是否仍选高难任务",
+        "leonard-2020-adult-testimony": "观察成人的成败会改变幼儿坚持"
+      },
+      "recordStatus": "verified",
+      "verification": "editorial-synthesis"
+    },
+    {
+      "id": "effort-and-learning-choices",
+      "nameZh": "费力感与学习策略",
+      "nameEn": "Experienced Effort and Study Choices",
+      "parentThemeId": "value",
+      "question": "费力何时让人低估学习策略，何时又可能让任务更值得做？",
+      "boundary": "区分任务难度、主观费力感、策略选择和延迟保持。",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.cogpsych.2019.101237",
+        "https://doi.org/10.1007/s11409-025-09446-w",
+        "https://doi.org/10.1038/s41562-024-01842-7",
+        "https://doi.org/10.1016/j.copsyc.2024.101881"
+      ],
+      "paperRoles": {
+        "400a335d-9621-8147-816c-cd739b5d6ec1": "实验线索：费力感、学习判断和后续选择",
+        "400a335d-9621-8121-b00b-ff13296f1dc9": "边界检验：判断改变，选择未随之改变",
+        "400a335d-9621-81c4-b315-d12447f11234": "迁移检验：奖励高努力选择",
+        "job-2024-least-effort": "理论综述：主动寻求努力的多种解释"
+      },
+      "recordStatus": "verified",
+      "verification": "editorial-synthesis"
     }
   ],
   "version": "0.3.0",
@@ -7503,7 +8922,8 @@
       "distinction": "喜欢努力的信念，不等于相信努力有助于成功，也不等于认为努力者更有道德。",
       "debate": "量表条目、跨文化测量等值性与实验操作边界仍需全文核读。",
       "paperIds": [
-        "400a335d-9621-81cb-ac8b-f0ae921ba417"
+        "400a335d-9621-81cb-ac8b-f0ae921ba417",
+        "job-2024-least-effort"
       ],
       "sourceURLs": [
         "https://pubmed.ncbi.nlm.nih.gov/40029322/"
@@ -7528,7 +8948,12 @@
       "distinction": "工具性价值针对目标结果；享受信念针对体验；道德价值针对品格与应然评价。",
       "debate": "需区分情境中的判断、一般信念与真实的学习收益。",
       "paperIds": [
-        "400a335d-9621-81c4-b315-d12447f11234"
+        "400a335d-9621-81c4-b315-d12447f11234",
+        "leonard-2020-adult-testimony",
+        "zhao-yang-2023-constraints",
+        "yang-2024-strivers-naturals",
+        "hu-2026-performance-trajectories",
+        "job-2024-least-effort"
       ],
       "sourceURLs": [
         "https://sites.edb.utexas.edu/slam/"
@@ -7553,10 +8978,19 @@
       "debate": "发展阶段和情境差异的具体证据待核查。",
       "paperIds": [
         "400a335d-9621-8107-b286-c6125f88d479",
+        "400a335d-9621-8164-8aa2-f046b9f897fe",
+        "400a335d-9621-81b2-97b8-e1f40dc1fa63",
         "400a335d-9621-81e4-b807-c4a641f65f9b",
         "400a335d-9621-81ef-891f-e538bffc1ad6",
         "chen-2016-teachers-effort",
-        "fwu-2018-b3a"
+        "fwu-2018-b3a",
+        "mueller-dweck-1998",
+        "gunderson-2013-parent-praise",
+        "haimovitz-dweck-2016-failure",
+        "zhao-yang-2023-constraints",
+        "yang-2024-strivers-naturals",
+        "hu-2026-performance-trajectories",
+        "folmer-2008-effort-ability"
       ],
       "sourceURLs": [
         "https://www.bc.edu/bc-web/schools/lynch-school/faculty-research/faculty-directory/david-miele.html"
@@ -7581,7 +9015,9 @@
       "debate": "成本与价值可能共存，不能仅凭选择困难任务推断努力没有成本。",
       "paperIds": [
         "400a335d-9621-8117-aee6-ca2f55be9a60",
-        "400a335d-9621-81e6-a319-ebf5b6c8fd80"
+        "400a335d-9621-81e6-a319-ebf5b6c8fd80",
+        "zhao-kushnir-2023-moral-cost",
+        "job-2024-least-effort"
       ],
       "sourceURLs": [
         "https://pubmed.ncbi.nlm.nih.gov/29477776/"
@@ -7612,7 +9048,8 @@
         "fwu-2014-effort-counts",
         "chen-2016-teachers-effort",
         "fwu-2017-self-exertion",
-        "fwu-2017-trapping"
+        "fwu-2017-trapping",
+        "zhao-kushnir-2023-moral-cost"
       ],
       "sourceURLs": [
         "https://pubmed.ncbi.nlm.nih.gov/35901413/",
@@ -7643,7 +9080,11 @@
         "fwu-2017-trapping",
         "fwu-2018-b3a",
         "wang-chen-2020-parent-effort",
-        "fwu-2021-negative-emotions"
+        "fwu-2021-negative-emotions",
+        "mueller-dweck-1998",
+        "leonard-2017-infant-persistence",
+        "leonard-2020-adult-testimony",
+        "kim-2025-adaptive-persistence"
       ],
       "sourceURLs": [
         "https://sites.edb.utexas.edu/slam/"
@@ -7716,7 +9157,8 @@
       "contributors": "本条目依据 Zohar 与 Inzlicht（2026）整理，不判断概念首创者。",
       "debate": "规范效应的方向不对称，具体心理机制与跨任务推广仍待研究。",
       "paperIds": [
-        "400a335d-9621-8117-a2db-cbcbbe4d1bb1"
+        "400a335d-9621-8117-a2db-cbcbbe4d1bb1",
+        "kim-2025-adaptive-persistence"
       ],
       "sourceURLs": [
         "https://pubmed.ncbi.nlm.nih.gov/41661571/"
@@ -7742,14 +9184,7 @@
       "distinction": "不同于努力表扬（肯定既有努力）、成长型思维反馈（能力可发展线索）、努力的描述性规范（别人通常选择什么）及任务价值（学习任务或结果值得多少）；努力价值并不自动等于努力享受、道德评价或努力成本。",
       "debate": "目前并无在本图谱核实的标准量表；教师信息是否真正改变努力价值、与能力暗示有何交互、能否同时预测挑战寻求与适应性坚持，均需预研究。挑战选择≠实际努力投入；坚持时长≠有效学习。原文全文和操纵材料仍需核读。",
       "paperIds": [
-        "400a335d-9621-8141-89ee-c7f8e05bd23b",
-        "400a335d-9621-817d-b2c2-ebe2a265fee9",
-        "400a335d-9621-81fb-a8cc-d725b596738c",
-        "400a335d-9621-81a0-a655-cb2d8a7d235d",
-        "400a335d-9621-8117-a2db-cbcbbe4d1bb1",
-        "400a335d-9621-8125-96ca-d1bb2b19fa13",
-        "400a335d-9621-8108-933c-c06c8e54f075",
-        "400a335d-9621-81c4-b315-d12447f11234"
+        "leonard-2020-adult-testimony"
       ],
       "sourceURLs": [
         "https://doi.org/10.1111/cdev.13829",
