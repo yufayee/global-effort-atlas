@@ -3,7 +3,7 @@ import {knowledgePage,sectionFor,subNavigation,comparisonTable} from './knowledg
 import {profileCard,profilePage,teamsPage,teamPage,conceptsPage,conceptPage} from './profiles.js';
 import {relationTypes} from './model.js';
 import {escapeHTML as e,safeURL,searchMatch,filterPapers,csv,academicURL} from './core.js';
-import {drawMap,drawNetwork} from './visuals.js';
+import {drawMap,drawNetwork} from './visuals.js?v=20261208-klein-2';
 const $=s=>document.querySelector(s),view=$('#view');
 let data,world,audit=[],reading=[],readingAvailable=false,mapControl,networkControl;
 const state={page:1,q:'',topic:'',theme:'',year:'',type:'',researcher:'',evidence:'',method:'',population:'',outcome:'',readingStatus:'',edge:'all',mapMode:'map'};
