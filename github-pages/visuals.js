@@ -7,10 +7,24 @@ export function drawMap(container,world,organizations,people,onOrg){
 const path=coords=>coords.map((ring)=>ring.map((c,i)=>{const [x,y]=project(c);return (i?'L':'M')+x.toFixed(2)+','+y.toFixed(2);}).join('')+'Z').join('');
 const grid=[-120,-60,0,60,120].map(lon=>{const [x]=project([lon,0]);return `<path class="graticule" d="M${x},0V480"/>`;}).join('')+[-60,-30,0,30,60].map(lat=>{const [,y]=project([0,lat]);return `<path class="graticule" d="M0,${y}H1000"/>`;}).join('');
 const land=world.features.filter(f=>f.properties.ADMIN!=='Antarctica').map(f=>`<path class="land" d="${f.geometry.type==='Polygon'?path(f.geometry.coordinates):f.geometry.coordinates.map(path).join('')}"/>`).join('');
-const active=organizations.filter(o=>o.location&&people.some(p=>p.organizationId===o.id&&p.affiliationReview?.status!=='recheck-pending'));
-const marks=active.map(o=>{const [x,y]=project(o.location.coordinates);const names=people.filter(p=>p.organizationId===o.id).map(p=>p.nameEn).join(' / ');return `<g class="marker" transform="translate(${x},${y})" role="button" tabindex="0" data-id="${o.id}" aria-label="${e(o.name)}：${e(names)}"><title>${e(o.name)} · ${e(o.city)}（城市级）</title><circle r="6"/><text x="10" y="${['maastricht','toronto'].includes(o.id)?-10:17}">${e(o.city)}</text></g>`;}).join('');
-container.innerHTML=`<svg viewBox="0 0 1000 480" aria-label="全球研究地图，可拖动和缩放"><g id="map-layer">${grid}${land}<text x="230" y="240" class="map-label">PACIFIC OCEAN</text><text x="440" y="250" class="map-label">ATLANTIC</text><text x="720" y="330" class="map-label">INDIAN OCEAN</text>${marks}</g></svg>`;
-const svg=container.querySelector('svg');const ctl=zoomable(svg,svg.querySelector('g'));svg.querySelectorAll('[data-id]').forEach(el=>{el.onclick=()=>onOrg(el.dataset.id);el.onkeydown=ev=>{if(['Enter',' '].includes(ev.key)){ev.preventDefault();onOrg(el.dataset.id);}};});return ctl;
+const relevant=organizations.filter(o=>people.some(p=>p.organizationId===o.id));
+const active=relevant.filter(o=>Array.isArray(o.location?.coordinates)&&o.location.coordinates.every(Number.isFinite));
+const occupied=[];
+const marks=active.map(o=>{
+ const [x,y]=project(o.location.coordinates), members=people.filter(p=>p.organizationId===o.id);
+ const pending=members.every(p=>p.affiliationReview?.status==='recheck-pending');
+ const label=o.id==='ecnu'?'上海 · 华东师大':o.city;
+ const width=Math.max(54,[...label].reduce((n,c)=>n+(c.charCodeAt(0)>255?10:5.8),0));
+ let lx=x+12,ly=y-12;
+ const candidates=[[12,-12],[12,20],[-width-12,-12],[-width-12,20],[12,-32],[12,40],[-width-12,-32],[-width-12,40]];
+ for(const [dx,dy] of candidates){const tx=Math.max(8,Math.min(990-width,x+dx)),ty=Math.max(18,Math.min(465,y+dy));
+ if(!occupied.some(b=>tx<b.x+b.w+6&&tx+width+6>b.x&&ty-12<b.y+5&&ty+5>b.y-12)){lx=tx;ly=ty;break;}}
+ occupied.push({x:lx,y:ly,w:width});
+ return `<g class="marker ${pending?'location-pending':''}" role="button" tabindex="0" data-id="${e(o.id)}" aria-label="${e(o.name)}：${e(members.map(p=>p.nameZh||p.nameEn).join(' / '))}"><title>${e(o.name)} · ${e(o.city)}（城市级${pending?'；机构归属待复核':''}）</title><path class="marker-leader" d="M${x},${y}L${lx},${ly-4}"/><circle class="marker-halo" cx="${x}" cy="${y}" r="11"/><circle cx="${x}" cy="${y}" r="5"/><text x="${lx}" y="${ly}">${e(label)}</text></g>`;
+}).join('');
+container.innerHTML=`<svg viewBox="0 0 1000 480" aria-label="全球研究地图，可拖动和缩放"><g id="map-layer">${grid}${land}<text x="220" y="275" class="map-label">PACIFIC OCEAN</text><text x="430" y="265" class="map-label">ATLANTIC OCEAN</text><text x="710" y="340" class="map-label">INDIAN OCEAN</text>${marks}</g></svg><div class="map-directory"><div class="map-directory-heading">当前筛选 · ${relevant.length} 个机构 / ${active.length} 个地图位置 <span>城市级定位 · 空心点表示归属待复核</span></div><div class="map-directory-items">${relevant.map(o=>`<button data-id="${e(o.id)}">${e(o.name)}${active.includes(o)?'':' · 位置待核'}</button>`).join('')}</div></div>`;
+
+const svg=container.querySelector('svg');const ctl=zoomable(svg,svg.querySelector('g'));container.querySelectorAll('[data-id]').forEach(el=>{el.onclick=()=>onOrg(el.dataset.id);el.onkeydown=ev=>{if(['Enter',' '].includes(ev.key)){ev.preventDefault();onOrg(el.dataset.id);}};});return ctl;
 }
 export function drawNetwork(container,data,people,kind,onNode,onEdge){
  const candidates=[...people.map(p=>({...p,nodeType:'researcher'})),...data.themes.map(t=>({...t,nodeType:'theme',isTheme:true})),...(data.teams??[]).map(t=>({...t,nameEn:t.name,nodeType:'team'})),...(data.concepts??[]).map(c=>({...c,nodeType:'concept'}))];

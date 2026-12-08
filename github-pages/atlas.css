@@ -70,3 +70,29 @@ body[data-page="network"] .searchbar,body[data-page="network"] .theme-tabs{displ
 /* Preserve initials under licensed portraits if an image fails to load. */
 .portrait-frame{position:relative;overflow:hidden}.portrait-frame>img.portrait{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}.portrait-frame>.placeholder{width:100%;margin:0}
 .landscape-header{display:block!important}.landscape-header .editorial-label{margin-bottom:12px}.landscape-header h1{max-width:none;margin:12px 0 18px}.landscape-header>p:last-child{max-width:800px}.social-topic{margin:24px 0;padding-top:16px;border-top:1px solid var(--line)}
+
+/* Refined atlas: ink, parchment and jade */
+:root{--paper:#f5f4ef;--white:#fffefa;--ink:#203b3b;--muted:#596e6b;--accent:#22675f;--soft:#e8efea;--line:#d6dfd8}
+body{background:var(--paper);color:var(--ink)}
+.site-header,header{background:#fffefa;border-bottom-color:#d6dfd8}
+.atlas-layout{background:#eaf0ef;border:1px solid #cbd9d5;border-radius:16px;overflow:hidden;box-shadow:0 16px 48px #193f3910}
+.map-area{background:radial-gradient(ellipse at 45% 40%,#f5f8f6,#e4eeeb)}
+.map-area svg{display:block;width:100%;height:auto;aspect-ratio:1000/480;min-height:0;flex:none}
+.map-area .land{fill:#d1ddd5;stroke:#f6f8f4;stroke-width:.65}
+.map-area .graticule{stroke:#a6bdb6;stroke-width:.5;opacity:.35}
+.map-area .map-label{fill:#718c83;font-size:9px;letter-spacing:2.5px}
+.map-area .marker circle{fill:#22675f;stroke:#fffefa;stroke-width:2}
+.map-area .marker .marker-halo{fill:#22675f;opacity:.12;stroke:none}
+.map-area .marker text{font-size:10px;font-weight:600;fill:#254c44;stroke:#f3f7f2;stroke-width:3.5px;stroke-linejoin:round}
+.marker-leader{stroke:#7c9d91;stroke-width:.7;fill:none;pointer-events:none}
+.map-area .marker:hover circle,.map-area .marker:focus circle{fill:#a57743}
+.map-area .location-pending circle:not(.marker-halo){fill:#fffefa;stroke:#8b7658}
+.map-sidebar{background:#fffefa}
+.map-directory{padding:16px 18px;border-top:1px solid #cbd9d5;background:#f7f9f5}
+.map-directory-heading{font-size:12px;font-weight:600}.map-directory-heading span{display:block;font-size:11px;font-weight:400;color:#61756e;margin-top:4px}
+.map-directory-items{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.map-directory-items button{font-size:11px;padding:6px 10px;border-radius:6px;background:#fffefa;border-color:#d5dfd8;text-align:left}
+.team-card,.concept-card,.paper-row,.scholar,.team-detail{border-radius:10px;box-shadow:0 5px 22px #203b3b05}
+button,.button,input,select{border-radius:6px}
+.theme-tabs button.active,.primary{background:#22675f;color:#fffefa}
+@media(max-width:580px){.map-area svg{min-height:0}.map-directory{padding:12px}.map-directory-items button{font-size:12px}.atlas-layout{border-radius:10px}}
